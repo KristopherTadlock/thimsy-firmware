@@ -62,4 +62,12 @@ taken down.
 | MagicX Zero 40 | Allwinner A133P | `magicx-zero-40` | not added |
 | GKD 350H Ultra | Rockchip RK3576S | `gkd-350h-ultra` | not added |
 
-The list is being extended.
+These are the Android devices the installer knows. Every handheld found so far, with where its original firmware can be had, is in [DEVICES.md](DEVICES.md).
+
+## The device list
+
+[devices.json](devices.json) holds the data and [DEVICES.md](DEVICES.md) is the
+table made from it. After changing the data:
+
+    python tools/devices.py build
+    python tools/devices.py check
