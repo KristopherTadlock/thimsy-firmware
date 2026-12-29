@@ -91,6 +91,9 @@ Anbernic RG Vita ([v1.3.1](https://github.com/TheGammaSqueeze/GammaOSNext/releas
 
 ## Choosing firmware for Thimsy
 
+Decided by the owner, 2026-12-29: use GammaOS's firmware where it makes a difference, and the maker's own
+everywhere else. Root access alone is not counted as a difference here.
+
 - **RG Cube:** GammaOS 1.2's firmware is what Thimsy has been tested on. It is partly GammaOS's work and includes
   Magisk, so publishing it republishes more than Anbernic's files.
 - **Where GammaOS may beat the maker's firmware:** RG DS (kernel from source, audio and charging work), MANGMI Air X
