@@ -100,6 +100,18 @@ everywhere else. Root access alone is not counted as a difference here.
   and the T618 Anbernics (newer GPU drivers). These rest on release notes and are untested by us.
 - **Where it adds little underneath:** the root-only devices.
 
+## Newer firmware than the maker offers
+
+| Device | Through GammaOS | From the maker | Result |
+|---|---|---|---|
+| RG Cube | 1.13 parts inside GammaOS 1.2 | full package 1.10; updates up to 1.16 | GammaOS is newer than any full package found |
+| RG Vita Pro | stock image 1.12, linked in the notes | updates up to 1.15; no full package found | GammaOS links a full package we had not found |
+| RG Cube | stock link in the notes | the same 1.10 package | nothing newer |
+| AYANEO Pocket Air Mini | stock package dated 2025-11-25 | 2026-07-16 | maker is newer |
+
+Which stock version each other GammaOS image is built on is not in its notes. Finding out means downloading the image
+and reading it.
+
 ## Not checked
 
 - No firmware besides the RG Cube's was downloaded or compared.
