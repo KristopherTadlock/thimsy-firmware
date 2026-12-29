@@ -18,7 +18,7 @@ Compared with Anbernic's 1.13 (where its update files give checksums) and with A
 
 | Part | What GammaOS 1.2 has |
 |---|---|
-| Bootloader, trusted OS, modem, sound, power and sensor parts, and three signature lists (14 files) | Anbernic 1.13, byte for byte |
+| Bootloader, trusted OS, modem, sound, power and sensor parts, and four signature lists (14 files) | Anbernic 1.13, byte for byte |
 | `vendor_dlkm` (kernel modules) | Anbernic's signature is intact |
 | `boot` | Root (Magisk) added; re-signed. The kernel itself is Anbernic's 1.13 |
 | `vendor_boot`, `dtbo` | Re-signed with another key. What differs inside was not determined |
@@ -34,7 +34,7 @@ Added to `vendor` (names not in Anbernic's 1.10):
 - first-start scripts: `setup.sh`, `customization.sh`, `customizationload.sh`
 
 Present in Anbernic's 1.10 and absent from GammaOS: three chip-maker apps (LogManager, ProxyNFwLocation,
-UASetting) and eleven small overlay packages. Since the comparison crosses 1.10 and 1.13, some of this may be
+UASetting) and ten small overlay packages. Since the comparison crosses 1.10 and 1.13, some of this may be
 Anbernic's own change. File contents were mostly not compared, because Anbernic's files are compressed.
 
 These changes are features and settings. No sign was found of newer GPU or other drivers on the Cube.
