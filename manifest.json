@@ -3333,6 +3333,129 @@
     }
    ],
    "primary_sha256": "5f928adb61a40b96d9daa509279d207a8af646c4588016928b6106693ef29e5c"
+  },
+  {
+   "device": "ayaneo-pocket-dmg",
+   "device_name": "AYANEO Pocket DMG",
+   "devices": [
+    "ayaneo-pocket-dmg"
+   ],
+   "os": "android",
+   "version": "20250708",
+   "version_slug": "20250708",
+   "release_tag": "ayaneo-pocket-dmg/android-20250708",
+   "release_title": "AYANEO Pocket DMG \u2014 Android 20250708",
+   "source_url": "https://drive.google.com/file/d/1Ht__IwHiVz3kZRyQKgtcq3HgR9UaulXY",
+   "source_page": "https://www.ayaneo.com/support/download",
+   "publisher": "maker",
+   "retrieved_date": "2026-12-30",
+   "timezone": "America/Los_Angeles",
+   "latest_verification": {
+    "date": "2026-12-30",
+    "evidence": "Product listing contains exactly three items (totalCount 3): 'AYANEO Pocket DMG OTA' version 20250708 (Drive 1Ht__IwHiVz3kZRyQKgtcq3HgR9UaulXY, AR02-7-8full-ota-update.zip, complete package for local update), 'AYANEO Pocket DMG System Upgrade Package' version 20241121 (Drive 1DNUvnw5svTRkIx8_nByaX-tjrL1gqNfx, flashing package), and 'AYANEO Pocket DMG OTA' version 20241115 (Drive 1xaiQIfy9xZ3_uzVxJmNlRHrzP9Ero3zJ). 20250708 is the newest full package listed; the two 2024 packages are older and superseded, not companions. A newer OTA-only build (20260303) is reported by a community project, but AYANEO lists no full package for it; this release is the newest full package the maker publishes.",
+    "listing_url": "https://www.ayaneo.com/download/download/item-list?type_id=28&page=1",
+    "method": "AYANEO support-download data endpoint (item-list type_id=28 'AYANEO Pocket DMG')",
+    "newest_seen": "20250708 (AYANEO Pocket DMG OTA, full local-update package)",
+    "timezone": "America/Los_Angeles"
+   },
+   "source_metadata_recheck_at_download": {
+    "method": "Google Drive download endpoint range request (filename/size from Content-Disposition/Content-Range)",
+    "files": {
+     "1Ht__IwHiVz3kZRyQKgtcq3HgR9UaulXY": {
+      "drive_id": "1Ht__IwHiVz3kZRyQKgtcq3HgR9UaulXY",
+      "filename": "AR02-7-8full-ota-update.zip",
+      "size": 3493956064,
+      "content_type": "application/octet-stream",
+      "last_modified": "Sat, 26 Jul 2025 07:54:03 GMT",
+      "http_status": 206,
+      "content_disposition": "attachment; filename=\"AR02-7-8full-ota-update.zip\"",
+      "content_range": "bytes 0-0/3493956064"
+     }
+    }
+   },
+   "published_checksum": null,
+   "integrity": "sha256 + byte size computed on laptop after download; size compared with Google Drive metadata; no maker-published checksum exists for these packages; archive contents listed (names only) for device/version identity; nothing extracted or executed",
+   "manifest_check": null,
+   "files": [
+    {
+     "original_filename": "AR02-7-8full-ota-update.zip",
+     "release_asset_name": "AR02-7-8full-ota-update.zip",
+     "source_url": "https://drive.google.com/file/d/1Ht__IwHiVz3kZRyQKgtcq3HgR9UaulXY/view",
+     "drive_id": "1Ht__IwHiVz3kZRyQKgtcq3HgR9UaulXY",
+     "size": 3493956064,
+     "sha256": "846e159427db44b07a290466671e2014440cf23c735429d258dbf8809a1f3805",
+     "github_digest": null,
+     "digest_result": "no maker-published checksum; size matches Drive metadata, own sha256 recorded",
+     "download": "downloaded",
+     "variant": "full local-update package (Pocket DMG series only)",
+     "archive_listing": {
+      "entry_count": 7,
+      "top_level_names": [
+       "META-INF",
+       "apex_info.pb",
+       "care_map.pb",
+       "payload.bin",
+       "payload_properties.txt"
+      ],
+      "first_entries": [
+       "META-INF\\com\\android\\metadata",
+       "META-INF\\com\\android\\metadata.pb",
+       "apex_info.pb",
+       "care_map.pb",
+       "payload.bin",
+       "payload_properties.txt",
+       "META-INF\\com\\android\\otacert"
+      ]
+     },
+     "split_parts": [
+      {
+       "name": "AR02-7-8full-ota-update.zip.part001",
+       "size": 1992294400,
+       "sha256": "1eeb42af9bfb286cb0573ce96380fcb1231a2b394be3e9d076a695b202a95b36"
+      },
+      {
+       "name": "AR02-7-8full-ota-update.zip.part002",
+       "size": 1501661664,
+       "sha256": "77563fa9afa1d11d1e116217acc40e45b65418a06bc76d9099ec44a5a458ea20"
+      }
+     ]
+    }
+   ],
+   "excluded_source_assets": [],
+   "split": {
+    "part_size_bytes": 1992294400,
+    "method": "plain concatenation in part order"
+   },
+   "notes": "Newest full/local-update package on AYANEO's listing (20250708). Older 20241121 flashing package and 20241115 complete package are superseded and excluded. A newer OTA-only build has been reported in the community; no full package for it is listed by the maker.",
+   "release_url": "https://github.com/KristopherTadlock/thimsy-firmware/releases/tag/ayaneo-pocket-dmg/android-20250708",
+   "release_id": 503831090,
+   "release_assets": [
+    {
+     "name": "AR02-7-8full-ota-update.zip.part001",
+     "size": 1992294400,
+     "sha256": "1eeb42af9bfb286cb0573ce96380fcb1231a2b394be3e9d076a695b202a95b36",
+     "github_digest": "sha256:1eeb42af9bfb286cb0573ce96380fcb1231a2b394be3e9d076a695b202a95b36"
+    },
+    {
+     "name": "AR02-7-8full-ota-update.zip.part002",
+     "size": 1501661664,
+     "sha256": "77563fa9afa1d11d1e116217acc40e45b65418a06bc76d9099ec44a5a458ea20",
+     "github_digest": "sha256:77563fa9afa1d11d1e116217acc40e45b65418a06bc76d9099ec44a5a458ea20"
+    },
+    {
+     "name": "SHA256SUMS.txt",
+     "size": 322,
+     "sha256": "de3a7717566e7462c578e583e5ceae744f568e8219e91e3838f3bfef8ca23d69",
+     "github_digest": "sha256:de3a7717566e7462c578e583e5ceae744f568e8219e91e3838f3bfef8ca23d69"
+    },
+    {
+     "name": "provenance.json",
+     "size": 4509,
+     "sha256": "09839495e93739716a121a4a36a21819dbef3ee3ab7e2e59c01bfddfc5e97ce1",
+     "github_digest": "sha256:09839495e93739716a121a4a36a21819dbef3ee3ab7e2e59c01bfddfc5e97ce1"
+    }
+   ],
+   "primary_sha256": "846e159427db44b07a290466671e2014440cf23c735429d258dbf8809a1f3805"
   }
  ]
 }
