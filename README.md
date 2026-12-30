@@ -1,23 +1,32 @@
 # Thimsy firmware
 
-The original firmware of retro handhelds, one pack per device, for the Thimsy
-installer. The installer takes the Android system from Thimsy OS and the parts
-only the device's maker can supply (kernel, drivers, bootloader, modem) from
-here, checks every file and puts the two together on your computer.
+The original firmware of retro handhelds, one release per firmware, for the
+Thimsy installer.
 
-**Status:** just started. No pack has been published yet.
+**Status:** batch 1 published 2026-12-29: 9 releases (TrimUI Smart, Brick
+Pro, Brick / Brick Hammer, Brick Hammer Pro U and Smart Pro, FunKey S, and
+MagicX Mini Zero 28, XU20 V32 and Zero 40). See [RELEASES.md](RELEASES.md)
+for the table and [manifest.json](manifest.json) for the machine-readable
+record.
 
-## What a pack holds
+## What a release holds
 
-- Only what a device needs to start and to run its hardware. No games, no apps
-  and no system image of the maker's.
-- A list of its files with size and sha256, the firmware version, and where it
-  came from.
-- The files as the maker published them. Changes that Thimsy makes are applied
-  by the installer and are not part of a pack.
+- The whole original firmware archive, byte-identical to what the maker
+  published, including every variant in the source release (card sizes,
+  ADB-root builds, update and delta packages). Non-firmware assets such as
+  SDKs are excluded and the exclusion is recorded.
+- Files over 1,900 MiB are split into `.part001`, `.part002`, ... pieces to
+  fit GitHub's 2 GiB release-asset limit; reassembly is plain concatenation
+  in part order, with sha256 for each part and for the reassembled whole.
+- `SHA256SUMS.txt` and `provenance.json`: where the firmware was originally
+  sourced, how its integrity was verified (sha256 and size, compared with
+  the source-published checksum or asset digest where one exists), and how
+  and when it was verified as the latest available version.
 
-Packs are published as releases, one per device and version. A published pack
-is never changed: a correction gets a new version.
+The full method is in [docs/RELEASE-PROCESS.md](docs/RELEASE-PROCESS.md).
+A published release is never silently changed: a correction gets a new
+release with the reason documented. Firmware whose newest version cannot be
+sourced or verified waits rather than being published as an older version.
 
 ## Who owns these files
 
@@ -29,7 +38,11 @@ taken down.
 
 ## Devices
 
-| Device | Chip | Id | Pack |
+The Android devices the installer knows; "not added" means no release yet.
+Every published release, including Linux devices, is in
+[RELEASES.md](RELEASES.md).
+
+| Device | Chip | Id | Release |
 |---|---|---|---|
 | Anbernic RG Cube | Unisoc T820 | `anbernic-rg-cube` | not added |
 | Anbernic RG556 | Unisoc T820 | `anbernic-rg556` | not added |
@@ -56,10 +69,10 @@ taken down.
 | AYANEO Pocket Air Mini | MediaTek Helio G90T | `ayaneo-pocket-air-mini` | not added |
 | GameMT E6 MAX | Allwinner A527 | `gamemt-e6-max` | not added |
 | MANGMI Air X | Qualcomm Snapdragon 662 | `mangmi-air-x` | not added |
-| TrimUI Brick | Allwinner A133P | `trimui-brick` | not added |
-| MagicX Mini Zero 28 | Allwinner A133P | `magicx-mini-zero-28` | not added |
-| MagicX XU20 V32 | Allwinner A133P | `magicx-xu20-v32` | not added |
-| MagicX Zero 40 | Allwinner A133P | `magicx-zero-40` | not added |
+| TrimUI Brick | Allwinner A133P | `trimui-brick` | [1.1.1 (20251126)](https://github.com/KristopherTadlock/thimsy-firmware/releases/tag/trimui-brick/linux-1-1-1-20251126) |
+| MagicX Mini Zero 28 | Allwinner A133P | `magicx-mini-zero-28` | [2.1](https://github.com/KristopherTadlock/thimsy-firmware/releases/tag/magicx-mini-zero-28/android-2-1) |
+| MagicX XU20 V32 | Allwinner A133P | `magicx-xu20-v32` | [1 (2025-09-12 update)](https://github.com/KristopherTadlock/thimsy-firmware/releases/tag/magicx-xu20-v32/android-1-2025-09-12-update) |
+| MagicX Zero 40 | Allwinner A133P | `magicx-zero-40` | [1](https://github.com/KristopherTadlock/thimsy-firmware/releases/tag/magicx-zero-40/android-1) |
 | GKD 350H Ultra | Rockchip RK3576S | `gkd-350h-ultra` | not added |
 
 The list is being extended.

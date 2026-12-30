@@ -1,0 +1,1549 @@
+{
+ "generated": "2026-12-29",
+ "repository": "KristopherTadlock/thimsy-firmware",
+ "releases": [
+  {
+   "device": "trimui-smart",
+   "device_name": "TrimUI Smart",
+   "os": "linux",
+   "version": "1.0.0 (20240511)",
+   "version_slug": "1-0-0-20240511",
+   "release_tag": "trimui-smart/linux-1-0-0-20240511",
+   "release_title": "TrimUI Smart \u2014 Linux 1.0.0 (20240511)",
+   "source_url": "https://github.com/trimui/firmware_smart/releases/download/v1.0.0/sd_image_recovery_tg2040_trimui_smart_20240510.7z",
+   "source_page": "https://trimui.com/pages/trimui-smart-firmware",
+   "publisher": "maker",
+   "retrieved_date": "2026-12-29",
+   "timezone": "America/Los_Angeles",
+   "latest_verification": {
+    "date": "2026-12-29",
+    "timezone": "America/Los_Angeles",
+    "method": "Maker firmware page (parent-verified 2026-12-29: v1.0.0 20240511 first/only) + official GitHub release list trimui/firmware_smart via GitHub API",
+    "listing_url": "https://api.github.com/repos/trimui/firmware_smart/releases?per_page=20",
+    "newest_seen": "v1.0.0 (release name 'firmware - v1.0.0 20240511', published 2024-06-18)",
+    "evidence": "Release list contains exactly one release: tag v1.0.0, draft=false, prerelease=false, published_at 2024-06-18T12:32:53Z. Queue version matches; note filenames carry 20240510 while release name/page say 20240511."
+   },
+   "source_metadata_recheck_at_download": {
+    "repo": "trimui/firmware_smart",
+    "tag": "v1.0.0",
+    "release_id": 161067643,
+    "published_at": "2024-06-18T12:32:53Z",
+    "updated_at": "2024-06-18T12:32:53Z",
+    "assets": {
+     "sd_image_recovery_tg2040_trimui_smart_20240510.7z": {
+      "id": 174482624,
+      "size": 73434728,
+      "digest": null,
+      "created_at": "2024-06-18T12:28:11Z",
+      "updated_at": "2024-06-18T12:32:22Z"
+     },
+     "trimui_tg2040_v1.0.0_20240510.7z": {
+      "id": 174481994,
+      "size": 59761020,
+      "digest": null,
+      "created_at": "2024-06-18T12:24:11Z",
+      "updated_at": "2024-06-18T12:28:11Z"
+     }
+    }
+   },
+   "published_checksum": null,
+   "integrity": "sha256 + byte size computed on laptop after download; compared with GitHub source asset digest where published; archive contents listed (names only) for device/version identity; nothing extracted or executed",
+   "manifest_check": null,
+   "files": [
+    {
+     "original_filename": "sd_image_recovery_tg2040_trimui_smart_20240510.7z",
+     "release_asset_name": "sd_image_recovery_tg2040_trimui_smart_20240510.7z",
+     "source_url": "https://github.com/trimui/firmware_smart/releases/download/v1.0.0/sd_image_recovery_tg2040_trimui_smart_20240510.7z",
+     "size": 73434728,
+     "sha256": "20dd7c59b19cf845d2f2756f2c1f9f1679ee4cae6673da1775d6f16d3402a7c0",
+     "github_digest": null,
+     "digest_result": "no published digest; size matches source API, own sha256 recorded",
+     "download": "pilot-reused",
+     "variant": "SD recovery image",
+     "archive_listing": {
+      "entry_count": 8,
+      "top_level_names": [
+       "sd_image_recovery_tg2040_trimui_smart"
+      ],
+      "first_entries": [
+       "sd_image_recovery_tg2040_trimui_smart",
+       "sd_image_recovery_tg2040_trimui_smart\\clear_rescure_sd_PhoenixCard4.1.7z",
+       "sd_image_recovery_tg2040_trimui_smart\\release_note_tg2040_trimui_smart_20240511.txt",
+       "sd_image_recovery_tg2040_trimui_smart\\sd_recovery_readme_how_to.txt",
+       "sd_image_recovery_tg2040_trimui_smart\\sd_recovery_tg2040_TRIMUI_Smart_1.0.0_20240510.img",
+       "sd_image_recovery_tg2040_trimui_smart\\__________.txt",
+       "sd_image_recovery_tg2040_trimui_smart\\_______tg2040_trimui_smart_20240511.txt",
+       "sd_image_recovery_tg2040_trimui_smart\\Win32DiskImager2.0.1.8.exe"
+      ]
+     }
+    },
+    {
+     "original_filename": "trimui_tg2040_v1.0.0_20240510.7z",
+     "release_asset_name": "trimui_tg2040_v1.0.0_20240510.7z",
+     "source_url": "https://github.com/trimui/firmware_smart/releases/download/v1.0.0/trimui_tg2040_v1.0.0_20240510.7z",
+     "size": 59761020,
+     "sha256": "e1b2da4a782c35f67908592d02dc95a5576eed23d3750cce30c650c7369bca5b",
+     "github_digest": null,
+     "digest_result": "no published digest; size matches source API, own sha256 recorded",
+     "download": "downloaded",
+     "variant": "update package; Update package beside the SD recovery image; queue listed only the recovery image. Proposed: include both.",
+     "archive_listing": {
+      "entry_count": 7,
+      "top_level_names": [
+       "release_note_tg2040_trimui_smart_20240511.txt",
+       "Trimui Smart ______.png",
+       "TRIMUI Smart________.txt",
+       "trimui_tg2040.awimg",
+       "_______tg2040_trimui_smart_20240511.txt",
+       "TRIMUI Smart Firmware Upgrade Guide.png",
+       "phoenixSuit_windows_V1.19.zip"
+      ],
+      "first_entries": [
+       "release_note_tg2040_trimui_smart_20240511.txt",
+       "Trimui Smart ______.png",
+       "TRIMUI Smart________.txt",
+       "trimui_tg2040.awimg",
+       "_______tg2040_trimui_smart_20240511.txt",
+       "TRIMUI Smart Firmware Upgrade Guide.png",
+       "phoenixSuit_windows_V1.19.zip"
+      ]
+     }
+    }
+   ],
+   "excluded_source_assets": [],
+   "split": null,
+   "notes": "No GitHub asset digest (digest=null) and no maker checksum seen; integrity = own sha256 + size match to API.",
+   "release_url": "https://github.com/KristopherTadlock/thimsy-firmware/releases/tag/trimui-smart/linux-1-0-0-20240511",
+   "release_id": 502862714,
+   "release_assets": [
+    {
+     "name": "sd_image_recovery_tg2040_trimui_smart_20240510.7z",
+     "size": 73434728,
+     "sha256": "20dd7c59b19cf845d2f2756f2c1f9f1679ee4cae6673da1775d6f16d3402a7c0",
+     "github_digest": "sha256:20dd7c59b19cf845d2f2756f2c1f9f1679ee4cae6673da1775d6f16d3402a7c0"
+    },
+    {
+     "name": "trimui_tg2040_v1.0.0_20240510.7z",
+     "size": 59761020,
+     "sha256": "e1b2da4a782c35f67908592d02dc95a5576eed23d3750cce30c650c7369bca5b",
+     "github_digest": "sha256:e1b2da4a782c35f67908592d02dc95a5576eed23d3750cce30c650c7369bca5b"
+    },
+    {
+     "name": "SHA256SUMS.txt",
+     "size": 217,
+     "sha256": "797de7e6b44c82ef1bf02fb6737d66e4aeca26bbca5149266deb0f8fc06be5f5",
+     "github_digest": "sha256:797de7e6b44c82ef1bf02fb6737d66e4aeca26bbca5149266deb0f8fc06be5f5"
+    },
+    {
+     "name": "provenance.json",
+     "size": 5164,
+     "sha256": "4700fa5faab12763360a923b8e77e3633c17686b3cb568ea68f1b3f689f5eebd",
+     "github_digest": "sha256:4700fa5faab12763360a923b8e77e3633c17686b3cb568ea68f1b3f689f5eebd"
+    }
+   ],
+   "primary_sha256": "20dd7c59b19cf845d2f2756f2c1f9f1679ee4cae6673da1775d6f16d3402a7c0"
+  },
+  {
+   "device": "trimui-brick-pro",
+   "device_name": "TrimUI Brick Pro",
+   "os": "linux",
+   "version": "1.1.1 (20260717)",
+   "version_slug": "1-1-1-20260717",
+   "release_tag": "trimui-brick-pro/linux-1-1-1-20260717",
+   "release_title": "TrimUI Brick Pro \u2014 Linux 1.1.1 (20260717)",
+   "source_url": "https://github.com/trimui/firmware_brickpro/releases/download/v1.1.1-20260717/sd_recovery_tg4040_brick_pro_v1.1.1_20260717.7z",
+   "source_page": "https://github.com/trimui/firmware_brickpro/releases/tag/v1.1.1-20260717",
+   "publisher": "maker",
+   "retrieved_date": "2026-12-29",
+   "timezone": "America/Los_Angeles",
+   "latest_verification": {
+    "date": "2026-12-29",
+    "timezone": "America/Los_Angeles",
+    "method": "Official GitHub release list trimui/firmware_brickpro via GitHub API + release page",
+    "listing_url": "https://api.github.com/repos/trimui/firmware_brickpro/releases?per_page=20",
+    "newest_seen": "v1.1.1-20260717 (published 2026-07-18)",
+    "evidence": "Release list contains exactly one release: tag v1.1.1-20260717, draft=false, prerelease=false, published_at 2026-07-18T07:12:28Z. Queue version is newest and only."
+   },
+   "source_metadata_recheck_at_download": {
+    "repo": "trimui/firmware_brickpro",
+    "tag": "v1.1.1-20260717",
+    "release_id": 356043948,
+    "published_at": "2026-07-18T07:12:28Z",
+    "updated_at": "2026-07-18T07:12:28Z",
+    "assets": {
+     "sd_recovery_tg4040_brick_pro_v1.1.1_20260717.7z": {
+      "id": 481257401,
+      "size": 154211740,
+      "digest": "sha256:385cd2affdd9f6d73421012c8c6a78ef601f69589d5addb6b0a6b01b335102d1",
+      "created_at": "2026-07-18T07:11:56Z",
+      "updated_at": "2026-07-18T07:12:21Z"
+     },
+     "trimui_tg4040_20260717_v1.1.1.7z": {
+      "id": 481257169,
+      "size": 133262803,
+      "digest": "sha256:36189b7966717c520901e6ef7318d1b092067598959b030cc0fd66b0747e5585",
+      "created_at": "2026-07-18T07:11:33Z",
+      "updated_at": "2026-07-18T07:11:56Z"
+     }
+    }
+   },
+   "published_checksum": "GitHub asset digests (sha256) per asset; no separate maker checksum seen",
+   "integrity": "sha256 + byte size computed on laptop after download; compared with GitHub source asset digest where published; archive contents listed (names only) for device/version identity; nothing extracted or executed",
+   "manifest_check": null,
+   "files": [
+    {
+     "original_filename": "sd_recovery_tg4040_brick_pro_v1.1.1_20260717.7z",
+     "release_asset_name": "sd_recovery_tg4040_brick_pro_v1.1.1_20260717.7z",
+     "source_url": "https://github.com/trimui/firmware_brickpro/releases/download/v1.1.1-20260717/sd_recovery_tg4040_brick_pro_v1.1.1_20260717.7z",
+     "size": 154211740,
+     "sha256": "385cd2affdd9f6d73421012c8c6a78ef601f69589d5addb6b0a6b01b335102d1",
+     "github_digest": "sha256:385cd2affdd9f6d73421012c8c6a78ef601f69589d5addb6b0a6b01b335102d1",
+     "digest_result": "match",
+     "download": "downloaded",
+     "variant": "SD recovery image",
+     "archive_listing": {
+      "entry_count": 8,
+      "top_level_names": [
+       "sd_recovery_tg4040_brick_pro_v1.1.1_20260717"
+      ],
+      "first_entries": [
+       "sd_recovery_tg4040_brick_pro_v1.1.1_20260717",
+       "sd_recovery_tg4040_brick_pro_v1.1.1_20260717\\clear_rescure_sd_PhoenixCard4.1.7z",
+       "sd_recovery_tg4040_brick_pro_v1.1.1_20260717\\release_note_tg4040_brickpro_20260717.txt",
+       "sd_recovery_tg4040_brick_pro_v1.1.1_20260717\\sd_recovery_readme.txt",
+       "sd_recovery_tg4040_brick_pro_v1.1.1_20260717\\sd_recovery_tg4040_brickpro_ver1.1.1_20260717.img",
+       "sd_recovery_tg4040_brick_pro_v1.1.1_20260717\\__________.txt",
+       "sd_recovery_tg4040_brick_pro_v1.1.1_20260717\\_______tg4040_brickpro_20260717.txt",
+       "sd_recovery_tg4040_brick_pro_v1.1.1_20260717\\Win32DiskImager2.0.1.8.exe"
+      ]
+     }
+    },
+    {
+     "original_filename": "trimui_tg4040_20260717_v1.1.1.7z",
+     "release_asset_name": "trimui_tg4040_20260717_v1.1.1.7z",
+     "source_url": "https://github.com/trimui/firmware_brickpro/releases/download/v1.1.1-20260717/trimui_tg4040_20260717_v1.1.1.7z",
+     "size": 133262803,
+     "sha256": "36189b7966717c520901e6ef7318d1b092067598959b030cc0fd66b0747e5585",
+     "github_digest": "sha256:36189b7966717c520901e6ef7318d1b092067598959b030cc0fd66b0747e5585",
+     "digest_result": "match",
+     "download": "downloaded",
+     "variant": "update package; Update package beside SD recovery; included both.",
+     "archive_listing": {
+      "entry_count": 6,
+      "top_level_names": [
+       "trimui_tg4040_20260717_v1.1.1"
+      ],
+      "first_entries": [
+       "trimui_tg4040_20260717_v1.1.1",
+       "trimui_tg4040_20260717_v1.1.1\\release_note_tg4040_brickpro_20260717.txt",
+       "trimui_tg4040_20260717_v1.1.1\\Trimui Brick Pro Firmware Upgrade Guide.png",
+       "trimui_tg4040_20260717_v1.1.1\\Trimui Brick Pro ______.png",
+       "trimui_tg4040_20260717_v1.1.1\\trimui_tg4040.awimg",
+       "trimui_tg4040_20260717_v1.1.1\\_______tg4040_brickpro_20260717.txt"
+      ]
+     }
+    }
+   ],
+   "excluded_source_assets": [],
+   "split": null,
+   "notes": null,
+   "release_url": "https://github.com/KristopherTadlock/thimsy-firmware/releases/tag/trimui-brick-pro/linux-1-1-1-20260717",
+   "release_id": 502874586,
+   "release_assets": [
+    {
+     "name": "sd_recovery_tg4040_brick_pro_v1.1.1_20260717.7z",
+     "size": 154211740,
+     "sha256": "385cd2affdd9f6d73421012c8c6a78ef601f69589d5addb6b0a6b01b335102d1",
+     "github_digest": "sha256:385cd2affdd9f6d73421012c8c6a78ef601f69589d5addb6b0a6b01b335102d1"
+    },
+    {
+     "name": "trimui_tg4040_20260717_v1.1.1.7z",
+     "size": 133262803,
+     "sha256": "36189b7966717c520901e6ef7318d1b092067598959b030cc0fd66b0747e5585",
+     "github_digest": "sha256:36189b7966717c520901e6ef7318d1b092067598959b030cc0fd66b0747e5585"
+    },
+    {
+     "name": "SHA256SUMS.txt",
+     "size": 215,
+     "sha256": "8e6706b5c3621e8c53f7b02f37c93576b3cecea4558653aa5c97adb3678795b2",
+     "github_digest": "sha256:8e6706b5c3621e8c53f7b02f37c93576b3cecea4558653aa5c97adb3678795b2"
+    },
+    {
+     "name": "provenance.json",
+     "size": 5092,
+     "sha256": "d980639be6981210b2de4d7e1bbd5382b557a36e45d2d2f0f1f0203f60dbeee6",
+     "github_digest": "sha256:d980639be6981210b2de4d7e1bbd5382b557a36e45d2d2f0f1f0203f60dbeee6"
+    }
+   ],
+   "primary_sha256": "385cd2affdd9f6d73421012c8c6a78ef601f69589d5addb6b0a6b01b335102d1"
+  },
+  {
+   "device": "funkey-s",
+   "device_name": "FunKey S",
+   "os": "linux",
+   "version": "2.3.0",
+   "version_slug": "2-3-0",
+   "release_tag": "funkey-s/linux-2-3-0",
+   "release_title": "FunKey S \u2014 Linux 2.3.0",
+   "source_url": "https://github.com/FunKey-Project/FunKey-OS/releases/download/FunKey-OS-2.3.0/FunKey-sdcard-2.3.0.img",
+   "source_page": "https://github.com/FunKey-Project/FunKey-OS/releases/tag/FunKey-OS-2.3.0",
+   "publisher": "maker",
+   "retrieved_date": "2026-12-29",
+   "timezone": "America/Los_Angeles",
+   "latest_verification": {
+    "date": "2026-12-29",
+    "timezone": "America/Los_Angeles",
+    "method": "Official GitHub release list FunKey-Project/FunKey-OS via GitHub API + release page",
+    "listing_url": "https://api.github.com/repos/FunKey-Project/FunKey-OS/releases?per_page=20",
+    "newest_seen": "FunKey-OS-2.3.0 (published 2021-06-25), followed by 2.2.0 (2021-04-23)",
+    "evidence": "First/newest release is tag FunKey-OS-2.3.0, draft=false, prerelease=false, published_at 2021-06-25T14:36:36Z; next is 2.2.0. Queue version is newest."
+   },
+   "source_metadata_recheck_at_download": {
+    "repo": "FunKey-Project/FunKey-OS",
+    "tag": "FunKey-OS-2.3.0",
+    "release_id": 44891809,
+    "published_at": "2021-06-25T14:36:36Z",
+    "updated_at": "2021-06-25T14:36:36Z",
+    "assets": {
+     "FunKey-rootfs-2.3.0.fwu": {
+      "id": 39220255,
+      "size": 134579712,
+      "digest": null,
+      "created_at": "2021-06-25T14:00:59Z",
+      "updated_at": "2021-06-25T14:08:53Z"
+     },
+     "FunKey-sdcard-2.3.0.img": {
+      "id": 39220590,
+      "size": 336592896,
+      "digest": null,
+      "created_at": "2021-06-25T14:08:53Z",
+      "updated_at": "2021-06-25T14:24:12Z"
+     },
+     "FunKey-sdk-2.3.0.tar.gz": {
+      "id": 39221443,
+      "size": 223063981,
+      "digest": null,
+      "created_at": "2021-06-25T14:25:42Z",
+      "updated_at": "2021-06-25T14:35:47Z"
+     }
+    }
+   },
+   "published_checksum": null,
+   "integrity": "sha256 + byte size computed on laptop after download; compared with GitHub source asset digest where published; archive contents listed (names only) for device/version identity; nothing extracted or executed",
+   "manifest_check": null,
+   "files": [
+    {
+     "original_filename": "FunKey-sdcard-2.3.0.img",
+     "release_asset_name": "FunKey-sdcard-2.3.0.img",
+     "source_url": "https://github.com/FunKey-Project/FunKey-OS/releases/download/FunKey-OS-2.3.0/FunKey-sdcard-2.3.0.img",
+     "size": 336592896,
+     "sha256": "8fde490d653a3a8e4d3c115668e3826d1493e74f1021c2f1447f643ceeec46d5",
+     "github_digest": null,
+     "digest_result": "no published digest; size matches source API, own sha256 recorded",
+     "download": "downloaded",
+     "variant": "SD card image",
+     "archive_listing": null
+    },
+    {
+     "original_filename": "FunKey-rootfs-2.3.0.fwu",
+     "release_asset_name": "FunKey-rootfs-2.3.0.fwu",
+     "source_url": "https://github.com/FunKey-Project/FunKey-OS/releases/download/FunKey-OS-2.3.0/FunKey-rootfs-2.3.0.fwu",
+     "size": 134579712,
+     "sha256": "0ba4eaddbca9908af1a62ea369a5a12f88af4a97e1d94203c0ace91833f2611c",
+     "github_digest": null,
+     "digest_result": "no published digest; size matches source API, own sha256 recorded",
+     "download": "downloaded",
+     "variant": "rootfs update package; Rootfs update package; included.",
+     "archive_listing": null
+    }
+   ],
+   "excluded_source_assets": [
+    {
+     "filename": "FunKey-sdk-2.3.0.tar.gz",
+     "size": 223063981,
+     "url": "https://github.com/FunKey-Project/FunKey-OS/releases/download/FunKey-OS-2.3.0/FunKey-sdk-2.3.0.tar.gz",
+     "note": "SDK, not firmware; proposed exclude, recorded for audit."
+    }
+   ],
+   "split": null,
+   "notes": "No GitHub asset digest (digest=null), no maker checksum seen.",
+   "release_url": "https://github.com/KristopherTadlock/thimsy-firmware/releases/tag/funkey-s/linux-2-3-0",
+   "release_id": 502879962,
+   "release_assets": [
+    {
+     "name": "FunKey-sdcard-2.3.0.img",
+     "size": 336592896,
+     "sha256": "8fde490d653a3a8e4d3c115668e3826d1493e74f1021c2f1447f643ceeec46d5",
+     "github_digest": "sha256:8fde490d653a3a8e4d3c115668e3826d1493e74f1021c2f1447f643ceeec46d5"
+    },
+    {
+     "name": "FunKey-rootfs-2.3.0.fwu",
+     "size": 134579712,
+     "sha256": "0ba4eaddbca9908af1a62ea369a5a12f88af4a97e1d94203c0ace91833f2611c",
+     "github_digest": "sha256:0ba4eaddbca9908af1a62ea369a5a12f88af4a97e1d94203c0ace91833f2611c"
+    },
+    {
+     "name": "SHA256SUMS.txt",
+     "size": 182,
+     "sha256": "d181918df197af76528099982f8bcf591ff4d7e49227ab890e49b1741b2542d9",
+     "github_digest": "sha256:d181918df197af76528099982f8bcf591ff4d7e49227ab890e49b1741b2542d9"
+    },
+    {
+     "name": "provenance.json",
+     "size": 3792,
+     "sha256": "0b30eda848e6f477d300ebbc89a53dcccddc41d43c1ce5fc6d164629dd9b0939",
+     "github_digest": "sha256:0b30eda848e6f477d300ebbc89a53dcccddc41d43c1ce5fc6d164629dd9b0939"
+    }
+   ],
+   "primary_sha256": "8fde490d653a3a8e4d3c115668e3826d1493e74f1021c2f1447f643ceeec46d5"
+  },
+  {
+   "device": "trimui-brick-hammer-pro-u",
+   "device_name": "TrimUI Brick Hammer Pro U",
+   "os": "android",
+   "version": "20261207.105831 (Android 15)",
+   "version_slug": "20261207-105831-android-15",
+   "release_tag": "trimui-brick-hammer-pro-u/android-20261207-105831-android-15",
+   "release_title": "TrimUI Brick Hammer Pro U \u2014 Android 20261207.105831 (Android 15)",
+   "source_url": "https://github.com/trimui/ota/releases/download/tg4070/trimui_tg4070_full_20261207.105831.zip",
+   "source_page": "https://github.com/trimui/ota/releases/tag/tg4070",
+   "publisher": "maker",
+   "retrieved_date": "2026-12-29",
+   "timezone": "America/Los_Angeles",
+   "latest_verification": {
+    "date": "2026-12-29",
+    "timezone": "America/Los_Angeles",
+    "method": "Maker OTA channel release tag tg4070 in trimui/ota via GitHub API + release page (marked Latest)",
+    "listing_url": "https://api.github.com/repos/trimui/ota/releases/tags/tg4070",
+    "newest_seen": "Full package 20261207.105831 (assets uploaded 2026-12-10); all three delta packages also target 20261207.105831",
+    "evidence": "Tag tg4070 (draft=false, prerelease=false, created 2026-11-14, updated_at 2026-12-10T08:33:06Z) is the stable OTA channel, overwritten per release. Assets: manifest.json, full_20261207.105831, and deltas from 20261119.105607 / 20261125.155812 / 20261205.110519 all to 20261207.105831 \u2014 no newer build present. Queue version is newest full package. Channel is mutable: re-verify manifest/assets immediately before download and record asset ids/digests."
+   },
+   "source_metadata_recheck_at_download": {
+    "repo": "trimui/ota",
+    "tag": "tg4070",
+    "release_id": 445435266,
+    "published_at": "2026-11-14T16:37:36Z",
+    "updated_at": "2026-12-10T08:33:06Z",
+    "assets": {
+     "manifest.json": {
+      "id": 859377896,
+      "size": 4114,
+      "digest": "sha256:76f957a6476e227314894d536bceb5c3bc158d6708d294c57c9c0aeb5dd9240a",
+      "created_at": "2026-12-10T08:21:45Z",
+      "updated_at": "2026-12-10T08:21:45Z"
+     },
+     "trimui_tg4070_delta_20261119.105607_to_20261207.105831.zip": {
+      "id": 859417853,
+      "size": 1583783,
+      "digest": "sha256:ea6396217dd33183dba58edd6fdcb7a32d01cae363c5d528f0705f84e3540eb2",
+      "created_at": "2026-12-10T08:32:57Z",
+      "updated_at": "2026-12-10T08:32:59Z"
+     },
+     "trimui_tg4070_delta_20261125.155812_to_20261207.105831.zip": {
+      "id": 859418074,
+      "size": 1579138,
+      "digest": "sha256:9ae48ebe3a1b3c921307b424bf8751186db6dda271f962823c5257633a5daa91",
+      "created_at": "2026-12-10T08:33:01Z",
+      "updated_at": "2026-12-10T08:33:03Z"
+     },
+     "trimui_tg4070_delta_20261205.110519_to_20261207.105831.zip": {
+      "id": 859418307,
+      "size": 455161,
+      "digest": "sha256:f06f95bb4b0a843c5b8420a4beadd43e7f620d2413590bb4212eb2f5555605a3",
+      "created_at": "2026-12-10T08:33:05Z",
+      "updated_at": "2026-12-10T08:33:06Z"
+     },
+     "trimui_tg4070_full_20261207.105831.zip": {
+      "id": 859378089,
+      "size": 1754537584,
+      "digest": "sha256:7f4cf7141332ef24c0ef7c4d8191881ecc4f519c319d77854e4fdcbf62ae44cd",
+      "created_at": "2026-12-10T08:21:48Z",
+      "updated_at": "2026-12-10T08:32:55Z"
+     }
+    }
+   },
+   "published_checksum": "GitHub asset digests (sha256) per asset; manifest.json may carry maker checksums \u2014 check after download (not downloaded here)",
+   "integrity": "sha256 + byte size computed on laptop after download; compared with GitHub source asset digest where published; archive contents listed (names only) for device/version identity; nothing extracted or executed",
+   "manifest_check": "manifest.json content recorded in provenance; values matching downloaded files: trimui_tg4070_full_20261207.105831.zip sha256, trimui_tg4070_full_20261207.105831.zip size, trimui_tg4070_delta_20261119.105607_to_20261207.105831.zip sha256, trimui_tg4070_delta_20261119.105607_to_20261207.105831.zip size, trimui_tg4070_delta_20261125.155812_to_20261207.105831.zip sha256, trimui_tg4070_delta_20261125.155812_to_20261207.105831.zip size, trimui_tg4070_delta_20261205.110519_to_20261207.105831.zip sha256, trimui_tg4070_delta_20261205.110519_to_20261207.105831.zip size",
+   "files": [
+    {
+     "original_filename": "trimui_tg4070_full_20261207.105831.zip",
+     "release_asset_name": "trimui_tg4070_full_20261207.105831.zip",
+     "source_url": "https://github.com/trimui/ota/releases/download/tg4070/trimui_tg4070_full_20261207.105831.zip",
+     "size": 1754537584,
+     "sha256": "7f4cf7141332ef24c0ef7c4d8191881ecc4f519c319d77854e4fdcbf62ae44cd",
+     "github_digest": "sha256:7f4cf7141332ef24c0ef7c4d8191881ecc4f519c319d77854e4fdcbf62ae44cd",
+     "digest_result": "match",
+     "download": "downloaded",
+     "variant": "full OTA package",
+     "archive_listing": {
+      "entry_count": 7,
+      "top_level_names": [
+       "META-INF",
+       "apex_info.pb",
+       "care_map.pb",
+       "payload.bin",
+       "payload_properties.txt"
+      ],
+      "first_entries": [
+       "META-INF\\com\\android\\metadata",
+       "META-INF\\com\\android\\metadata.pb",
+       "apex_info.pb",
+       "care_map.pb",
+       "payload.bin",
+       "payload_properties.txt",
+       "META-INF\\com\\android\\otacert"
+      ]
+     }
+    },
+    {
+     "original_filename": "manifest.json",
+     "release_asset_name": "manifest.json",
+     "source_url": "https://github.com/trimui/ota/releases/download/tg4070/manifest.json",
+     "size": 4114,
+     "sha256": "76f957a6476e227314894d536bceb5c3bc158d6708d294c57c9c0aeb5dd9240a",
+     "github_digest": "sha256:76f957a6476e227314894d536bceb5c3bc158d6708d294c57c9c0aeb5dd9240a",
+     "digest_result": "match",
+     "download": "downloaded",
+     "variant": "OTA channel manifest (provenance evidence); OTA channel manifest; included as provenance evidence.",
+     "archive_listing": null,
+     "manifest_content": {
+      "schema": 1,
+      "channel": "stable",
+      "model": "TG4070",
+      "base_url": "https://github.com/trimui/ota/releases/download/tg4070/",
+      "notes": {
+       "zh-CN": "\u56fa\u4ef6\u7248\u672c:  20261207\n=================================\n1. \u8bbe\u7f6e--\u663e\u793a \u65b0\u589e\u7cfb\u7edfDPI\u8bbe\u7f6e, \u65b0\u589e\u7ad6\u5c4f\u5f3a\u5236\u6a2a\u663e(\u586b\u5145\u9ed1\u8fb9).\n2. \u4fee\u6b63\u7ad6\u5c4f\u72b6\u6001\u4e0b\uff0c\u72b6\u6001\u680f\u7684\u901a\u77e5\u5de6\u53f3\u4fa7\u8d85\u51fa\u5c4f\u5e55\n3. \u8bbe\u7f6e-\u6309\u952e\u6620\u5c04 \u65b0\u589eL1/L2, R1/R2, F1/SELECT, F2/START\u4e92\u6362.\n4. \u8bbe\u7f6e--\u4e3b\u9875 \u65b0\u589e\u5e95\u90e8\u5bfc\u822a\u680f\u8bbe\u7f6e: \u4e09\u6309\u94ae\u6a21\u5f0f, \u624b\u52bf\u6a21\u5f0f\n5. \u8bbe\u7f6e--\u7cfb\u7edf--\u5f00\u53d1\u8005 \u65b0\u589e\u5173\u95ed\u8c37\u6b4c\u5e94\u7528\u9009\u9879\n6. \u4fee\u6b63\u5404\u4e2a\u8f93\u5165\u6cd5\u5f15\u8d77XY\u6309\u952e\u5931\u7075\u95ee\u9898\n7. \u4fee\u6b63\u975e\u5168\u5c4fapp\u5728 \"\u624b\u52bf\u5bfc\u822a\"\u72b6\u6001\u4e0b, \u4e0b\u65b9\u4e0d\u6ee1\u5c4f\u7684\u9ed1\u8fb9\u7684\u95ee\u9898.\n8. \u4fee\u6539OSD\u70b9\u51fb \"\u5f55\u5c4f\" \u9700\u8981\u4e24\u4e0b\u89e6\u53d1 ->\u70b9\u51fb\u76f4\u63a5\u5f55\u5236/\u505c\u6b62.",
+       "en": "Firmware version:  20261207\n=================================\n1. Trimui Station Settings -- Display: Added system DPI settings, added forced landscape display for portrait mode (with black borders filled)\n2. Fix the issue where notifications in the status bar extend beyond the screen on both the left and right sides when in portrait mode\n3. Settings - keymap: Added swap support for L1/L2, R1/R2, F1/SELECT, F2/START \n4. Settings -- Homepage: New bottom navigation bar settings: Three-button mode, Gesture mode\n5. Settings -- System -- Developer: Add option to disable Google apps\n6. Fix the issue of XY button malfunction caused by various input methods\n7. Fixed the issue of black bars below the non-full-screen app in \"Gesture Navigation\" mode\n8. Modify the OSD to trigger by double-clicking \"Record Screen\" -> single-click to start recording/stop"
+      },
+      "firmware": {
+       "enabled": true,
+       "display_id": "TRIMUI BrickPro U Android update 20261207",
+       "post_incremental": "eng.TRIMUI.20261207.105831",
+       "post_fingerprint": "TRIMUI/TG4070/TG4070:15/AQ3A.241114.001/eng.TRIMUI.20261207.105831:user/release-keys",
+       "post_sdk": 35,
+       "post_security_patch": "2025-08-05",
+       "packages": [
+        {
+         "type": "full",
+         "file": "firmware/trimui_tg4070_full_20261207.105831.zip",
+         "url": "https://github.com/trimui/ota/releases/download/tg4070/trimui_tg4070_full_20261207.105831.zip",
+         "sha256": "7f4cf7141332ef24c0ef7c4d8191881ecc4f519c319d77854e4fdcbf62ae44cd",
+         "size": 1754537584
+        },
+        {
+         "type": "delta",
+         "file": "firmware/trimui_tg4070_delta_20261119.105607_to_20261207.105831.zip",
+         "url": "https://github.com/trimui/ota/releases/download/tg4070/trimui_tg4070_delta_20261119.105607_to_20261207.105831.zip",
+         "sha256": "ea6396217dd33183dba58edd6fdcb7a32d01cae363c5d528f0705f84e3540eb2",
+         "size": 1583783,
+         "base_display_id": "",
+         "base_incremental": "eng.TRIMUI.20261119.105607",
+         "base_fingerprint": "TRIMUI/TG4070/TG4070:15/AQ3A.241114.001/eng.TRIMUI.20261119.105607:user/release-keys"
+        },
+        {
+         "type": "delta",
+         "file": "firmware/trimui_tg4070_delta_20261125.155812_to_20261207.105831.zip",
+         "url": "https://github.com/trimui/ota/releases/download/tg4070/trimui_tg4070_delta_20261125.155812_to_20261207.105831.zip",
+         "sha256": "9ae48ebe3a1b3c921307b424bf8751186db6dda271f962823c5257633a5daa91",
+         "size": 1579138,
+         "base_display_id": "",
+         "base_incremental": "eng.TRIMUI.20261125.155812",
+         "base_fingerprint": "TRIMUI/TG4070/TG4070:15/AQ3A.241114.001/eng.TRIMUI.20261125.155812:user/release-keys"
+        },
+        {
+         "type": "delta",
+         "file": "firmware/trimui_tg4070_delta_20261205.110519_to_20261207.105831.zip",
+         "url": "https://github.com/trimui/ota/releases/download/tg4070/trimui_tg4070_delta_20261205.110519_to_20261207.105831.zip",
+         "sha256": "f06f95bb4b0a843c5b8420a4beadd43e7f620d2413590bb4212eb2f5555605a3",
+         "size": 455161,
+         "base_display_id": "",
+         "base_incremental": "eng.TRIMUI.20261205.110519",
+         "base_fingerprint": "TRIMUI/TG4070/TG4070:15/AQ3A.241114.001/eng.TRIMUI.20261205.110519:user/release-keys"
+        }
+       ]
+      },
+      "apps": []
+     }
+    },
+    {
+     "original_filename": "trimui_tg4070_delta_20261119.105607_to_20261207.105831.zip",
+     "release_asset_name": "trimui_tg4070_delta_20261119.105607_to_20261207.105831.zip",
+     "source_url": "https://github.com/trimui/ota/releases/download/tg4070/trimui_tg4070_delta_20261119.105607_to_20261207.105831.zip",
+     "size": 1583783,
+     "sha256": "ea6396217dd33183dba58edd6fdcb7a32d01cae363c5d528f0705f84e3540eb2",
+     "github_digest": "sha256:ea6396217dd33183dba58edd6fdcb7a32d01cae363c5d528f0705f84e3540eb2",
+     "digest_result": "match",
+     "download": "downloaded",
+     "variant": "delta update package; Delta update to same build; included for completeness.",
+     "archive_listing": {
+      "entry_count": 7,
+      "top_level_names": [
+       "META-INF",
+       "apex_info.pb",
+       "care_map.pb",
+       "payload.bin",
+       "payload_properties.txt"
+      ],
+      "first_entries": [
+       "META-INF\\com\\android\\metadata",
+       "META-INF\\com\\android\\metadata.pb",
+       "apex_info.pb",
+       "care_map.pb",
+       "payload.bin",
+       "payload_properties.txt",
+       "META-INF\\com\\android\\otacert"
+      ]
+     }
+    },
+    {
+     "original_filename": "trimui_tg4070_delta_20261125.155812_to_20261207.105831.zip",
+     "release_asset_name": "trimui_tg4070_delta_20261125.155812_to_20261207.105831.zip",
+     "source_url": "https://github.com/trimui/ota/releases/download/tg4070/trimui_tg4070_delta_20261125.155812_to_20261207.105831.zip",
+     "size": 1579138,
+     "sha256": "9ae48ebe3a1b3c921307b424bf8751186db6dda271f962823c5257633a5daa91",
+     "github_digest": "sha256:9ae48ebe3a1b3c921307b424bf8751186db6dda271f962823c5257633a5daa91",
+     "digest_result": "match",
+     "download": "downloaded",
+     "variant": "delta update package",
+     "archive_listing": {
+      "entry_count": 7,
+      "top_level_names": [
+       "META-INF",
+       "apex_info.pb",
+       "care_map.pb",
+       "payload.bin",
+       "payload_properties.txt"
+      ],
+      "first_entries": [
+       "META-INF\\com\\android\\metadata",
+       "META-INF\\com\\android\\metadata.pb",
+       "apex_info.pb",
+       "care_map.pb",
+       "payload.bin",
+       "payload_properties.txt",
+       "META-INF\\com\\android\\otacert"
+      ]
+     }
+    },
+    {
+     "original_filename": "trimui_tg4070_delta_20261205.110519_to_20261207.105831.zip",
+     "release_asset_name": "trimui_tg4070_delta_20261205.110519_to_20261207.105831.zip",
+     "source_url": "https://github.com/trimui/ota/releases/download/tg4070/trimui_tg4070_delta_20261205.110519_to_20261207.105831.zip",
+     "size": 455161,
+     "sha256": "f06f95bb4b0a843c5b8420a4beadd43e7f620d2413590bb4212eb2f5555605a3",
+     "github_digest": "sha256:f06f95bb4b0a843c5b8420a4beadd43e7f620d2413590bb4212eb2f5555605a3",
+     "digest_result": "match",
+     "download": "downloaded",
+     "variant": "delta update package",
+     "archive_listing": {
+      "entry_count": 7,
+      "top_level_names": [
+       "META-INF",
+       "apex_info.pb",
+       "care_map.pb",
+       "payload.bin",
+       "payload_properties.txt"
+      ],
+      "first_entries": [
+       "META-INF\\com\\android\\metadata",
+       "META-INF\\com\\android\\metadata.pb",
+       "apex_info.pb",
+       "care_map.pb",
+       "payload.bin",
+       "payload_properties.txt",
+       "META-INF\\com\\android\\otacert"
+      ]
+     }
+    }
+   ],
+   "excluded_source_assets": [],
+   "split": null,
+   "notes": null,
+   "release_url": "https://github.com/KristopherTadlock/thimsy-firmware/releases/tag/trimui-brick-hammer-pro-u/android-20261207-105831-android-15",
+   "release_id": 502889993,
+   "release_assets": [
+    {
+     "name": "trimui_tg4070_full_20261207.105831.zip",
+     "size": 1754537584,
+     "sha256": "7f4cf7141332ef24c0ef7c4d8191881ecc4f519c319d77854e4fdcbf62ae44cd",
+     "github_digest": "sha256:7f4cf7141332ef24c0ef7c4d8191881ecc4f519c319d77854e4fdcbf62ae44cd"
+    },
+    {
+     "name": "manifest.json",
+     "size": 4114,
+     "sha256": "76f957a6476e227314894d536bceb5c3bc158d6708d294c57c9c0aeb5dd9240a",
+     "github_digest": "sha256:76f957a6476e227314894d536bceb5c3bc158d6708d294c57c9c0aeb5dd9240a"
+    },
+    {
+     "name": "trimui_tg4070_delta_20261119.105607_to_20261207.105831.zip",
+     "size": 1583783,
+     "sha256": "ea6396217dd33183dba58edd6fdcb7a32d01cae363c5d528f0705f84e3540eb2",
+     "github_digest": "sha256:ea6396217dd33183dba58edd6fdcb7a32d01cae363c5d528f0705f84e3540eb2"
+    },
+    {
+     "name": "trimui_tg4070_delta_20261125.155812_to_20261207.105831.zip",
+     "size": 1579138,
+     "sha256": "9ae48ebe3a1b3c921307b424bf8751186db6dda271f962823c5257633a5daa91",
+     "github_digest": "sha256:9ae48ebe3a1b3c921307b424bf8751186db6dda271f962823c5257633a5daa91"
+    },
+    {
+     "name": "trimui_tg4070_delta_20261205.110519_to_20261207.105831.zip",
+     "size": 455161,
+     "sha256": "f06f95bb4b0a843c5b8420a4beadd43e7f620d2413590bb4212eb2f5555605a3",
+     "github_digest": "sha256:f06f95bb4b0a843c5b8420a4beadd43e7f620d2413590bb4212eb2f5555605a3"
+    },
+    {
+     "name": "SHA256SUMS.txt",
+     "size": 565,
+     "sha256": "41665524704b0adc4674aeed45635513b701d315de7bf49af2e8da6dbbb38122",
+     "github_digest": "sha256:41665524704b0adc4674aeed45635513b701d315de7bf49af2e8da6dbbb38122"
+    },
+    {
+     "name": "provenance.json",
+     "size": 13879,
+     "sha256": "a1087b997501eb6e8f240b881170d41c2e06c39636f869bc2ade21712f8140e1",
+     "github_digest": "sha256:a1087b997501eb6e8f240b881170d41c2e06c39636f869bc2ade21712f8140e1"
+    }
+   ],
+   "primary_sha256": "7f4cf7141332ef24c0ef7c4d8191881ecc4f519c319d77854e4fdcbf62ae44cd"
+  },
+  {
+   "device": "trimui-brick",
+   "device_name": "TrimUI Brick / Brick Hammer",
+   "os": "linux",
+   "version": "1.1.1 (20251126)",
+   "version_slug": "1-1-1-20251126",
+   "release_tag": "trimui-brick/linux-1-1-1-20251126",
+   "release_title": "TrimUI Brick / Brick Hammer \u2014 Linux 1.1.1 (20251126)",
+   "source_url": "https://github.com/trimui/firmware_brick/releases/download/v1.1.1-20251126/sd_recovery_BRICK_tg3040_v1.1.1_20251126.zip",
+   "source_page": "https://trimui.com/pages/trimui-brick-firmware",
+   "publisher": "maker",
+   "retrieved_date": "2026-12-29",
+   "timezone": "America/Los_Angeles",
+   "latest_verification": {
+    "date": "2026-12-29",
+    "timezone": "America/Los_Angeles",
+    "method": "Maker firmware page (parent-verified 2026-12-29: 1.1.1-20251126 first, then 1.1.0, 1.0.6, 1.0.5; re-read same order) + official GitHub release list trimui/firmware_brick via GitHub API",
+    "listing_url": "https://api.github.com/repos/trimui/firmware_brick/releases?per_page=20",
+    "newest_seen": "v1.1.1-20251126 (published 2025-12-01), then v1.1.0-20250610",
+    "evidence": "First/newest GitHub release tag v1.1.1-20251126, draft=false, prerelease=false, published_at 2025-12-01T17:08:59Z; maker page lists same version first. Queue version is newest."
+   },
+   "source_metadata_recheck_at_download": {
+    "repo": "trimui/firmware_brick",
+    "tag": "v1.1.1-20251126",
+    "release_id": 266447317,
+    "published_at": "2025-12-01T17:08:59Z",
+    "updated_at": "2025-12-01T17:08:59Z",
+    "assets": {
+     "sd_recovery_BRICK_tg3040_v1.1.1_20251126.zip": {
+      "id": 322966295,
+      "size": 2017199416,
+      "digest": "sha256:bb7cf5cf17aab9f23cda4981622e0a3e7a41ce692f6760c9efc456039348f865",
+      "created_at": "2025-12-01T16:25:11Z",
+      "updated_at": "2025-12-01T17:08:46Z"
+     },
+     "TG3040_Brick_firmware_v1.1.1.zip": {
+      "id": 322964743,
+      "size": 118313481,
+      "digest": "sha256:488db02176e81ad4fdcf9e0bb4dbf406c883199f5b3521445e038bf81c8916ef",
+      "created_at": "2025-12-01T16:21:19Z",
+      "updated_at": "2025-12-01T16:23:46Z"
+     }
+    }
+   },
+   "published_checksum": "GitHub asset digests (sha256) per asset; no separate maker checksum seen",
+   "integrity": "sha256 + byte size computed on laptop after download; compared with GitHub source asset digest where published; archive contents listed (names only) for device/version identity; nothing extracted or executed",
+   "manifest_check": null,
+   "files": [
+    {
+     "original_filename": "sd_recovery_BRICK_tg3040_v1.1.1_20251126.zip",
+     "release_asset_name": "sd_recovery_BRICK_tg3040_v1.1.1_20251126.zip",
+     "source_url": "https://github.com/trimui/firmware_brick/releases/download/v1.1.1-20251126/sd_recovery_BRICK_tg3040_v1.1.1_20251126.zip",
+     "size": 2017199416,
+     "sha256": "bb7cf5cf17aab9f23cda4981622e0a3e7a41ce692f6760c9efc456039348f865",
+     "github_digest": "sha256:bb7cf5cf17aab9f23cda4981622e0a3e7a41ce692f6760c9efc456039348f865",
+     "digest_result": "match",
+     "download": "downloaded",
+     "variant": "SD recovery image; 1923.8 MiB: exceeds 1900 MiB part size, split into 2 parts.",
+     "archive_listing": {
+      "entry_count": 7,
+      "top_level_names": [
+       "clear_rescure_sd_PhoenixCard4.1.7z",
+       "release_note_tg3040_brick_20251126.txt",
+       "sd_recovery_readme.txt",
+       "sd_recovery_tg3040_brick_ver1.1.1_20251126.img",
+       "Win32DiskImager2.0.1.8.exe",
+       "__________.txt",
+       "_______tg3040_brick_20251126.txt"
+      ],
+      "first_entries": [
+       "clear_rescure_sd_PhoenixCard4.1.7z",
+       "release_note_tg3040_brick_20251126.txt",
+       "sd_recovery_readme.txt",
+       "sd_recovery_tg3040_brick_ver1.1.1_20251126.img",
+       "Win32DiskImager2.0.1.8.exe",
+       "__________.txt",
+       "_______tg3040_brick_20251126.txt"
+      ]
+     },
+     "split_parts": [
+      {
+       "name": "sd_recovery_BRICK_tg3040_v1.1.1_20251126.zip.part001",
+       "size": 1992294400,
+       "sha256": "ebe79690a0b498ed474f12f06ec8639fa798f577ebb842a01e9a9f8851f47aec"
+      },
+      {
+       "name": "sd_recovery_BRICK_tg3040_v1.1.1_20251126.zip.part002",
+       "size": 24905016,
+       "sha256": "60245daad6aa041697571c71e5136727a4703342c224e65c877b50ba77b17354"
+      }
+     ]
+    },
+    {
+     "original_filename": "TG3040_Brick_firmware_v1.1.1.zip",
+     "release_asset_name": "TG3040_Brick_firmware_v1.1.1.zip",
+     "source_url": "https://github.com/trimui/firmware_brick/releases/download/v1.1.1-20251126/TG3040_Brick_firmware_v1.1.1.zip",
+     "size": 118313481,
+     "sha256": "488db02176e81ad4fdcf9e0bb4dbf406c883199f5b3521445e038bf81c8916ef",
+     "github_digest": "sha256:488db02176e81ad4fdcf9e0bb4dbf406c883199f5b3521445e038bf81c8916ef",
+     "digest_result": "match",
+     "download": "downloaded",
+     "variant": "update package; Update package beside SD recovery; included both.",
+     "archive_listing": {
+      "entry_count": 5,
+      "top_level_names": [
+       "release_note_tg3040_brick_20251126.txt",
+       "Trimui Brick Firmware Upgrade Guide.png",
+       "Trimui Brick ______.png",
+       "trimui_tg3040.awimg",
+       "_______tg3040_brick_20251126.txt"
+      ],
+      "first_entries": [
+       "release_note_tg3040_brick_20251126.txt",
+       "Trimui Brick Firmware Upgrade Guide.png",
+       "Trimui Brick ______.png",
+       "trimui_tg3040.awimg",
+       "_______tg3040_brick_20251126.txt"
+      ]
+     }
+    }
+   ],
+   "excluded_source_assets": [],
+   "split": {
+    "part_size_bytes": 1992294400,
+    "method": "plain concatenation in part order"
+   },
+   "notes": null,
+   "release_url": "https://github.com/KristopherTadlock/thimsy-firmware/releases/tag/trimui-brick/linux-1-1-1-20251126",
+   "release_id": 502984895,
+   "release_assets": [
+    {
+     "name": "sd_recovery_BRICK_tg3040_v1.1.1_20251126.zip.part001",
+     "size": 1992294400,
+     "sha256": "ebe79690a0b498ed474f12f06ec8639fa798f577ebb842a01e9a9f8851f47aec",
+     "github_digest": "sha256:ebe79690a0b498ed474f12f06ec8639fa798f577ebb842a01e9a9f8851f47aec"
+    },
+    {
+     "name": "sd_recovery_BRICK_tg3040_v1.1.1_20251126.zip.part002",
+     "size": 24905016,
+     "sha256": "60245daad6aa041697571c71e5136727a4703342c224e65c877b50ba77b17354",
+     "github_digest": "sha256:60245daad6aa041697571c71e5136727a4703342c224e65c877b50ba77b17354"
+    },
+    {
+     "name": "TG3040_Brick_firmware_v1.1.1.zip",
+     "size": 118313481,
+     "sha256": "488db02176e81ad4fdcf9e0bb4dbf406c883199f5b3521445e038bf81c8916ef",
+     "github_digest": "sha256:488db02176e81ad4fdcf9e0bb4dbf406c883199f5b3521445e038bf81c8916ef"
+    },
+    {
+     "name": "SHA256SUMS.txt",
+     "size": 473,
+     "sha256": "a5c52a1ba3703ab4521518337506c4ceae75e6b7956f11da65e8d789856a3be5",
+     "github_digest": "sha256:a5c52a1ba3703ab4521518337506c4ceae75e6b7956f11da65e8d789856a3be5"
+    },
+    {
+     "name": "provenance.json",
+     "size": 5539,
+     "sha256": "66ab2fbc4bf43916c8bd0a42f60daea3992f3e66dbb546b13d9b25b0bee89537",
+     "github_digest": "sha256:66ab2fbc4bf43916c8bd0a42f60daea3992f3e66dbb546b13d9b25b0bee89537"
+    }
+   ],
+   "primary_sha256": "bb7cf5cf17aab9f23cda4981622e0a3e7a41ce692f6760c9efc456039348f865"
+  },
+  {
+   "device": "trimui-smart-pro",
+   "device_name": "TrimUI Smart Pro",
+   "os": "linux",
+   "version": "1.1.1 (20251128)",
+   "version_slug": "1-1-1-20251128",
+   "release_tag": "trimui-smart-pro/linux-1-1-1-20251128",
+   "release_title": "TrimUI Smart Pro \u2014 Linux 1.1.1 (20251128)",
+   "source_url": "https://github.com/trimui/firmware_smartpro/releases/download/v1.1.1/sd_recovery_tg5040_smart_pro_v1.1.1_20251128.zip",
+   "source_page": "https://trimui.com/pages/trimui-smart-pro-firmware",
+   "publisher": "maker",
+   "retrieved_date": "2026-12-29",
+   "timezone": "America/Los_Angeles",
+   "latest_verification": {
+    "date": "2026-12-29",
+    "timezone": "America/Los_Angeles",
+    "method": "Maker firmware page (parent-verified 2026-12-29: 1.1.1-20251128 first, then 1.1.0 etc.) + official GitHub release list trimui/firmware_smartpro via GitHub API",
+    "listing_url": "https://api.github.com/repos/trimui/firmware_smartpro/releases?per_page=20",
+    "newest_seen": "v1.1.1-20251128 (tag v1.1.1, published 2025-12-01), then v1.1.0-20250505",
+    "evidence": "First/newest GitHub release tag v1.1.1 name v1.1.1-20251128, draft=false, prerelease=false, published_at 2025-12-01T15:42:03Z; maker page lists same first. Queue version is newest."
+   },
+   "source_metadata_recheck_at_download": {
+    "repo": "trimui/firmware_smartpro",
+    "tag": "v1.1.1",
+    "release_id": 266406186,
+    "published_at": "2025-12-01T15:42:03Z",
+    "updated_at": "2025-12-01T15:42:03Z",
+    "assets": {
+     "sd_recovery_tg5040_smart_pro_v1.1.1_20251128.zip": {
+      "id": 322940765,
+      "size": 2016789401,
+      "digest": "sha256:b1278652eddfd0adcf7fe6733ca3ee5ddf319ee11eae77c9a8ced99d0f64b059",
+      "created_at": "2025-12-01T15:08:29Z",
+      "updated_at": "2025-12-01T15:40:19Z"
+     },
+     "trimui_tg5040_20251128_v1.1.1.zip": {
+      "id": 322924389,
+      "size": 251273751,
+      "digest": "sha256:43950ed504b83cca2f553168bf8dfcc17e6d689c02dc621f0f0f26954d182d18",
+      "created_at": "2025-12-01T14:16:08Z",
+      "updated_at": "2025-12-01T14:20:35Z"
+     }
+    }
+   },
+   "published_checksum": "GitHub asset digests (sha256) per asset; no separate maker checksum seen",
+   "integrity": "sha256 + byte size computed on laptop after download; compared with GitHub source asset digest where published; archive contents listed (names only) for device/version identity; nothing extracted or executed",
+   "manifest_check": null,
+   "files": [
+    {
+     "original_filename": "sd_recovery_tg5040_smart_pro_v1.1.1_20251128.zip",
+     "release_asset_name": "sd_recovery_tg5040_smart_pro_v1.1.1_20251128.zip",
+     "source_url": "https://github.com/trimui/firmware_smartpro/releases/download/v1.1.1/sd_recovery_tg5040_smart_pro_v1.1.1_20251128.zip",
+     "size": 2016789401,
+     "sha256": "b1278652eddfd0adcf7fe6733ca3ee5ddf319ee11eae77c9a8ced99d0f64b059",
+     "github_digest": "sha256:b1278652eddfd0adcf7fe6733ca3ee5ddf319ee11eae77c9a8ced99d0f64b059",
+     "digest_result": "match",
+     "download": "downloaded",
+     "variant": "SD recovery image; 1923.4 MiB: exceeds 1900 MiB part size, split into 2 parts.",
+     "archive_listing": {
+      "entry_count": 8,
+      "top_level_names": [
+       "sd_recovery_tg5040_smart_pro_v1.1.1_20251128"
+      ],
+      "first_entries": [
+       "sd_recovery_tg5040_smart_pro_v1.1.1_20251128",
+       "sd_recovery_tg5040_smart_pro_v1.1.1_20251128\\clear_rescure_sd_PhoenixCard4.1.7z",
+       "sd_recovery_tg5040_smart_pro_v1.1.1_20251128\\release_note_tg5040_smartpro_20251128.txt",
+       "sd_recovery_tg5040_smart_pro_v1.1.1_20251128\\sd_recovery_readme.txt",
+       "sd_recovery_tg5040_smart_pro_v1.1.1_20251128\\sd_recovery_tg5040_smartpro_ver1.1.1_20251128.img",
+       "sd_recovery_tg5040_smart_pro_v1.1.1_20251128\\Win32DiskImager2.0.1.8.exe",
+       "sd_recovery_tg5040_smart_pro_v1.1.1_20251128\\__________.txt",
+       "sd_recovery_tg5040_smart_pro_v1.1.1_20251128\\_______tg5040_smartpro_20251128.txt"
+      ]
+     },
+     "split_parts": [
+      {
+       "name": "sd_recovery_tg5040_smart_pro_v1.1.1_20251128.zip.part001",
+       "size": 1992294400,
+       "sha256": "a6bdb0982e327d96340a787605f2c16d724cdaa044f1999c00e07bfefa9086e4"
+      },
+      {
+       "name": "sd_recovery_tg5040_smart_pro_v1.1.1_20251128.zip.part002",
+       "size": 24495001,
+       "sha256": "3edd579cf1b783a725d6985ede660eaa03d09fc1b768898401ee63446e7b7040"
+      }
+     ]
+    },
+    {
+     "original_filename": "trimui_tg5040_20251128_v1.1.1.zip",
+     "release_asset_name": "trimui_tg5040_20251128_v1.1.1.zip",
+     "source_url": "https://github.com/trimui/firmware_smartpro/releases/download/v1.1.1/trimui_tg5040_20251128_v1.1.1.zip",
+     "size": 251273751,
+     "sha256": "43950ed504b83cca2f553168bf8dfcc17e6d689c02dc621f0f0f26954d182d18",
+     "github_digest": "sha256:43950ed504b83cca2f553168bf8dfcc17e6d689c02dc621f0f0f26954d182d18",
+     "digest_result": "match",
+     "download": "downloaded",
+     "variant": "update package; Update package beside SD recovery; included both.",
+     "archive_listing": {
+      "entry_count": 5,
+      "top_level_names": [
+       "release_note_tg5040_smartpro_20251128.txt",
+       "trimui_tg5040.awimg",
+       "trmiui_smart_upgrade_manual_CN3.png",
+       "trmiui_smart_upgrade_manual_EN3.png",
+       "_______tg5040_smartpro_20251128.txt"
+      ],
+      "first_entries": [
+       "release_note_tg5040_smartpro_20251128.txt",
+       "trimui_tg5040.awimg",
+       "trmiui_smart_upgrade_manual_CN3.png",
+       "trmiui_smart_upgrade_manual_EN3.png",
+       "_______tg5040_smartpro_20251128.txt"
+      ]
+     }
+    }
+   ],
+   "excluded_source_assets": [],
+   "split": {
+    "part_size_bytes": 1992294400,
+    "method": "plain concatenation in part order"
+   },
+   "notes": null,
+   "release_url": "https://github.com/KristopherTadlock/thimsy-firmware/releases/tag/trimui-smart-pro/linux-1-1-1-20251128",
+   "release_id": 503001064,
+   "release_assets": [
+    {
+     "name": "sd_recovery_tg5040_smart_pro_v1.1.1_20251128.zip.part001",
+     "size": 1992294400,
+     "sha256": "a6bdb0982e327d96340a787605f2c16d724cdaa044f1999c00e07bfefa9086e4",
+     "github_digest": "sha256:a6bdb0982e327d96340a787605f2c16d724cdaa044f1999c00e07bfefa9086e4"
+    },
+    {
+     "name": "sd_recovery_tg5040_smart_pro_v1.1.1_20251128.zip.part002",
+     "size": 24495001,
+     "sha256": "3edd579cf1b783a725d6985ede660eaa03d09fc1b768898401ee63446e7b7040",
+     "github_digest": "sha256:3edd579cf1b783a725d6985ede660eaa03d09fc1b768898401ee63446e7b7040"
+    },
+    {
+     "name": "trimui_tg5040_20251128_v1.1.1.zip",
+     "size": 251273751,
+     "sha256": "43950ed504b83cca2f553168bf8dfcc17e6d689c02dc621f0f0f26954d182d18",
+     "github_digest": "sha256:43950ed504b83cca2f553168bf8dfcc17e6d689c02dc621f0f0f26954d182d18"
+    },
+    {
+     "name": "SHA256SUMS.txt",
+     "size": 486,
+     "sha256": "92565ead2569a7e8346ec5ace7e99227b3477a433dc3e5ee49eb8b8a56013206",
+     "github_digest": "sha256:92565ead2569a7e8346ec5ace7e99227b3477a433dc3e5ee49eb8b8a56013206"
+    },
+    {
+     "name": "provenance.json",
+     "size": 5719,
+     "sha256": "02dc1709d146662ad3f0e6d2ae634c0d32d061b242e1f8105c503626c7dd0db0",
+     "github_digest": "sha256:02dc1709d146662ad3f0e6d2ae634c0d32d061b242e1f8105c503626c7dd0db0"
+    }
+   ],
+   "primary_sha256": "b1278652eddfd0adcf7fe6733ca3ee5ddf319ee11eae77c9a8ced99d0f64b059"
+  },
+  {
+   "device": "magicx-mini-zero-28",
+   "device_name": "MagicX Mini Zero 28",
+   "os": "android",
+   "version": "2.1",
+   "version_slug": "2-1",
+   "release_tag": "magicx-mini-zero-28/android-2-1",
+   "release_title": "MagicX Mini Zero 28 \u2014 Android 2.1",
+   "source_url": "https://github.com/Magicx-Breeze/Dawn/releases/tag/Mini28_V2.1",
+   "source_page": "https://github.com/Magicx-Breeze/Dawn/releases/tag/Mini28_V2.1",
+   "publisher": "maker",
+   "retrieved_date": "2026-12-29",
+   "timezone": "America/Los_Angeles",
+   "latest_verification": {
+    "date": "2026-12-29",
+    "timezone": "America/Los_Angeles",
+    "method": "Official GitHub release list Magicx-Breeze/Dawn via GitHub API + release page",
+    "listing_url": "https://api.github.com/repos/Magicx-Breeze/Dawn/releases?per_page=20",
+    "newest_seen": "Mini28_V2.1 static stock firmware (published 2025-03-13); newer repo releases are Dawn launcher APKs only (Dawn_1.14, 2025-08-04)",
+    "evidence": "Firmware releases: Mini28_V2.1 (draft=false, prerelease=false, published_at 2025-03-13T11:32:26Z, assets uploaded 2025-03-13/14) then Mini28_V2. Later-dated releases Dawn_1.08-1.14 are launcher .apk only, not firmware. Queue V2.1 is newest firmware. Release notes mention Dawn 1.07 online update (launcher), superseded by Dawn_1.14 apk."
+   },
+   "source_metadata_recheck_at_download": {
+    "repo": "Magicx-Breeze/Dawn",
+    "tag": "Mini28_V2.1",
+    "release_id": 205494300,
+    "published_at": "2025-03-13T11:32:26Z",
+    "updated_at": "2025-03-15T10:41:39Z",
+    "assets": {
+     "32G_V2.1_adb_root.img.xz": {
+      "id": 237098792,
+      "size": 569731060,
+      "digest": null,
+      "created_at": "2025-03-13T11:22:46Z",
+      "updated_at": "2025-03-13T11:24:25Z"
+     },
+     "Mini.28.Static.Stock.firmware_V2.1_128G.img.xz": {
+      "id": 237484277,
+      "size": 1385877324,
+      "digest": null,
+      "created_at": "2025-03-14T13:50:48Z",
+      "updated_at": "2025-03-14T13:54:59Z"
+     },
+     "Mini.28.Static.Stock.firmware_V2.1_32G.img.xz": {
+      "id": 237476582,
+      "size": 1373565100,
+      "digest": null,
+      "created_at": "2025-03-14T13:11:35Z",
+      "updated_at": "2025-03-14T13:19:50Z"
+     },
+     "Mini.28.Static.Stock.firmware_V2.1_64G.img.xz": {
+      "id": 237482574,
+      "size": 1377914060,
+      "digest": null,
+      "created_at": "2025-03-14T13:41:28Z",
+      "updated_at": "2025-03-14T13:45:37Z"
+     }
+    }
+   },
+   "published_checksum": null,
+   "integrity": "sha256 + byte size computed on laptop after download; compared with GitHub source asset digest where published; archive contents listed (names only) for device/version identity; nothing extracted or executed",
+   "manifest_check": null,
+   "files": [
+    {
+     "original_filename": "Mini.28.Static.Stock.firmware_V2.1_32G.img.xz",
+     "release_asset_name": "Mini.28.Static.Stock.firmware_V2.1_32G.img.xz",
+     "source_url": "https://github.com/Magicx-Breeze/Dawn/releases/download/Mini28_V2.1/Mini.28.Static.Stock.firmware_V2.1_32G.img.xz",
+     "size": 1373565100,
+     "sha256": "5a0148048631d15d24f059380e15b3788c7c9f8bdffe81bd406e0d092fedcbfb",
+     "github_digest": null,
+     "digest_result": "no published digest; size matches source API, own sha256 recorded",
+     "download": "downloaded",
+     "variant": "32G card variant",
+     "archive_listing": {
+      "entry_count": 0,
+      "top_level_names": [],
+      "first_entries": []
+     }
+    },
+    {
+     "original_filename": "Mini.28.Static.Stock.firmware_V2.1_64G.img.xz",
+     "release_asset_name": "Mini.28.Static.Stock.firmware_V2.1_64G.img.xz",
+     "source_url": "https://github.com/Magicx-Breeze/Dawn/releases/download/Mini28_V2.1/Mini.28.Static.Stock.firmware_V2.1_64G.img.xz",
+     "size": 1377914060,
+     "sha256": "4385053555cbb07c15639755fa563100e256261a3d55b476e90bff92ff38e473",
+     "github_digest": null,
+     "digest_result": "no published digest; size matches source API, own sha256 recorded",
+     "download": "downloaded",
+     "variant": "64G card variant",
+     "archive_listing": {
+      "entry_count": 0,
+      "top_level_names": [],
+      "first_entries": []
+     }
+    },
+    {
+     "original_filename": "Mini.28.Static.Stock.firmware_V2.1_128G.img.xz",
+     "release_asset_name": "Mini.28.Static.Stock.firmware_V2.1_128G.img.xz",
+     "source_url": "https://github.com/Magicx-Breeze/Dawn/releases/download/Mini28_V2.1/Mini.28.Static.Stock.firmware_V2.1_128G.img.xz",
+     "size": 1385877324,
+     "sha256": "3b12409cde61b436ded9d2b387697ee1a1a132bcb531c02d55234bbeda7899ee",
+     "github_digest": null,
+     "digest_result": "no published digest; size matches source API, own sha256 recorded",
+     "download": "downloaded",
+     "variant": "128G card variant",
+     "archive_listing": {
+      "entry_count": 0,
+      "top_level_names": [],
+      "first_entries": []
+     }
+    },
+    {
+     "original_filename": "32G_V2.1_adb_root.img.xz",
+     "release_asset_name": "32G_V2.1_adb_root.img.xz",
+     "source_url": "https://github.com/Magicx-Breeze/Dawn/releases/download/Mini28_V2.1/32G_V2.1_adb_root.img.xz",
+     "size": 569731060,
+     "sha256": "2a2bdbd87086a0bf92569329a8e80a77732d3b10d224b533c83f96bc2b5f963b",
+     "github_digest": null,
+     "digest_result": "no published digest; size matches source API, own sha256 recorded",
+     "download": "downloaded",
+     "variant": "32G card variant; ADB-root native-Android variant; ADB-root native-Android variant; included per all-variants decision.",
+     "archive_listing": {
+      "entry_count": 0,
+      "top_level_names": [],
+      "first_entries": []
+     }
+    }
+   ],
+   "excluded_source_assets": [],
+   "split": null,
+   "notes": "No GitHub asset digests (digest=null), no maker checksum seen. Uncompressed image sizes stated in notes: 32G 30950000128, 64G 60500000256, 128G 115000000000 bytes.",
+   "release_url": "https://github.com/KristopherTadlock/thimsy-firmware/releases/tag/magicx-mini-zero-28/android-2-1",
+   "release_id": 503030500,
+   "release_assets": [
+    {
+     "name": "Mini.28.Static.Stock.firmware_V2.1_32G.img.xz",
+     "size": 1373565100,
+     "sha256": "5a0148048631d15d24f059380e15b3788c7c9f8bdffe81bd406e0d092fedcbfb",
+     "github_digest": "sha256:5a0148048631d15d24f059380e15b3788c7c9f8bdffe81bd406e0d092fedcbfb"
+    },
+    {
+     "name": "Mini.28.Static.Stock.firmware_V2.1_64G.img.xz",
+     "size": 1377914060,
+     "sha256": "4385053555cbb07c15639755fa563100e256261a3d55b476e90bff92ff38e473",
+     "github_digest": "sha256:4385053555cbb07c15639755fa563100e256261a3d55b476e90bff92ff38e473"
+    },
+    {
+     "name": "Mini.28.Static.Stock.firmware_V2.1_128G.img.xz",
+     "size": 1385877324,
+     "sha256": "3b12409cde61b436ded9d2b387697ee1a1a132bcb531c02d55234bbeda7899ee",
+     "github_digest": "sha256:3b12409cde61b436ded9d2b387697ee1a1a132bcb531c02d55234bbeda7899ee"
+    },
+    {
+     "name": "32G_V2.1_adb_root.img.xz",
+     "size": 569731060,
+     "sha256": "2a2bdbd87086a0bf92569329a8e80a77732d3b10d224b533c83f96bc2b5f963b",
+     "github_digest": "sha256:2a2bdbd87086a0bf92569329a8e80a77732d3b10d224b533c83f96bc2b5f963b"
+    },
+    {
+     "name": "SHA256SUMS.txt",
+     "size": 432,
+     "sha256": "c074ff483d4641e43324660643467d22845ba9657b3b76819b6398462a1e747e",
+     "github_digest": "sha256:c074ff483d4641e43324660643467d22845ba9657b3b76819b6398462a1e747e"
+    },
+    {
+     "name": "provenance.json",
+     "size": 5779,
+     "sha256": "3b98dc6c7500427368e2914114f49e080c1133e907c29809c7f3dab9d3fed090",
+     "github_digest": "sha256:3b98dc6c7500427368e2914114f49e080c1133e907c29809c7f3dab9d3fed090"
+    }
+   ],
+   "primary_sha256": "5a0148048631d15d24f059380e15b3788c7c9f8bdffe81bd406e0d092fedcbfb"
+  },
+  {
+   "device": "magicx-xu20-v32",
+   "device_name": "MagicX XU20 V32",
+   "os": "android",
+   "version": "1 (2025-09-12 update)",
+   "version_slug": "1-2025-09-12-update",
+   "release_tag": "magicx-xu20-v32/android-1-2025-09-12-update",
+   "release_title": "MagicX XU20 V32 \u2014 Android 1 (2025-09-12 update)",
+   "source_url": "https://github.com/Magicx-Breeze/XU20_V32/releases/tag/XU20_v1",
+   "source_page": "https://github.com/Magicx-Breeze/XU20_V32/releases/tag/XU20_v1",
+   "publisher": "maker",
+   "retrieved_date": "2026-12-29",
+   "timezone": "America/Los_Angeles",
+   "latest_verification": {
+    "date": "2026-12-29",
+    "timezone": "America/Los_Angeles",
+    "method": "Official GitHub release list Magicx-Breeze/XU20_V32 via GitHub API + release page",
+    "listing_url": "https://api.github.com/repos/Magicx-Breeze/XU20_V32/releases?per_page=20",
+    "newest_seen": "XU20_v1 static stock firmware, assets replaced 2025-09-12 (release published 2025-08-10)",
+    "evidence": "Only stock-firmware release is XU20_v1 (draft=false, prerelease=false, published_at 2025-08-10T13:47:58Z, updated_at 2025-09-12T12:42:18Z; all four assets uploaded 2025-09-12, matching the September 12 update note). Other release 'Developers' (Phoenix-card debug/user, 2025-08-22) is older and developer-only. Queue version is newest; record asset upload dates in provenance because contents changed under the same tag."
+   },
+   "source_metadata_recheck_at_download": {
+    "repo": "Magicx-Breeze/XU20_V32",
+    "tag": "XU20_v1",
+    "release_id": 238848950,
+    "published_at": "2025-08-10T13:47:58Z",
+    "updated_at": "2025-09-12T12:42:18Z",
+    "assets": {
+     "128G.img.xz": {
+      "id": 292501270,
+      "size": 1473436156,
+      "digest": "sha256:44158d07076a6c8b9ebee94ffa0bea50dc3485658bfcb408bd9d91c53a44b158",
+      "created_at": "2025-09-12T11:30:03Z",
+      "updated_at": "2025-09-12T11:40:20Z"
+     },
+     "16G_adb.img.xz": {
+      "id": 292518871,
+      "size": 571964744,
+      "digest": "sha256:4666e5ace1990febcc20165deccca309b850227f27a335c8f44d259204f7eca0",
+      "created_at": "2025-09-12T12:41:09Z",
+      "updated_at": "2025-09-12T12:42:03Z"
+     },
+     "32G.img.xz": {
+      "id": 292510628,
+      "size": 1461143996,
+      "digest": "sha256:373e335fa536e8656333eb1d321d896c482d99714819890aaf175ffa5b376822",
+      "created_at": "2025-09-12T12:07:39Z",
+      "updated_at": "2025-09-12T12:11:05Z"
+     },
+     "64G.img.xz": {
+      "id": 292509880,
+      "size": 1465385608,
+      "digest": "sha256:16bb02d60a2ce2b85e1f6195596f47030e8173f9039d14c3f580366ab29e36e4",
+      "created_at": "2025-09-12T12:04:41Z",
+      "updated_at": "2025-09-12T12:07:35Z"
+     }
+    }
+   },
+   "published_checksum": "GitHub asset digests (sha256) per asset; no separate maker checksum seen",
+   "integrity": "sha256 + byte size computed on laptop after download; compared with GitHub source asset digest where published; archive contents listed (names only) for device/version identity; nothing extracted or executed",
+   "manifest_check": null,
+   "files": [
+    {
+     "original_filename": "32G.img.xz",
+     "release_asset_name": "magicx-xu20-v32-1-2025-09-12-update-32G.img.xz",
+     "source_url": "https://github.com/Magicx-Breeze/XU20_V32/releases/download/XU20_v1/32G.img.xz",
+     "size": 1461143996,
+     "sha256": "373e335fa536e8656333eb1d321d896c482d99714819890aaf175ffa5b376822",
+     "github_digest": "sha256:373e335fa536e8656333eb1d321d896c482d99714819890aaf175ffa5b376822",
+     "digest_result": "match",
+     "download": "downloaded",
+     "variant": "32G card variant",
+     "archive_listing": {
+      "entry_count": 0,
+      "top_level_names": [],
+      "first_entries": []
+     }
+    },
+    {
+     "original_filename": "64G.img.xz",
+     "release_asset_name": "magicx-xu20-v32-1-2025-09-12-update-64G.img.xz",
+     "source_url": "https://github.com/Magicx-Breeze/XU20_V32/releases/download/XU20_v1/64G.img.xz",
+     "size": 1465385608,
+     "sha256": "16bb02d60a2ce2b85e1f6195596f47030e8173f9039d14c3f580366ab29e36e4",
+     "github_digest": "sha256:16bb02d60a2ce2b85e1f6195596f47030e8173f9039d14c3f580366ab29e36e4",
+     "digest_result": "match",
+     "download": "downloaded",
+     "variant": "64G card variant",
+     "archive_listing": {
+      "entry_count": 0,
+      "top_level_names": [],
+      "first_entries": []
+     }
+    },
+    {
+     "original_filename": "128G.img.xz",
+     "release_asset_name": "magicx-xu20-v32-1-2025-09-12-update-128G.img.xz",
+     "source_url": "https://github.com/Magicx-Breeze/XU20_V32/releases/download/XU20_v1/128G.img.xz",
+     "size": 1473436156,
+     "sha256": "44158d07076a6c8b9ebee94ffa0bea50dc3485658bfcb408bd9d91c53a44b158",
+     "github_digest": "sha256:44158d07076a6c8b9ebee94ffa0bea50dc3485658bfcb408bd9d91c53a44b158",
+     "digest_result": "match",
+     "download": "downloaded",
+     "variant": "128G card variant",
+     "archive_listing": {
+      "entry_count": 0,
+      "top_level_names": [],
+      "first_entries": []
+     }
+    },
+    {
+     "original_filename": "16G_adb.img.xz",
+     "release_asset_name": "magicx-xu20-v32-1-2025-09-12-update-16G_adb.img.xz",
+     "source_url": "https://github.com/Magicx-Breeze/XU20_V32/releases/download/XU20_v1/16G_adb.img.xz",
+     "size": 571964744,
+     "sha256": "4666e5ace1990febcc20165deccca309b850227f27a335c8f44d259204f7eca0",
+     "github_digest": "sha256:4666e5ace1990febcc20165deccca309b850227f27a335c8f44d259204f7eca0",
+     "digest_result": "match",
+     "download": "downloaded",
+     "variant": "16G card variant; ADB native-Android variant; ADB native-Android variant; included per all-variants decision.",
+     "archive_listing": {
+      "entry_count": 0,
+      "top_level_names": [],
+      "first_entries": []
+     }
+    }
+   ],
+   "excluded_source_assets": [],
+   "split": null,
+   "notes": "Generic asset filenames (32G.img.xz etc.) \u2014 rename only in release asset naming/provenance, keep originals byte-identical; document original filename.",
+   "release_url": "https://github.com/KristopherTadlock/thimsy-firmware/releases/tag/magicx-xu20-v32/android-1-2025-09-12-update",
+   "release_id": 503055236,
+   "release_assets": [
+    {
+     "name": "magicx-xu20-v32-1-2025-09-12-update-32G.img.xz",
+     "size": 1461143996,
+     "sha256": "373e335fa536e8656333eb1d321d896c482d99714819890aaf175ffa5b376822",
+     "github_digest": "sha256:373e335fa536e8656333eb1d321d896c482d99714819890aaf175ffa5b376822"
+    },
+    {
+     "name": "magicx-xu20-v32-1-2025-09-12-update-64G.img.xz",
+     "size": 1465385608,
+     "sha256": "16bb02d60a2ce2b85e1f6195596f47030e8173f9039d14c3f580366ab29e36e4",
+     "github_digest": "sha256:16bb02d60a2ce2b85e1f6195596f47030e8173f9039d14c3f580366ab29e36e4"
+    },
+    {
+     "name": "magicx-xu20-v32-1-2025-09-12-update-128G.img.xz",
+     "size": 1473436156,
+     "sha256": "44158d07076a6c8b9ebee94ffa0bea50dc3485658bfcb408bd9d91c53a44b158",
+     "github_digest": "sha256:44158d07076a6c8b9ebee94ffa0bea50dc3485658bfcb408bd9d91c53a44b158"
+    },
+    {
+     "name": "magicx-xu20-v32-1-2025-09-12-update-16G_adb.img.xz",
+     "size": 571964744,
+     "sha256": "4666e5ace1990febcc20165deccca309b850227f27a335c8f44d259204f7eca0",
+     "github_digest": "sha256:4666e5ace1990febcc20165deccca309b850227f27a335c8f44d259204f7eca0"
+    },
+    {
+     "name": "SHA256SUMS.txt",
+     "size": 461,
+     "sha256": "d2022e3c95e611f619831e71e56217fc313b5100153d904b7e145d43124f46ea",
+     "github_digest": "sha256:d2022e3c95e611f619831e71e56217fc313b5100153d904b7e145d43124f46ea"
+    },
+    {
+     "name": "provenance.json",
+     "size": 5941,
+     "sha256": "7cbb196aa7ae0963da58d468ef8397f38a95faad50becd7822baedc9428bc04e",
+     "github_digest": "sha256:7cbb196aa7ae0963da58d468ef8397f38a95faad50becd7822baedc9428bc04e"
+    }
+   ],
+   "primary_sha256": "373e335fa536e8656333eb1d321d896c482d99714819890aaf175ffa5b376822"
+  },
+  {
+   "device": "magicx-zero-40",
+   "device_name": "MagicX Zero 40",
+   "os": "android",
+   "version": "1",
+   "version_slug": "1",
+   "release_tag": "magicx-zero-40/android-1",
+   "release_title": "MagicX Zero 40 \u2014 Android 1",
+   "source_url": "https://github.com/Magicx-Breeze/Zero40/releases/tag/Zero40_V1",
+   "source_page": "https://github.com/Magicx-Breeze/Zero40/releases/tag/Zero40_V1",
+   "publisher": "maker",
+   "retrieved_date": "2026-12-29",
+   "timezone": "America/Los_Angeles",
+   "latest_verification": {
+    "date": "2026-12-29",
+    "timezone": "America/Los_Angeles",
+    "method": "Official GitHub release list Magicx-Breeze/Zero40 via GitHub API + release page",
+    "listing_url": "https://api.github.com/repos/Magicx-Breeze/Zero40/releases?per_page=20",
+    "newest_seen": "Zero40_V1 static stock firmware (published 2025-06-26); newer repo releases are Dawn launcher APKs only (1.04, 2025-08-04)",
+    "evidence": "Release list: Zero40_Dawn_1.04/1.03/1.02 (launcher .apk only, Jul-Aug 2025), then Zero40_V1 firmware (draft=false, prerelease=false, published_at 2025-06-26T08:16:03Z; adb asset added 2025-07-12). No newer firmware. Queue V1 is newest firmware."
+   },
+   "source_metadata_recheck_at_download": {
+    "repo": "Magicx-Breeze/Zero40",
+    "tag": "Zero40_V1",
+    "release_id": 227934783,
+    "published_at": "2025-06-26T08:16:03Z",
+    "updated_at": "2025-07-12T15:02:44Z",
+    "assets": {
+     "adb.img.xz": {
+      "id": 272272633,
+      "size": 820233036,
+      "digest": "sha256:5ee40ba1449e47ddf545b289c5963545a1f7162078b396e3236ed876a910e5c5",
+      "created_at": "2025-07-12T14:59:27Z",
+      "updated_at": "2025-07-12T15:02:38Z"
+     },
+     "Zero40_128G.img.xz": {
+      "id": 267429623,
+      "size": 1551029840,
+      "digest": "sha256:c3935e476af903ebf237e604b2f7000f37ce813a5fafdc3502625d4f7ed44825",
+      "created_at": "2025-06-26T08:11:32Z",
+      "updated_at": "2025-06-26T08:14:22Z"
+     },
+     "Zero40_32G.img.xz": {
+      "id": 267435648,
+      "size": 1539054612,
+      "digest": "sha256:2c7ec1f4e0ce6a01fc0e5f069d9f014a623c99a6c679ec5fa5a2cae6dd38d442",
+      "created_at": "2025-06-26T08:33:11Z",
+      "updated_at": "2025-06-26T08:35:42Z"
+     },
+     "Zero40_64G.img.xz": {
+      "id": 267429093,
+      "size": 1543280884,
+      "digest": "sha256:1db8711e18cda2f61cc53e85a6de342b4a88711ecbe87ce9bc947b817cab9566",
+      "created_at": "2025-06-26T08:08:57Z",
+      "updated_at": "2025-06-26T08:11:28Z"
+     }
+    }
+   },
+   "published_checksum": "GitHub asset digests (sha256) per asset; no separate maker checksum seen",
+   "integrity": "sha256 + byte size computed on laptop after download; compared with GitHub source asset digest where published; archive contents listed (names only) for device/version identity; nothing extracted or executed",
+   "manifest_check": null,
+   "files": [
+    {
+     "original_filename": "Zero40_32G.img.xz",
+     "release_asset_name": "Zero40_32G.img.xz",
+     "source_url": "https://github.com/Magicx-Breeze/Zero40/releases/download/Zero40_V1/Zero40_32G.img.xz",
+     "size": 1539054612,
+     "sha256": "2c7ec1f4e0ce6a01fc0e5f069d9f014a623c99a6c679ec5fa5a2cae6dd38d442",
+     "github_digest": "sha256:2c7ec1f4e0ce6a01fc0e5f069d9f014a623c99a6c679ec5fa5a2cae6dd38d442",
+     "digest_result": "match",
+     "download": "already-present",
+     "variant": "32G card variant",
+     "archive_listing": {
+      "entry_count": 0,
+      "top_level_names": [],
+      "first_entries": []
+     }
+    },
+    {
+     "original_filename": "Zero40_64G.img.xz",
+     "release_asset_name": "Zero40_64G.img.xz",
+     "source_url": "https://github.com/Magicx-Breeze/Zero40/releases/download/Zero40_V1/Zero40_64G.img.xz",
+     "size": 1543280884,
+     "sha256": "1db8711e18cda2f61cc53e85a6de342b4a88711ecbe87ce9bc947b817cab9566",
+     "github_digest": "sha256:1db8711e18cda2f61cc53e85a6de342b4a88711ecbe87ce9bc947b817cab9566",
+     "digest_result": "match",
+     "download": "already-present",
+     "variant": "64G card variant",
+     "archive_listing": {
+      "entry_count": 0,
+      "top_level_names": [],
+      "first_entries": []
+     }
+    },
+    {
+     "original_filename": "Zero40_128G.img.xz",
+     "release_asset_name": "Zero40_128G.img.xz",
+     "source_url": "https://github.com/Magicx-Breeze/Zero40/releases/download/Zero40_V1/Zero40_128G.img.xz",
+     "size": 1551029840,
+     "sha256": "c3935e476af903ebf237e604b2f7000f37ce813a5fafdc3502625d4f7ed44825",
+     "github_digest": "sha256:c3935e476af903ebf237e604b2f7000f37ce813a5fafdc3502625d4f7ed44825",
+     "digest_result": "match",
+     "download": "already-present",
+     "variant": "128G card variant",
+     "archive_listing": {
+      "entry_count": 0,
+      "top_level_names": [],
+      "first_entries": []
+     }
+    },
+    {
+     "original_filename": "adb.img.xz",
+     "release_asset_name": "magicx-zero-40-1-adb.img.xz",
+     "source_url": "https://github.com/Magicx-Breeze/Zero40/releases/download/Zero40_V1/adb.img.xz",
+     "size": 820233036,
+     "sha256": "5ee40ba1449e47ddf545b289c5963545a1f7162078b396e3236ed876a910e5c5",
+     "github_digest": "sha256:5ee40ba1449e47ddf545b289c5963545a1f7162078b396e3236ed876a910e5c5",
+     "digest_result": "match",
+     "download": "already-present",
+     "variant": "ADB native-Android variant; 8G ADB native-Android variant, added 2025-07-12; included per all-variants decision.",
+     "archive_listing": {
+      "entry_count": 0,
+      "top_level_names": [],
+      "first_entries": []
+     }
+    }
+   ],
+   "excluded_source_assets": [],
+   "split": null,
+   "notes": null,
+   "release_url": "https://github.com/KristopherTadlock/thimsy-firmware/releases/tag/magicx-zero-40/android-1",
+   "release_id": 503231248,
+   "release_assets": [
+    {
+     "name": "Zero40_32G.img.xz",
+     "size": 1539054612,
+     "sha256": "2c7ec1f4e0ce6a01fc0e5f069d9f014a623c99a6c679ec5fa5a2cae6dd38d442",
+     "github_digest": "sha256:2c7ec1f4e0ce6a01fc0e5f069d9f014a623c99a6c679ec5fa5a2cae6dd38d442"
+    },
+    {
+     "name": "Zero40_64G.img.xz",
+     "size": 1543280884,
+     "sha256": "1db8711e18cda2f61cc53e85a6de342b4a88711ecbe87ce9bc947b817cab9566",
+     "github_digest": "sha256:1db8711e18cda2f61cc53e85a6de342b4a88711ecbe87ce9bc947b817cab9566"
+    },
+    {
+     "name": "Zero40_128G.img.xz",
+     "size": 1551029840,
+     "sha256": "c3935e476af903ebf237e604b2f7000f37ce813a5fafdc3502625d4f7ed44825",
+     "github_digest": "sha256:c3935e476af903ebf237e604b2f7000f37ce813a5fafdc3502625d4f7ed44825"
+    },
+    {
+     "name": "magicx-zero-40-1-adb.img.xz",
+     "size": 820233036,
+     "sha256": "5ee40ba1449e47ddf545b289c5963545a1f7162078b396e3236ed876a910e5c5",
+     "github_digest": "sha256:5ee40ba1449e47ddf545b289c5963545a1f7162078b396e3236ed876a910e5c5"
+    },
+    {
+     "name": "SHA256SUMS.txt",
+     "size": 351,
+     "sha256": "b865768af4775387a166f023d91ae594767485eadeccde13faf2afe300accd24",
+     "github_digest": "sha256:b865768af4775387a166f023d91ae594767485eadeccde13faf2afe300accd24"
+    },
+    {
+     "name": "provenance.json",
+     "size": 5508,
+     "sha256": "470d03ed76d3ae6a8b4d1bf09ff939752aa9fbc72295668a970d5a9ebd757f40",
+     "github_digest": "sha256:470d03ed76d3ae6a8b4d1bf09ff939752aa9fbc72295668a970d5a9ebd757f40"
+    }
+   ],
+   "primary_sha256": "2c7ec1f4e0ce6a01fc0e5f069d9f014a623c99a6c679ec5fa5a2cae6dd38d442"
+  }
+ ]
+}
