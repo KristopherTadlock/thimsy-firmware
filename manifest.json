@@ -4007,6 +4007,149 @@
     }
    ],
    "primary_sha256": "24a8f7b75ed5e9d0ab907503721fdeba4edc564509a6d8d0a3ef03e8a6c6cf5f"
+  },
+  {
+   "device": "ayaneo-pocket-s-mini",
+   "device_name": "AYANEO Pocket S Mini",
+   "devices": [
+    "ayaneo-pocket-s-mini"
+   ],
+   "os": "android",
+   "version": "20260124.082451",
+   "version_slug": "20260124-082451",
+   "release_tag": "ayaneo-pocket-s-mini/android-20260124-082451",
+   "release_title": "AYANEO Pocket S Mini \u2014 Android 20260124.082451",
+   "source_url": "https://drive.google.com/file/d/1U309ovHXi_FAKM75za-zU6pF-TbEWPp4",
+   "source_page": "https://www.ayaneo.com/support/download",
+   "publisher": "maker",
+   "retrieved_date": "2026-12-30",
+   "timezone": "America/Los_Angeles",
+   "latest_verification": {
+    "date": "2026-12-30",
+    "timezone": "America/Los_Angeles",
+    "method": "AYANEO support-download data endpoint (item-list type_id=45 'AYANEO Pocket S Mini'; Android Console type_id=3) re-checked in full; web search for a same-version OTA/local-update form",
+    "listing_url": "https://www.ayaneo.com/download/download/item-list?type_id=45&page=1",
+    "newest_seen": "20260124 (Flashing, only item; package build 20260124.082451)",
+    "evidence": "Product listing contains exactly one item (totalCount 1): 'AYANEO Pocket S Mini Flashing' version 20260124 (Drive 1U309ovHXi_FAKM75za-zU6pF-TbEWPp4). No OTA/local-update package and no guide/tool item is listed internationally. A 2026-12-30 web search found no evidence of a same-version complete local-update package on the Chinese support page (Baidu shares were not fetched in any case); if one exists it is not on the international listing. Device-list research identifies the package build as 20260124.082451, Qualcomm QFIL rescue, wipes device."
+   },
+   "source_metadata_recheck_at_download": {
+    "method": "Google Drive download endpoint range request (filename/size from Content-Disposition/Content-Range)",
+    "files": {
+     "1U309ovHXi_FAKM75za-zU6pF-TbEWPp4": {
+      "drive_id": "1U309ovHXi_FAKM75za-zU6pF-TbEWPp4",
+      "filename": "AR16_FlatBuild_TurboX_C8550_xx.xx_LA1.0.D.user.20260124.082451.zip",
+      "size": 4175516734,
+      "content_type": "application/octet-stream",
+      "last_modified": "Wed, 23 Dec 2026 07:36:51 GMT",
+      "http_status": 206,
+      "content_disposition": "attachment; filename=\"AR16_FlatBuild_TurboX_C8550_xx.xx_LA1.0.D.user.20260124.082451.zip\"",
+      "content_range": "bytes 0-0/4175516734"
+     }
+    }
+   },
+   "published_checksum": null,
+   "integrity": "sha256 + byte size computed on laptop after download; size compared with Google Drive metadata; no maker-published checksum exists for these packages; archive contents listed (names only) for device/version identity; nothing extracted or executed",
+   "manifest_check": null,
+   "files": [
+    {
+     "original_filename": "AR16_FlatBuild_TurboX_C8550_xx.xx_LA1.0.D.user.20260124.082451.zip",
+     "release_asset_name": "AR16_FlatBuild_TurboX_C8550_xx.xx_LA1.0.D.user.20260124.082451.zip",
+     "source_url": "https://drive.google.com/file/d/1U309ovHXi_FAKM75za-zU6pF-TbEWPp4/view",
+     "drive_id": "1U309ovHXi_FAKM75za-zU6pF-TbEWPp4",
+     "size": 4175516734,
+     "sha256": "f4f7eae7e9a85a5703f8d42a670c0740d1a7b7954f3a364b42260cec99b89d57",
+     "github_digest": null,
+     "digest_result": "no maker-published checksum; size matches Drive metadata, own sha256 recorded",
+     "download": "downloaded",
+     "variant": "QFIL rescue/flashing firmware 20260124.082451 - WIPES device",
+     "archive_listing": {
+      "entry_count": 100,
+      "top_level_names": [
+       "AR16_FlatBuild_TurboX_C8550_xx.xx_LA1.0.D.user.20260124.082451"
+      ],
+      "first_entries": [
+       "AR16_FlatBuild_TurboX_C8550_xx.xx_LA1.0.D.user.20260124.082451",
+       "AR16_FlatBuild_TurboX_C8550_xx.xx_LA1.0.D.user.20260124.082451\\QSaharaServer",
+       "AR16_FlatBuild_TurboX_C8550_xx.xx_LA1.0.D.user.20260124.082451\\turbox_flat_flash.sh",
+       "AR16_FlatBuild_TurboX_C8550_xx.xx_LA1.0.D.user.20260124.082451\\fh_loader",
+       "AR16_FlatBuild_TurboX_C8550_xx.xx_LA1.0.D.user.20260124.082451\\ufs",
+       "AR16_FlatBuild_TurboX_C8550_xx.xx_LA1.0.D.user.20260124.082451\\ufs\\NON-HLOS.bin",
+       "AR16_FlatBuild_TurboX_C8550_xx.xx_LA1.0.D.user.20260124.082451\\ufs\\userdata_1.img",
+       "AR16_FlatBuild_TurboX_C8550_xx.xx_LA1.0.D.user.20260124.082451\\ufs\\userdata_4.img",
+       "AR16_FlatBuild_TurboX_C8550_xx.xx_LA1.0.D.user.20260124.082451\\ufs\\userdata_8.img",
+       "AR16_FlatBuild_TurboX_C8550_xx.xx_LA1.0.D.user.20260124.082451\\ufs\\gpt_main2.bin",
+       "AR16_FlatBuild_TurboX_C8550_xx.xx_LA1.0.D.user.20260124.082451\\ufs\\super_4.img",
+       "AR16_FlatBuild_TurboX_C8550_xx.xx_LA1.0.D.user.20260124.082451\\ufs\\gpt_main5.bin",
+       "AR16_FlatBuild_TurboX_C8550_xx.xx_LA1.0.D.user.20260124.082451\\ufs\\gpt_main3.bin",
+       "AR16_FlatBuild_TurboX_C8550_xx.xx_LA1.0.D.user.20260124.082451\\ufs\\vbmeta.img",
+       "AR16_FlatBuild_TurboX_C8550_xx.xx_LA1.0.D.user.20260124.082451\\ufs\\dummy_frp.bin",
+       "AR16_FlatBuild_TurboX_C8550_xx.xx_LA1.0.D.user.20260124.082451\\ufs\\multi_image.mbn",
+       "AR16_FlatBuild_TurboX_C8550_xx.xx_LA1.0.D.user.20260124.082451\\ufs\\shrm.elf",
+       "AR16_FlatBuild_TurboX_C8550_xx.xx_LA1.0.D.user.20260124.082451\\ufs\\userdata_3.img",
+       "AR16_FlatBuild_TurboX_C8550_xx.xx_LA1.0.D.user.20260124.082451\\ufs\\vm-bootsys_6.img",
+       "AR16_FlatBuild_TurboX_C8550_xx.xx_LA1.0.D.user.20260124.082451\\ufs\\patch1.xml"
+      ]
+     },
+     "split_parts": [
+      {
+       "name": "AR16_FlatBuild_TurboX_C8550_xx.xx_LA1.0.D.user.20260124.082451.zip.part001",
+       "size": 1992294400,
+       "sha256": "721c60b28e167df10854b5f46e2ae8a2cfbc3e44821e51a2836e9c1a3e37035f"
+      },
+      {
+       "name": "AR16_FlatBuild_TurboX_C8550_xx.xx_LA1.0.D.user.20260124.082451.zip.part002",
+       "size": 1992294400,
+       "sha256": "08cdaf7ac283179e5ada2f3371352a9a51c4277eafa78e7f55d842ccfcc1fc45"
+      },
+      {
+       "name": "AR16_FlatBuild_TurboX_C8550_xx.xx_LA1.0.D.user.20260124.082451.zip.part003",
+       "size": 190927934,
+       "sha256": "117c7547bcc272137a75938a37dc8cf1b3c1ec5ac6580088d8b7d99b19bfbcef"
+      }
+     ]
+    }
+   ],
+   "excluded_source_assets": [],
+   "split": {
+    "part_size_bytes": 1992294400,
+    "method": "plain concatenation in part order"
+   },
+   "notes": "WARNING: Qualcomm QFIL rescue/flashing package - flashing WIPES the device. This is the only package AYANEO lists internationally for the Pocket S Mini; no same-version OTA/local-update form is listed, and no companion tool/guide item is listed.",
+   "release_url": "https://github.com/KristopherTadlock/thimsy-firmware/releases/tag/ayaneo-pocket-s-mini/android-20260124-082451",
+   "release_id": 504189672,
+   "release_assets": [
+    {
+     "name": "AR16_FlatBuild_TurboX_C8550_xx.xx_LA1.0.D.user.20260124.082451.zip.part001",
+     "size": 1992294400,
+     "sha256": "721c60b28e167df10854b5f46e2ae8a2cfbc3e44821e51a2836e9c1a3e37035f",
+     "github_digest": "sha256:721c60b28e167df10854b5f46e2ae8a2cfbc3e44821e51a2836e9c1a3e37035f"
+    },
+    {
+     "name": "AR16_FlatBuild_TurboX_C8550_xx.xx_LA1.0.D.user.20260124.082451.zip.part002",
+     "size": 1992294400,
+     "sha256": "08cdaf7ac283179e5ada2f3371352a9a51c4277eafa78e7f55d842ccfcc1fc45",
+     "github_digest": "sha256:08cdaf7ac283179e5ada2f3371352a9a51c4277eafa78e7f55d842ccfcc1fc45"
+    },
+    {
+     "name": "AR16_FlatBuild_TurboX_C8550_xx.xx_LA1.0.D.user.20260124.082451.zip.part003",
+     "size": 190927934,
+     "sha256": "117c7547bcc272137a75938a37dc8cf1b3c1ec5ac6580088d8b7d99b19bfbcef",
+     "github_digest": "sha256:117c7547bcc272137a75938a37dc8cf1b3c1ec5ac6580088d8b7d99b19bfbcef"
+    },
+    {
+     "name": "SHA256SUMS.txt",
+     "size": 581,
+     "sha256": "5b664b73147154b40e068b54e12ce21a59e546a1fe787f9995283cf401bf541e",
+     "github_digest": "sha256:5b664b73147154b40e068b54e12ce21a59e546a1fe787f9995283cf401bf541e"
+    },
+    {
+     "name": "provenance.json",
+     "size": 6486,
+     "sha256": "116d8c957f5614707f115b5b131e54594f7fbb502026bbe83822f7c040df8eb6",
+     "github_digest": "sha256:116d8c957f5614707f115b5b131e54594f7fbb502026bbe83822f7c040df8eb6"
+    }
+   ],
+   "primary_sha256": "f4f7eae7e9a85a5703f8d42a670c0740d1a7b7954f3a364b42260cec99b89d57"
   }
  ]
 }
