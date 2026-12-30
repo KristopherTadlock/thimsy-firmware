@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29",
+ "generated": "2026-12-30",
  "repository": "KristopherTadlock/thimsy-firmware",
  "releases": [
   {
@@ -2924,6 +2924,415 @@
     }
    ],
    "primary_sha256": "cd6d5badb911ffb10d39189f2ddf6319cf3dbb70c9aee158900e22abca7413a0"
+  },
+  {
+   "device": "ayn-thor",
+   "device_name": "AYN Thor (Base / Pro / Max)",
+   "os": "android",
+   "version": "1.0.0.492",
+   "version_slug": "1-0-0-492",
+   "release_tag": "ayn-thor/android-1-0-0-492",
+   "release_title": "AYN Thor (Base / Pro / Max) \u2014 Android 1.0.0.492",
+   "source_url": "https://drive.google.com/file/d/1kG1099dGDLEK4edC9TIyNgSujbUiWfGj",
+   "source_page": "https://github.com/ChimeraGaming/AYN-OTA-Changelogs/blob/main/Thor.md",
+   "publisher": "maker (via Google Drive; AYN's own software page does not carry it - see evidence chain)",
+   "retrieved_date": "2026-12-30",
+   "timezone": "America/Los_Angeles",
+   "latest_verification": {
+    "date": "2026-12-29",
+    "evidence": "Changelog re-checked 2026-12-29 evening PT: newest entry is still Thor v1.0.0.492 (2026-12-16), above v1.0.0.377 (2026-02-08); its 'Google Drive (Official)' link is the same Drive file 1kG1099dGDLEK4edC9TIyNgSujbUiWfGj, Thor_20261211_ota.zip. Batch 3 evidence stands: AYN's own software page carries no Thor package; dealer DROIX independently names the same file, exact size 1,926,477,792 bytes, complete firmware for Thor Base/Pro/Max, NOT Thor Lite, and lists V1.0.0.492 as LATEST. Publish gate: downloaded size must equal 1,926,477,792 bytes exactly.",
+    "listing_url": "https://github.com/ChimeraGaming/AYN-OTA-Changelogs/blob/main/Thor.md",
+    "method": "Re-check of ChimeraGaming/AYN-OTA-Changelogs Thor.md newest entry (batch 3 evidence chain re-confirmed)",
+    "newest_seen": "1.0.0.492 (2026-12-16)",
+    "timezone": "America/Los_Angeles"
+   },
+   "source_metadata_recheck_at_download": {
+    "method": "Google Drive download endpoint range request (filename/size from Content-Disposition/Content-Range)",
+    "files": {
+     "1kG1099dGDLEK4edC9TIyNgSujbUiWfGj": {
+      "drive_id": "1kG1099dGDLEK4edC9TIyNgSujbUiWfGj",
+      "filename": "Thor_20261211_ota.zip",
+      "size": 1926477792,
+      "content_type": "application/octet-stream",
+      "last_modified": "Wed, 16 Dec 2026 08:10:02 GMT",
+      "http_status": 206,
+      "content_disposition": "attachment; filename=\"Thor_20261211_ota.zip\"",
+      "content_range": "bytes 0-0/1926477792"
+     }
+    }
+   },
+   "published_checksum": null,
+   "integrity": "sha256 + byte size computed on laptop after download; size compared with Google Drive metadata; no maker-published checksum exists for these packages; archive contents listed (names only) for device/version identity; nothing extracted or executed",
+   "manifest_check": null,
+   "files": [
+    {
+     "original_filename": "Thor_20261211_ota.zip",
+     "release_asset_name": "Thor_20261211_ota.zip",
+     "source_url": "https://drive.google.com/file/d/1kG1099dGDLEK4edC9TIyNgSujbUiWfGj/view",
+     "drive_id": "1kG1099dGDLEK4edC9TIyNgSujbUiWfGj",
+     "size": 1926477792,
+     "sha256": "b1af7ac2749b7652d31cdba3166579ec372df4991bce69dbdd46abb110db8268",
+     "github_digest": null,
+     "digest_result": "no maker-published checksum; size matches Drive metadata, own sha256 recorded",
+     "download": "downloaded",
+     "variant": "complete firmware local-update package for Thor Base/Pro/Max (Snapdragon 8 Gen 2); NOT for Thor Lite",
+     "archive_listing": {
+      "entry_count": 7,
+      "top_level_names": [
+       "META-INF",
+       "apex_info.pb",
+       "care_map.pb",
+       "payload.bin",
+       "payload_properties.txt"
+      ],
+      "first_entries": [
+       "META-INF\\com\\android\\metadata",
+       "META-INF\\com\\android\\metadata.pb",
+       "apex_info.pb",
+       "care_map.pb",
+       "payload.bin",
+       "payload_properties.txt",
+       "META-INF\\com\\android\\otacert"
+      ]
+     }
+    }
+   ],
+   "excluded_source_assets": [],
+   "split": null,
+   "notes": "WARNING: for Thor Base/Pro/Max only - NOT for Thor Lite (different processor). Complete firmware, not a step update; earlier updates need not be installed first. Provenance caveat: AYN's own software page does not carry this package; the Drive link is labelled official by the community OTA changelog and corroborated by dealer DROIX (same filename, exact size 1,926,477,792 bytes). Batch 3 attempt was blocked by Google Drive download quota after 503,316,480 bytes; this is the bounded retry.",
+   "release_url": "https://github.com/KristopherTadlock/thimsy-firmware/releases/tag/ayn-thor/android-1-0-0-492",
+   "release_id": 503750956,
+   "release_assets": [
+    {
+     "name": "Thor_20261211_ota.zip",
+     "size": 1926477792,
+     "sha256": "b1af7ac2749b7652d31cdba3166579ec372df4991bce69dbdd46abb110db8268",
+     "github_digest": "sha256:b1af7ac2749b7652d31cdba3166579ec372df4991bce69dbdd46abb110db8268"
+    },
+    {
+     "name": "SHA256SUMS.txt",
+     "size": 89,
+     "sha256": "a588a9c92e1052a1fef6ab69a71172c2b8ab26af098969b8c5f8b0e1b4ca7ec4",
+     "github_digest": "sha256:a588a9c92e1052a1fef6ab69a71172c2b8ab26af098969b8c5f8b0e1b4ca7ec4"
+    },
+    {
+     "name": "provenance.json",
+     "size": 4214,
+     "sha256": "8b7b1adc8563888276b6502f98d5560a1726e299882987b6fe9949f53d0fa519",
+     "github_digest": "sha256:8b7b1adc8563888276b6502f98d5560a1726e299882987b6fe9949f53d0fa519"
+    }
+   ],
+   "primary_sha256": "b1af7ac2749b7652d31cdba3166579ec372df4991bce69dbdd46abb110db8268"
+  },
+  {
+   "device": "powkiddy-x18s",
+   "device_name": "Powkiddy X18S",
+   "os": "android",
+   "version": "vVI130007 (GMS)",
+   "version_slug": "vvi130007-gms",
+   "release_tag": "powkiddy-x18s/android-vvi130007-gms",
+   "release_title": "Powkiddy X18S \u2014 Android vVI130007 (GMS)",
+   "source_url": "https://drive.google.com/file/d/1QwAvF9744hQXxFCmZCzktCGb-9i1UfPA/view",
+   "source_page": "https://powkiddy.com/blogs/news/x18s-latest-gms-firmware-please-download-and-use",
+   "publisher": "maker",
+   "retrieved_date": "2026-12-30",
+   "timezone": "America/Los_Angeles",
+   "latest_verification": {
+    "date": "2026-12-29",
+    "evidence": "GMS article (updated Jan 2022) links Drive folder 1AFd7QnU2WL5KZamaixOb--aYYZ6jjCC9 containing exactly X18S_GMS[vVI130007].zip plus tools/ and tutorial subfolders; the same article's Oct 2021 update folder 1eLf3TvWq86d81PThMdfFgKqVjswOKPYS contains only unversioned update.zip + install note (older charging-fix update, superseded). Black-firmware article (2022-11-10) warns black and white firmware are not universal; its Drive folder 1GohEOIBbgjWucWNrSN0VRaBwrXG0Gh8b returns 404 - black version unsourceable. Maker site search 'X18S firmware' returns only these articles plus a May 2022 video tutorial with no firmware links and the specs page: no newer X18S firmware page exists. GMS vVI130007 is the newest sourceable full package (white version).",
+    "listing_url": "https://powkiddy.com/blogs/news/x18s-latest-gms-firmware-please-download-and-use",
+    "method": "Maker articles re-checked in full (GMS article + black-firmware article), maker site article search for X18S firmware, and Drive folder listings for every linked folder",
+    "newest_seen": "vVI130007 (GMS, Jan 2022)",
+    "timezone": "America/Los_Angeles"
+   },
+   "source_metadata_recheck_at_download": {
+    "method": "Google Drive download endpoint range request (filename/size from Content-Disposition/Content-Range)",
+    "files": {
+     "1QwAvF9744hQXxFCmZCzktCGb-9i1UfPA": {
+      "drive_id": "1QwAvF9744hQXxFCmZCzktCGb-9i1UfPA",
+      "filename": "X18S_GMS[vVI130007].zip",
+      "size": 1682705138,
+      "content_type": "application/octet-stream",
+      "last_modified": "Wed, 19 Jan 2022 02:11:38 GMT",
+      "http_status": 206,
+      "content_disposition": "attachment; filename=\"X18S_GMS[vVI130007].zip\"",
+      "content_range": "bytes 0-0/1682705138"
+     }
+    }
+   },
+   "published_checksum": null,
+   "integrity": "sha256 + byte size computed on laptop after download; size compared with Google Drive metadata; no maker-published checksum exists for these packages; archive contents listed (names only) for device/version identity; nothing extracted or executed",
+   "manifest_check": null,
+   "files": [
+    {
+     "original_filename": "X18S_GMS[vVI130007].zip",
+     "release_asset_name": "X18S_GMS.vVI130007.zip",
+     "source_url": "https://drive.google.com/file/d/1QwAvF9744hQXxFCmZCzktCGb-9i1UfPA/view",
+     "drive_id": "1QwAvF9744hQXxFCmZCzktCGb-9i1UfPA",
+     "size": 1682705138,
+     "sha256": "d173cfb35ec6f2b136bf34a42e21817a580edfe564e7cf0a7a5cfcef3a7368fe",
+     "github_digest": null,
+     "digest_result": "no maker-published checksum; size matches Drive metadata, own sha256 recorded",
+     "download": "already-present",
+     "variant": "GMS firmware, WHITE version only (black/white firmware not universal)",
+     "archive_listing": {
+      "entry_count": 38,
+      "top_level_names": [
+       "X18S_GMS[vVI130007]"
+      ],
+      "first_entries": [
+       "X18S_GMS[vVI130007]",
+       "X18S_GMS[vVI130007]\\VAVI130007.img",
+       "X18S_GMS[vVI130007]\\VBVI130007.img",
+       "X18S_GMS[vVI130007]\\VCVI130007.img",
+       "X18S_GMS[vVI130007]\\VDVI130007.img",
+       "X18S_GMS[vVI130007]\\VFVI130007.img",
+       "X18S_GMS[vVI130007]\\VGVI130007.img",
+       "X18S_GMS[vVI130007]\\VKVI130007.img",
+       "X18S_GMS[vVI130007]\\VMVI130007.img",
+       "X18S_GMS[vVI130007]\\VNVI130007.img",
+       "X18S_GMS[vVI130007]\\VOVI130007.img",
+       "X18S_GMS[vVI130007]\\VRVI130007.img",
+       "X18S_GMS[vVI130007]\\VSVI130007.img",
+       "X18S_GMS[vVI130007]\\VUVI130007.img",
+       "X18S_GMS[vVI130007]\\VWVI130007.img",
+       "X18S_GMS[vVI130007]\\VXVI130007.img",
+       "X18S_GMS[vVI130007]\\WAVI130007.img",
+       "X18S_GMS[vVI130007]\\WBVI130007.img",
+       "X18S_GMS[vVI130007]\\WEVI130007.img",
+       "X18S_GMS[vVI130007]\\WFVI130007.img"
+      ]
+     }
+    }
+   ],
+   "excluded_source_assets": [],
+   "split": null,
+   "notes": "WARNING: white version only. Powkiddy states the black-version firmware and white-version firmware are not universal. The black-version Drive folder linked from Powkiddy's 2022-11-10 article is dead (404), so black-version firmware is unsourceable and saved for later. The unversioned update.zip (Oct 2021 charging-fix update) is older than the Jan 2022 GMS release and its version is not stated; excluded and documented. The GMS folder's tools subfolder (Betools .exe and a .key file) is excluded - not firmware, and a key file is not redistributed.",
+   "release_url": "https://github.com/KristopherTadlock/thimsy-firmware/releases/tag/powkiddy-x18s/android-vvi130007-gms",
+   "release_id": 503671778,
+   "release_assets": [
+    {
+     "name": "X18S_GMS.vVI130007.zip",
+     "size": 1682705138,
+     "sha256": "d173cfb35ec6f2b136bf34a42e21817a580edfe564e7cf0a7a5cfcef3a7368fe",
+     "github_digest": "sha256:d173cfb35ec6f2b136bf34a42e21817a580edfe564e7cf0a7a5cfcef3a7368fe"
+    },
+    {
+     "name": "SHA256SUMS.txt",
+     "size": 90,
+     "sha256": "e4885a583fd008b1f205fc1c2f6da8379b7c2c7129345ef1e2fde26bd864e743",
+     "github_digest": "sha256:e4885a583fd008b1f205fc1c2f6da8379b7c2c7129345ef1e2fde26bd864e743"
+    },
+    {
+     "name": "provenance.json",
+     "size": 5049,
+     "sha256": "7b6fe65315b445fe37504c5f5f657b10cb7ddfbf68ea66c32627fae16a12e676",
+     "github_digest": "sha256:7b6fe65315b445fe37504c5f5f657b10cb7ddfbf68ea66c32627fae16a12e676"
+    }
+   ],
+   "primary_sha256": "d173cfb35ec6f2b136bf34a42e21817a580edfe564e7cf0a7a5cfcef3a7368fe"
+  },
+  {
+   "device": "ayaneo-pocket-micro-classic",
+   "device_name": "AYANEO Pocket Micro Classic",
+   "os": "android",
+   "version": "20250924",
+   "version_slug": "20250924",
+   "release_tag": "ayaneo-pocket-micro-classic/android-20250924",
+   "release_title": "AYANEO Pocket Micro Classic \u2014 Android 20250924",
+   "source_url": "https://drive.google.com/drive/folders/1W17F-vdO2YpnLqCOC41xdh5L1jPQFlXz",
+   "source_page": "https://www.ayaneo.com/support/download",
+   "publisher": "maker",
+   "retrieved_date": "2026-12-30",
+   "timezone": "America/Los_Angeles",
+   "latest_verification": {
+    "date": "2026-12-29",
+    "evidence": "Product listing contains exactly one item (totalCount 1): 'AYANEO Pocket Micro Classic system upgrade installation package and flash tool', version v20250924, Drive folder 1W17F-vdO2YpnLqCOC41xdh5L1jPQFlXz. Folder contains exactly three files: M8168_AR05S_V02_20250924_user.zip, SP_Flash_Tool_V6_NoFormat.zip, Driver_Auto_Installer_EXE_v5.2307.00.zip. No newer package listed.",
+    "listing_url": "https://www.ayaneo.com/download/download/item-list?type_id=36&page=1",
+    "method": "AYANEO support-download data endpoint (item-list type_id=36 'AYANEO Pocket Micro Classic') + maker Drive folder listed in full",
+    "newest_seen": "v20250924",
+    "timezone": "America/Los_Angeles"
+   },
+   "source_metadata_recheck_at_download": {
+    "method": "Google Drive download endpoint range request (filename/size from Content-Disposition/Content-Range)",
+    "files": {
+     "1QsylUWwgAeDhcv3THzhNRMqMcUCAGG2H": {
+      "drive_id": "1QsylUWwgAeDhcv3THzhNRMqMcUCAGG2H",
+      "filename": "M8168_AR05S_V02_20250924_user.zip",
+      "size": 1758160023,
+      "content_type": "application/octet-stream",
+      "last_modified": "Mon, 10 Nov 2025 10:27:35 GMT",
+      "http_status": 206,
+      "content_disposition": "attachment; filename=\"M8168_AR05S_V02_20250924_user.zip\"",
+      "content_range": "bytes 0-0/1758160023"
+     },
+     "13kvWIuqTjbTP2c7bcuBMYp1lgfhU6WPB": {
+      "drive_id": "13kvWIuqTjbTP2c7bcuBMYp1lgfhU6WPB",
+      "filename": "SP_Flash_Tool_V6_NoFormat.zip",
+      "size": 12122415,
+      "content_type": "application/octet-stream",
+      "last_modified": "Mon, 10 Nov 2025 10:27:39 GMT",
+      "http_status": 206,
+      "content_disposition": "attachment; filename=\"SP_Flash_Tool_V6_NoFormat.zip\"",
+      "content_range": "bytes 0-0/12122415"
+     },
+     "1eGQbjWDIiuD4qu4293esT5CigWs20Vuy": {
+      "drive_id": "1eGQbjWDIiuD4qu4293esT5CigWs20Vuy",
+      "filename": "Driver_Auto_Installer_EXE_v5.2307.00.zip",
+      "size": 9453890,
+      "content_type": "application/octet-stream",
+      "last_modified": "Mon, 10 Nov 2025 10:23:41 GMT",
+      "http_status": 206,
+      "content_disposition": "attachment; filename=\"Driver_Auto_Installer_EXE_v5.2307.00.zip\"",
+      "content_range": "bytes 0-0/9453890"
+     }
+    }
+   },
+   "published_checksum": null,
+   "integrity": "sha256 + byte size computed on laptop after download; size compared with Google Drive metadata; no maker-published checksum exists for these packages; archive contents listed (names only) for device/version identity; nothing extracted or executed",
+   "manifest_check": null,
+   "files": [
+    {
+     "original_filename": "M8168_AR05S_V02_20250924_user.zip",
+     "release_asset_name": "M8168_AR05S_V02_20250924_user.zip",
+     "source_url": "https://drive.google.com/file/d/1QsylUWwgAeDhcv3THzhNRMqMcUCAGG2H/view",
+     "drive_id": "1QsylUWwgAeDhcv3THzhNRMqMcUCAGG2H",
+     "size": 1758160023,
+     "sha256": "5f928adb61a40b96d9daa509279d207a8af646c4588016928b6106693ef29e5c",
+     "github_digest": null,
+     "digest_result": "no maker-published checksum; size matches Drive metadata, own sha256 recorded",
+     "download": "downloaded",
+     "variant": "full flashing package",
+     "archive_listing": {
+      "entry_count": 39,
+      "top_level_names": [
+       "M8168_AR05S_V02_20250924_user"
+      ],
+      "first_entries": [
+       "M8168_AR05S_V02_20250924_user",
+       "M8168_AR05S_V02_20250924_user\\gz.img",
+       "M8168_AR05S_V02_20250924_user\\dpm.img",
+       "M8168_AR05S_V02_20250924_user\\super.img",
+       "M8168_AR05S_V02_20250924_user\\vbmeta_vendor.img",
+       "M8168_AR05S_V02_20250924_user\\tee.img",
+       "M8168_AR05S_V02_20250924_user\\CheckSum_Generate.ipdb",
+       "M8168_AR05S_V02_20250924_user\\MT6789_Android_scatter.xml",
+       "M8168_AR05S_V02_20250924_user\\libimagechecker.1.0.0.so",
+       "M8168_AR05S_V02_20250924_user\\boot.img",
+       "M8168_AR05S_V02_20250924_user\\pi_img.img",
+       "M8168_AR05S_V02_20250924_user\\logo.bin",
+       "M8168_AR05S_V02_20250924_user\\spmfw.img",
+       "M8168_AR05S_V02_20250924_user\\CheckSum_Generate.iobj",
+       "M8168_AR05S_V02_20250924_user\\mcupm.img",
+       "M8168_AR05S_V02_20250924_user\\CheckSum_Generator",
+       "M8168_AR05S_V02_20250924_user\\md1img.img",
+       "M8168_AR05S_V02_20250924_user\\vendor_boot-debug.img",
+       "M8168_AR05S_V02_20250924_user\\CheckSum_Generate.pdb",
+       "M8168_AR05S_V02_20250924_user\\scp.img"
+      ]
+     }
+    },
+    {
+     "original_filename": "SP_Flash_Tool_V6_NoFormat.zip",
+     "release_asset_name": "SP_Flash_Tool_V6_NoFormat.zip",
+     "source_url": "https://drive.google.com/file/d/13kvWIuqTjbTP2c7bcuBMYp1lgfhU6WPB/view",
+     "drive_id": "13kvWIuqTjbTP2c7bcuBMYp1lgfhU6WPB",
+     "size": 12122415,
+     "sha256": "c71dd4b433049c65ee72cf6b4823add42b32e755bec10ab1c6977a8753178f41",
+     "github_digest": null,
+     "digest_result": "no maker-published checksum; size matches Drive metadata, own sha256 recorded",
+     "download": "downloaded",
+     "variant": "companion SP Flash Tool from same maker folder (not firmware itself)",
+     "archive_listing": {
+      "entry_count": 34,
+      "top_level_names": [
+       "SP_Flash_Tool_V6_NoFormat"
+      ],
+      "first_entries": [
+       "SP_Flash_Tool_V6_NoFormat",
+       "SP_Flash_Tool_V6_NoFormat\\BackupData",
+       "SP_Flash_Tool_V6_NoFormat\\BackupData\\060acfcefc49477e0d97f11f2901e30c",
+       "SP_Flash_Tool_V6_NoFormat\\BackupData\\4aa4a70f97c4eb2aa8ee3cd44399207c",
+       "SP_Flash_Tool_V6_NoFormat\\BackupData\\4dbccb689e2418fc2c95097982f19b9f",
+       "SP_Flash_Tool_V6_NoFormat\\BackupData\\69f45b3066d5fa2ff07df3228f24761a",
+       "SP_Flash_Tool_V6_NoFormat\\BackupData\\bacf6395dbc3329e5b7055ebe5ea6826",
+       "SP_Flash_Tool_V6_NoFormat\\BackupData\\cfe081f668a9c396a4974e6db1877bcb",
+       "SP_Flash_Tool_V6_NoFormat\\BackupData\\ff084737d59d71f775c89e9728d26cd5",
+       "SP_Flash_Tool_V6_NoFormat\\console_mode.xsd",
+       "SP_Flash_Tool_V6_NoFormat\\flash.dll",
+       "SP_Flash_Tool_V6_NoFormat\\history.ini",
+       "SP_Flash_Tool_V6_NoFormat\\history.ini.FLeKOY",
+       "SP_Flash_Tool_V6_NoFormat\\imageChecker.dll",
+       "SP_Flash_Tool_V6_NoFormat\\libeay32.dll",
+       "SP_Flash_Tool_V6_NoFormat\\option.ini",
+       "SP_Flash_Tool_V6_NoFormat\\plugins",
+       "SP_Flash_Tool_V6_NoFormat\\plugins\\platforms",
+       "SP_Flash_Tool_V6_NoFormat\\plugins\\platforms\\qwindows.dll",
+       "SP_Flash_Tool_V6_NoFormat\\plugins\\styles"
+      ]
+     }
+    },
+    {
+     "original_filename": "Driver_Auto_Installer_EXE_v5.2307.00.zip",
+     "release_asset_name": "Driver_Auto_Installer_EXE_v5.2307.00.zip",
+     "source_url": "https://drive.google.com/file/d/1eGQbjWDIiuD4qu4293esT5CigWs20Vuy/view",
+     "drive_id": "1eGQbjWDIiuD4qu4293esT5CigWs20Vuy",
+     "size": 9453890,
+     "sha256": "139c994431d63820ec361e8a0e348819503d770c80a338427aab46d2c27fd9c0",
+     "github_digest": null,
+     "digest_result": "no maker-published checksum; size matches Drive metadata, own sha256 recorded",
+     "download": "downloaded",
+     "variant": "companion driver installer from same maker folder (not firmware itself)",
+     "archive_listing": {
+      "entry_count": 2,
+      "top_level_names": [
+       "Driver_Auto_Installer_SP_Drivers_20230214"
+      ],
+      "first_entries": [
+       "Driver_Auto_Installer_SP_Drivers_20230214",
+       "Driver_Auto_Installer_SP_Drivers_20230214\\DriverInstall.exe"
+      ]
+     }
+    }
+   ],
+   "excluded_source_assets": [],
+   "split": null,
+   "notes": "Maker folder contains the firmware plus SP Flash Tool and driver installer; companions included labelled so the set is complete as AYANEO publishes it (Odin precedent). Nothing was executed.",
+   "release_url": "https://github.com/KristopherTadlock/thimsy-firmware/releases/tag/ayaneo-pocket-micro-classic/android-20250924",
+   "release_id": 503689397,
+   "release_assets": [
+    {
+     "name": "M8168_AR05S_V02_20250924_user.zip",
+     "size": 1758160023,
+     "sha256": "5f928adb61a40b96d9daa509279d207a8af646c4588016928b6106693ef29e5c",
+     "github_digest": "sha256:5f928adb61a40b96d9daa509279d207a8af646c4588016928b6106693ef29e5c"
+    },
+    {
+     "name": "SP_Flash_Tool_V6_NoFormat.zip",
+     "size": 12122415,
+     "sha256": "c71dd4b433049c65ee72cf6b4823add42b32e755bec10ab1c6977a8753178f41",
+     "github_digest": "sha256:c71dd4b433049c65ee72cf6b4823add42b32e755bec10ab1c6977a8753178f41"
+    },
+    {
+     "name": "Driver_Auto_Installer_EXE_v5.2307.00.zip",
+     "size": 9453890,
+     "sha256": "139c994431d63820ec361e8a0e348819503d770c80a338427aab46d2c27fd9c0",
+     "github_digest": "sha256:139c994431d63820ec361e8a0e348819503d770c80a338427aab46d2c27fd9c0"
+    },
+    {
+     "name": "SHA256SUMS.txt",
+     "size": 306,
+     "sha256": "af62f94230edee95c35495530ae4d951f3f97102eb10c5722627ad87c735b905",
+     "github_digest": "sha256:af62f94230edee95c35495530ae4d951f3f97102eb10c5722627ad87c735b905"
+    },
+    {
+     "name": "provenance.json",
+     "size": 8260,
+     "sha256": "e569f7f38ea3fb3a0fd8240eaee7c97151f41f0dd7c4d13b26e4c9d246b53276",
+     "github_digest": "sha256:e569f7f38ea3fb3a0fd8240eaee7c97151f41f0dd7c4d13b26e4c9d246b53276"
+    }
+   ],
+   "primary_sha256": "5f928adb61a40b96d9daa509279d207a8af646c4588016928b6106693ef29e5c"
   }
  ]
 }
