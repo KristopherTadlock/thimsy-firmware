@@ -4150,6 +4150,2914 @@
     }
    ],
    "primary_sha256": "f4f7eae7e9a85a5703f8d42a670c0740d1a7b7954f3a364b42260cec99b89d57"
+  },
+  {
+   "device": "xifan-xf40h",
+   "device_name": "XiFan XF40H",
+   "os": "linux",
+   "version": "EmuELEC 20250908",
+   "version_slug": "emuelec-20250908",
+   "release_tag": "xifan-xf40h/linux-emuelec-20250908",
+   "release_title": "XiFan XF40H \u2014 Linux EmuELEC 20250908",
+   "source_url": "https://github.com/handheld520/XiFan-XF40H/releases/tag/0927",
+   "source_page": "https://handheld520.github.io/handheld/XF40H.html",
+   "publisher": "maker (handheld520 / \u7a00\u8303\u79d1\u6280 XiFan Technology; see identity_verification)",
+   "retrieved_date": "2026-12-30",
+   "timezone": "America/Los_Angeles",
+   "latest_verification": {
+    "date": "2026-12-30",
+    "evidence": "Releases: 20250626 (build 20250626), 20250628 (20250628), 20250704 (20250702), 0927 published 2025-09-27 (build 20250908) - newest by published date and build date. Matches PR #1. Each release carries plain .img.gz + _EMMC_update.img.gz variants; both included and labelled.",
+    "listing_url": "https://github.com/handheld520/XiFan-XF40H/releases",
+    "method": "GitHub API release list for handheld520/XiFan-XF40H re-fetched in full; device page exists in site repo handheld/ directory",
+    "newest_seen": "tag 0927 published 2025-09-27, build 20250908",
+    "timezone": "America/Los_Angeles"
+   },
+   "source_metadata_recheck_at_download": {
+    "repo": "handheld520/XiFan-XF40H",
+    "tag": "0927",
+    "release_id": 250354779,
+    "published_at": "2025-09-27T02:05:02Z",
+    "updated_at": "2025-09-27T02:05:02Z",
+    "assets": {
+     "XF40H-V1-B703_44695c_Dirty_20250908.img.gz": {
+      "id": 297609888,
+      "size": 1033771079,
+      "digest": "sha256:9dd3cc096e1d514d4c2c2bffc7096f953812dbe0ac99df9d485848bb8ee2f908",
+      "created_at": "2025-09-26T17:01:43Z",
+      "updated_at": "2025-09-26T17:52:04Z"
+     },
+     "XF40H-V1-B703_44695c_Dirty_20250908_EMMC_update.img.gz": {
+      "id": 297597697,
+      "size": 1033780555,
+      "digest": "sha256:9db949e788609434ad9dd357795387a288ae2d3c6c7ce73c6fb4ac6027a9f952",
+      "created_at": "2025-09-26T16:12:27Z",
+      "updated_at": "2025-09-26T17:01:43Z"
+     }
+    }
+   },
+   "published_checksum": "GitHub asset sha256 digests (verified at download)",
+   "integrity": "sha256 + byte size computed on laptop after download; compared with GitHub source asset digest where published; archive contents listed (names only) for device/version identity; nothing extracted or executed",
+   "manifest_check": null,
+   "identity_verification": {
+    "account": "handheld520 (GitHub user, created 2025-05-06, 20 public repos, profile name/company/blog/bio empty)",
+    "date": "2026-12-30",
+    "evidence": [
+     "handheld520.github.io site title is \u7a00\u8303\u79d1\u6280 (XiFan Technology), \u673a\u578b\u5c55\u793a (model showcase); repo CNAME is www.seefunplay.com and that domain serves the same \u7a00\u8303\u79d1\u6280 site (checked 2026-12-30)",
+     "All 20 public repos are XiFan device firmware repos (XiFan-XF40H, XiFan-R36Pro, XiFan-MINI40, ...) plus the site repo; site handheld/ directory has a page per device model (XF40H.html, R36Pro.html, XF35H.html, MINI40.html, ...)",
+     "Device pages link the same repos' releases (PR #1 research); model names carry XF (XiFan) prefixes; firmware filenames embed board/project IDs (XF40H-V1-B703, RF3536K3KA, ZED2024080062)",
+     "Release notes are maker-style engineering notes (e.g. R36Pro 20250422 'fix dpad/abxy missed-key issue', XF40H 'optimize language switching time')",
+     "Independent retail listing names manufacturer 'Shenzhen Xi Fan Technology Co., Ltd.' for model XF40H (TikTok Shop listing, AI-generated description - weak corroboration only)",
+     "Caveat: GitHub profile itself carries no company name/contact; devices are also marketed under generic 'Game Console' branding. Identity rests on the self-presented \u7a00\u8303\u79d1\u6280 site + custom domain + consistent device repo set, same self-presentation basis as other maker GitHub channels used in batch 1."
+    ],
+    "timezone": "America/Los_Angeles",
+    "verdict": "maker-attributed, established to release-process standard with caveat recorded"
+   },
+   "contents_gate": "RKFW/RKAF partition entries parsed; EMUELEC boot.img FAT32 + SYSTEM squashfs and STORAGE ext filesystems listed (names only, nothing executed); suspected ROM count 0 for every included file - stock EmuELEC system image, no game ROMs",
+   "files": [
+    {
+     "original_filename": "XF40H-V1-B703_44695c_Dirty_20250908.img.gz",
+     "release_asset_name": "XF40H-V1-B703_44695c_Dirty_20250908.img.gz",
+     "source_url": "https://github.com/handheld520/XiFan-XF40H/releases/download/0927/XF40H-V1-B703_44695c_Dirty_20250908.img.gz",
+     "size": 1033771079,
+     "sha256": "9dd3cc096e1d514d4c2c2bffc7096f953812dbe0ac99df9d485848bb8ee2f908",
+     "github_digest": "sha256:9dd3cc096e1d514d4c2c2bffc7096f953812dbe0ac99df9d485848bb8ee2f908",
+     "digest_result": "match",
+     "download": "already-present",
+     "variant": "plain (SD card) form",
+     "archive_listing": null,
+     "contents_inspection": {
+      "filename": "XF40H-V1-B703_44695c_Dirty_20250908.img.gz",
+      "size": 1033771079,
+      "sha256": "9dd3cc096e1d514d4c2c2bffc7096f953812dbe0ac99df9d485848bb8ee2f908",
+      "expected_digest": "sha256:9dd3cc096e1d514d4c2c2bffc7096f953812dbe0ac99df9d485848bb8ee2f908",
+      "digest_result": "match",
+      "download": "already-present",
+      "gzip_inner": [
+       "XF40H-V1-B703_44695c_Dirty_20250908.img"
+      ],
+      "inner_image": {
+       "name": "XF40H-V1-B703_44695c_Dirty_20250908.img",
+       "size": 2734686208,
+       "sha256": "69cb4fe4c947250296e2f013e08e3a5bf364509c14a0e34f59b673ee60335127"
+      },
+      "mbr_signature": "55aa",
+      "partitions": [
+       {
+        "index": 1,
+        "type": "0xc",
+        "start_lba": 32768,
+        "sectors": 4194304,
+        "size": 2147483648,
+        "fs_magic": "FAT32",
+        "listing": {
+         "fs": "FAT32",
+         "label": "EMUELEC"
+        },
+        "summary": {
+         "file_count": 18,
+         "dir_count": 1,
+         "top_dirs": [
+          "EXTLINUX"
+         ],
+         "root_files": [
+          "rf3640g4ka.dtb",
+          "BOOT.INI",
+          "KERNEL",
+          "SYSTEM",
+          "KERNEL.MD5",
+          "SYSTEM.MD5",
+          "LOGO.BMP",
+          "logo_kernel.bmp",
+          "get_kernel_log.sh",
+          "battery_0.bmp",
+          "battery_1.bmp",
+          "battery_2.bmp",
+          "battery_3.bmp",
+          "battery_4.bmp",
+          "battery_5.bmp",
+          "battery_fail.bmp"
+         ],
+         "ext_histogram_top": [
+          [
+           ".bmp",
+           9
+          ],
+          [
+           ".conf",
+           2
+          ],
+          [
+           "(none)",
+           2
+          ],
+          [
+           ".md5",
+           2
+          ],
+          [
+           ".dtb",
+           1
+          ],
+          [
+           ".ini",
+           1
+          ],
+          [
+           ".sh",
+           1
+          ]
+         ],
+         "suspected_rom_count": 0,
+         "suspected_rom_sample": [],
+         "suspected_rom_bytes": 0,
+         "total_file_bytes": 1142676394
+        },
+        "roms_dir_files": []
+       },
+       {
+        "index": 2,
+        "type": "0x83",
+        "start_lba": 4227072,
+        "sectors": 1048576,
+        "size": 536870912,
+        "fs_magic": "unknown"
+       },
+       {
+        "index": 3,
+        "type": "0x83",
+        "start_lba": 5275648,
+        "sectors": 65536,
+        "size": 33554432,
+        "fs_magic": "ext",
+        "listing": {
+         "fs": "ext4"
+        },
+        "summary": {
+         "file_count": 1,
+         "dir_count": 1,
+         "top_dirs": [
+          "lost+found"
+         ],
+         "root_files": [
+          ".please_resize_me"
+         ],
+         "ext_histogram_top": [
+          [
+           "(none)",
+           1
+          ]
+         ],
+         "suspected_rom_count": 0,
+         "suspected_rom_sample": [],
+         "suspected_rom_bytes": 0,
+         "total_file_bytes": 0
+        },
+        "roms_dir_files": []
+       }
+      ],
+      "image_total_partition_bytes": 2717908992
+     },
+     "suspected_rom_count": 0
+    },
+    {
+     "original_filename": "XF40H-V1-B703_44695c_Dirty_20250908_EMMC_update.img.gz",
+     "release_asset_name": "XF40H-V1-B703_44695c_Dirty_20250908_EMMC_update.img.gz",
+     "source_url": "https://github.com/handheld520/XiFan-XF40H/releases/download/0927/XF40H-V1-B703_44695c_Dirty_20250908_EMMC_update.img.gz",
+     "size": 1033780555,
+     "sha256": "9db949e788609434ad9dd357795387a288ae2d3c6c7ce73c6fb4ac6027a9f952",
+     "github_digest": "sha256:9db949e788609434ad9dd357795387a288ae2d3c6c7ce73c6fb4ac6027a9f952",
+     "digest_result": "match",
+     "download": "already-present",
+     "variant": "EMMC (internal memory) update form",
+     "archive_listing": null,
+     "contents_inspection": {
+      "filename": "XF40H-V1-B703_44695c_Dirty_20250908_EMMC_update.img.gz",
+      "size": 1033780555,
+      "sha256": "9db949e788609434ad9dd357795387a288ae2d3c6c7ce73c6fb4ac6027a9f952",
+      "expected_digest": "sha256:9db949e788609434ad9dd357795387a288ae2d3c6c7ce73c6fb4ac6027a9f952",
+      "digest_result": "match",
+      "download": "already-present",
+      "gzip_inner": [
+       "XF40H-V1-B703_44695c_Dirty_20250908_EMMC_update.img"
+      ],
+      "inner_image": {
+       "name": "XF40H-V1-B703_44695c_Dirty_20250908_EMMC_update.img",
+       "size": 2190143960,
+       "sha256": "b8fa5528ffca3eb431d1123be911a05f70814d43e7d90e04c8d75a00ce7e3162"
+      },
+      "container": {
+       "format": "RKFW/RKAF",
+       "rkaf_offset": 354740
+      },
+      "partitions": [
+       {
+        "name": "package-file",
+        "filename": "package-file",
+        "pos": 2048,
+        "size": 225,
+        "tail_u32": [
+         0,
+         2048,
+         4294967295,
+         1,
+         225
+        ],
+        "fs_magic": "unknown",
+        "absolute_offset": 356788
+       },
+       {
+        "name": "bootloader",
+        "filename": "MiniLoaderAll.bin",
+        "pos": 4096,
+        "size": 354638,
+        "tail_u32": [
+         0,
+         4096,
+         4294967295,
+         174,
+         354638
+        ],
+        "fs_magic": "unknown",
+        "absolute_offset": 358836
+       },
+       {
+        "name": "parameter",
+        "filename": "parameter.txt",
+        "pos": 360448,
+        "size": 427,
+        "tail_u32": [
+         16384,
+         360448,
+         0,
+         1,
+         427
+        ],
+        "fs_magic": "unknown",
+        "absolute_offset": 715188
+       },
+       {
+        "name": "uboot",
+        "filename": "uboot.img",
+        "pos": 362496,
+        "size": 4194304,
+        "tail_u32": [
+         8192,
+         362496,
+         16384,
+         2048,
+         4194304
+        ],
+        "fs_magic": "unknown",
+        "absolute_offset": 717236
+       },
+       {
+        "name": "trust",
+        "filename": "trust.img",
+        "pos": 4556800,
+        "size": 4194304,
+        "tail_u32": [
+         8192,
+         4556800,
+         24576,
+         2048,
+         4194304
+        ],
+        "fs_magic": "unknown",
+        "absolute_offset": 4911540
+       },
+       {
+        "name": "EMUELEC",
+        "filename": "boot.img",
+        "pos": 8751104,
+        "size": 2147483648,
+        "tail_u32": [
+         4194304,
+         8751104,
+         32768,
+         1048576,
+         2147483648
+        ],
+        "fs_magic": "FAT32",
+        "absolute_offset": 9105844,
+        "listing": {
+         "fs": "FAT32",
+         "label": "EMUELEC"
+        },
+        "summary": {
+         "file_count": 18,
+         "dir_count": 1,
+         "top_dirs": [
+          "EXTLINUX"
+         ],
+         "root_files": [
+          "rf3640g4ka.dtb",
+          "BOOT.INI",
+          "KERNEL",
+          "SYSTEM",
+          "KERNEL.MD5",
+          "SYSTEM.MD5",
+          "LOGO.BMP",
+          "logo_kernel.bmp",
+          "get_kernel_log.sh",
+          "battery_0.bmp",
+          "battery_1.bmp",
+          "battery_2.bmp",
+          "battery_3.bmp",
+          "battery_4.bmp",
+          "battery_5.bmp",
+          "battery_fail.bmp"
+         ],
+         "ext_histogram_top": [
+          [
+           ".bmp",
+           9
+          ],
+          [
+           ".conf",
+           2
+          ],
+          [
+           "(none)",
+           2
+          ],
+          [
+           ".md5",
+           2
+          ],
+          [
+           ".dtb",
+           1
+          ],
+          [
+           ".ini",
+           1
+          ],
+          [
+           ".sh",
+           1
+          ]
+         ],
+         "suspected_rom_count": 0,
+         "suspected_rom_sample": [],
+         "suspected_rom_bytes": 0,
+         "total_file_bytes": 1142676394
+        },
+        "roms_dir_files": [],
+        "all_files_sample": [
+         {
+          "path": "rf3640g4ka.dtb",
+          "size": 108097
+         },
+         {
+          "path": "EXTLINUX/extlinux.conf",
+          "size": 211
+         },
+         {
+          "path": "EXTLINUX/rf3640g4ka.dtb.conf",
+          "size": 211
+         },
+         {
+          "path": "BOOT.INI",
+          "size": 502
+         },
+         {
+          "path": "KERNEL",
+          "size": 30849032
+         },
+         {
+          "path": "SYSTEM",
+          "size": 1108099072
+         },
+         {
+          "path": "KERNEL.MD5",
+          "size": 48
+         },
+         {
+          "path": "SYSTEM.MD5",
+          "size": 48
+         },
+         {
+          "path": "LOGO.BMP",
+          "size": 1555254
+         },
+         {
+          "path": "logo_kernel.bmp",
+          "size": 1555254
+         },
+         {
+          "path": "get_kernel_log.sh",
+          "size": 73
+         },
+         {
+          "path": "battery_0.bmp",
+          "size": 72656
+         },
+         {
+          "path": "battery_1.bmp",
+          "size": 72656
+         },
+         {
+          "path": "battery_2.bmp",
+          "size": 72656
+         },
+         {
+          "path": "battery_3.bmp",
+          "size": 72656
+         },
+         {
+          "path": "battery_4.bmp",
+          "size": 72656
+         },
+         {
+          "path": "battery_5.bmp",
+          "size": 72656
+         },
+         {
+          "path": "battery_fail.bmp",
+          "size": 72656
+         }
+        ],
+        "system_squashfs": {
+         "system_size": 1108099072,
+         "magic": "hsqs",
+         "entry_count": 16981,
+         "top_level": [
+          "bin",
+          "dev",
+          "ee_arch",
+          "emuelec",
+          "etc",
+          "etc\\ImageMagick-7",
+          "etc\\ImageMagick-7\\colors.xml",
+          "etc\\ImageMagick-7\\delegates.xml",
+          "etc\\ImageMagick-7\\log.xml",
+          "etc\\ImageMagick-7\\mime.xml",
+          "etc\\ImageMagick-7\\policy.xml",
+          "etc\\ImageMagick-7\\quantization-table.xml",
+          "etc\\ImageMagick-7\\thresholds.xml",
+          "etc\\ImageMagick-7\\type-apple.xml",
+          "etc\\ImageMagick-7\\type-dejavu.xml",
+          "etc\\ImageMagick-7\\type-ghostscript.xml",
+          "etc\\ImageMagick-7\\type-urw-base35.xml",
+          "etc\\ImageMagick-7\\type-windows.xml",
+          "etc\\ImageMagick-7\\type.xml",
+          "etc\\avahi",
+          "etc\\avahi\\avahi-daemon.conf",
+          "etc\\avahi\\hosts",
+          "etc\\avahi\\services",
+          "etc\\avahi\\services\\sftp-ssh.service",
+          "etc\\avahi\\services\\ssh.service",
+          "etc\\bindresvport.blacklist",
+          "etc\\binfmt.d",
+          "etc\\binfmt.d\\box64.conf",
+          "etc\\binfmt.d\\box86.conf",
+          "etc\\connman",
+          "etc\\connman\\main.conf",
+          "etc\\dbus-1",
+          "etc\\dbus-1\\session.conf",
+          "etc\\dbus-1\\system.conf",
+          "etc\\dbus-1\\system.d",
+          "etc\\dbus-1\\system.d\\avahi-dbus.conf",
+          "etc\\dbus-1\\system.d\\connman.conf",
+          "etc\\dbus-1\\system.d\\dbus-wpa_supplicant.conf",
+          "etc\\dbus-1\\system.d\\pulseaudio-system.conf",
+          "etc\\e2scrub.conf"
+         ],
+         "roms_entries": [],
+         "roms_entry_count": 0,
+         "sample": [
+          "bin",
+          "dev",
+          "ee_arch",
+          "emuelec",
+          "etc",
+          "flash",
+          "lib",
+          "media",
+          "portmaster",
+          "proc",
+          "roms",
+          "run",
+          "sbin",
+          "storage",
+          "sys",
+          "tmp",
+          "usr",
+          "var",
+          "etc\\ImageMagick-7",
+          "etc\\avahi",
+          "etc\\bindresvport.blacklist",
+          "etc\\binfmt.d",
+          "etc\\connman",
+          "etc\\dbus-1",
+          "etc\\e2scrub.conf",
+          "etc\\emulationstation",
+          "etc\\environment",
+          "etc\\ethertypes",
+          "etc\\fluidsynth",
+          "etc\\fonts"
+         ]
+        }
+       },
+       {
+        "name": "STORAGE",
+        "filename": "rootfs.img",
+        "pos": 2156234752,
+        "size": 33554432,
+        "tail_u32": [
+         4294967295,
+         2156234752,
+         5275648,
+         16384,
+         33554432
+        ],
+        "fs_magic": "ext",
+        "absolute_offset": 2156589492,
+        "listing": {
+         "fs": "ext4"
+        },
+        "summary": {
+         "file_count": 1,
+         "dir_count": 1,
+         "top_dirs": [
+          "lost+found"
+         ],
+         "root_files": [
+          ".please_resize_me"
+         ],
+         "ext_histogram_top": [
+          [
+           "(none)",
+           1
+          ]
+         ],
+         "suspected_rom_count": 0,
+         "suspected_rom_sample": [],
+         "suspected_rom_bytes": 0,
+         "total_file_bytes": 0
+        },
+        "roms_dir_files": [],
+        "all_files_sample": [
+         {
+          "path": ".please_resize_me",
+          "size": 0
+         }
+        ]
+       }
+      ],
+      "image_total_partition_bytes": 2189781978
+     },
+     "suspected_rom_count": 0
+    }
+   ],
+   "excluded_source_assets": [],
+   "split": null,
+   "notes": "RKFW/RKAF Rockchip firmware container (PX30/RK3326). Contents gate: EMUELEC boot.img FAT32 (KERNEL, SYSTEM squashfs, dtb, logos, EXTLINUX) + STORAGE rootfs.img ext empty resize template; no ROMs found (see contents findings in provenance). Plain variant is the SD-card form, _EMMC_update the internal-memory form, per filename convention.",
+   "release_url": "https://github.com/KristopherTadlock/thimsy-firmware/releases/tag/xifan-xf40h/linux-emuelec-20250908",
+   "release_id": 504265851,
+   "release_assets": [
+    {
+     "name": "XF40H-V1-B703_44695c_Dirty_20250908.img.gz",
+     "size": 1033771079,
+     "sha256": "9dd3cc096e1d514d4c2c2bffc7096f953812dbe0ac99df9d485848bb8ee2f908",
+     "github_digest": "sha256:9dd3cc096e1d514d4c2c2bffc7096f953812dbe0ac99df9d485848bb8ee2f908"
+    },
+    {
+     "name": "XF40H-V1-B703_44695c_Dirty_20250908_EMMC_update.img.gz",
+     "size": 1033780555,
+     "sha256": "9db949e788609434ad9dd357795387a288ae2d3c6c7ce73c6fb4ac6027a9f952",
+     "github_digest": "sha256:9db949e788609434ad9dd357795387a288ae2d3c6c7ce73c6fb4ac6027a9f952"
+    },
+    {
+     "name": "SHA256SUMS.txt",
+     "size": 232,
+     "sha256": "5a43ea4ecf9e19d62a9cb45662b346e1c1cb5276501aeef922497fd805a0342a",
+     "github_digest": "sha256:5a43ea4ecf9e19d62a9cb45662b346e1c1cb5276501aeef922497fd805a0342a"
+    },
+    {
+     "name": "provenance.json",
+     "size": 17787,
+     "sha256": "62f1d6f71241f229ca4a61aa87a03ef8854c3c28d96ccf790d05c8ff9626049a",
+     "github_digest": "sha256:62f1d6f71241f229ca4a61aa87a03ef8854c3c28d96ccf790d05c8ff9626049a"
+    }
+   ],
+   "primary_sha256": "9dd3cc096e1d514d4c2c2bffc7096f953812dbe0ac99df9d485848bb8ee2f908"
+  },
+  {
+   "device": "xifan-r36pro",
+   "device_name": "XiFan R36 Pro",
+   "os": "linux",
+   "version": "EmuELEC 20250911",
+   "version_slug": "emuelec-20250911",
+   "release_tag": "xifan-r36pro/linux-emuelec-20250911",
+   "release_title": "XiFan R36 Pro \u2014 Linux EmuELEC 20250911",
+   "source_url": "https://github.com/handheld520/XiFan-R36Pro/releases/tag/20250927",
+   "source_page": "https://github.com/handheld520/XiFan-R36Pro/releases",
+   "publisher": "maker (handheld520 / \u7a00\u8303\u79d1\u6280 XiFan Technology; see identity_verification)",
+   "retrieved_date": "2026-12-30",
+   "timezone": "America/Los_Angeles",
+   "latest_verification": {
+    "date": "2026-12-30",
+    "evidence": "Exactly two releases: 20250422 (build 20250422) and 20250927 (build 20250911, marked Latest). Matches PR #1 (newer than device-page link). Plain + _EMMC_update variants both included.",
+    "listing_url": "https://github.com/handheld520/XiFan-R36Pro/releases",
+    "method": "GitHub API release list for handheld520/XiFan-R36Pro re-fetched in full",
+    "newest_seen": "tag 20250927 published 2025-09-27, build 20250911",
+    "timezone": "America/Los_Angeles"
+   },
+   "source_metadata_recheck_at_download": {
+    "repo": "handheld520/XiFan-R36Pro",
+    "tag": "20250927",
+    "release_id": 250458644,
+    "published_at": "2025-09-27T04:36:38Z",
+    "updated_at": "2025-09-27T04:36:38Z",
+    "assets": {
+     "XFR36PRO-V1-B703_RF3536K3KA_ZED2024080062_67fc1b_20250911.img.gz": {
+      "id": 297779249,
+      "size": 1040316679,
+      "digest": "sha256:7028fd5bef4108d01b575d64367872db1b42878d15d955148c24393d3ee81666",
+      "created_at": "2025-09-27T02:54:17Z",
+      "updated_at": "2025-09-27T03:44:15Z"
+     },
+     "XFR36PRO-V1-B703_RF3536K3KA_ZED2024080062_67fc1b_20250911_EMMC_update.img.gz": {
+      "id": 297790977,
+      "size": 1040313405,
+      "digest": "sha256:d99d2868f86eb9d8d572eab931b97cd5af4d0d4f6a3a17843b01e14bbc1d9a90",
+      "created_at": "2025-09-27T03:44:15Z",
+      "updated_at": "2025-09-27T04:33:47Z"
+     }
+    }
+   },
+   "published_checksum": "GitHub asset sha256 digests (verified at download)",
+   "integrity": "sha256 + byte size computed on laptop after download; compared with GitHub source asset digest where published; archive contents listed (names only) for device/version identity; nothing extracted or executed",
+   "manifest_check": null,
+   "identity_verification": {
+    "account": "handheld520 (GitHub user, created 2025-05-06, 20 public repos, profile name/company/blog/bio empty)",
+    "date": "2026-12-30",
+    "evidence": [
+     "handheld520.github.io site title is \u7a00\u8303\u79d1\u6280 (XiFan Technology), \u673a\u578b\u5c55\u793a (model showcase); repo CNAME is www.seefunplay.com and that domain serves the same \u7a00\u8303\u79d1\u6280 site (checked 2026-12-30)",
+     "All 20 public repos are XiFan device firmware repos (XiFan-XF40H, XiFan-R36Pro, XiFan-MINI40, ...) plus the site repo; site handheld/ directory has a page per device model (XF40H.html, R36Pro.html, XF35H.html, MINI40.html, ...)",
+     "Device pages link the same repos' releases (PR #1 research); model names carry XF (XiFan) prefixes; firmware filenames embed board/project IDs (XF40H-V1-B703, RF3536K3KA, ZED2024080062)",
+     "Release notes are maker-style engineering notes (e.g. R36Pro 20250422 'fix dpad/abxy missed-key issue', XF40H 'optimize language switching time')",
+     "Independent retail listing names manufacturer 'Shenzhen Xi Fan Technology Co., Ltd.' for model XF40H (TikTok Shop listing, AI-generated description - weak corroboration only)",
+     "Caveat: GitHub profile itself carries no company name/contact; devices are also marketed under generic 'Game Console' branding. Identity rests on the self-presented \u7a00\u8303\u79d1\u6280 site + custom domain + consistent device repo set, same self-presentation basis as other maker GitHub channels used in batch 1."
+    ],
+    "timezone": "America/Los_Angeles",
+    "verdict": "maker-attributed, established to release-process standard with caveat recorded"
+   },
+   "contents_gate": "RKFW/RKAF partition entries parsed; EMUELEC boot.img FAT32 + SYSTEM squashfs and STORAGE ext filesystems listed (names only, nothing executed); suspected ROM count 0 for every included file - stock EmuELEC system image, no game ROMs",
+   "files": [
+    {
+     "original_filename": "XFR36PRO-V1-B703_RF3536K3KA_ZED2024080062_67fc1b_20250911.img.gz",
+     "release_asset_name": "XFR36PRO-V1-B703_RF3536K3KA_ZED2024080062_67fc1b_20250911.img.gz",
+     "source_url": "https://github.com/handheld520/XiFan-R36Pro/releases/download/20250927/XFR36PRO-V1-B703_RF3536K3KA_ZED2024080062_67fc1b_20250911.img.gz",
+     "size": 1040316679,
+     "sha256": "7028fd5bef4108d01b575d64367872db1b42878d15d955148c24393d3ee81666",
+     "github_digest": "sha256:7028fd5bef4108d01b575d64367872db1b42878d15d955148c24393d3ee81666",
+     "digest_result": "match",
+     "download": "already-present",
+     "variant": "plain (SD card) form",
+     "archive_listing": null,
+     "contents_inspection": {
+      "filename": "XFR36PRO-V1-B703_RF3536K3KA_ZED2024080062_67fc1b_20250911.img.gz",
+      "size": 1040316679,
+      "sha256": "7028fd5bef4108d01b575d64367872db1b42878d15d955148c24393d3ee81666",
+      "expected_digest": "sha256:7028fd5bef4108d01b575d64367872db1b42878d15d955148c24393d3ee81666",
+      "digest_result": "match",
+      "download": "downloaded",
+      "gzip_inner": [
+       "XFR36PRO-V1-B703_RF3536K3KA_ZED2024080062_67fc1b_20250911.img"
+      ],
+      "inner_image": {
+       "name": "XFR36PRO-V1-B703_RF3536K3KA_ZED2024080062_67fc1b_20250911.img",
+       "size": 2734686208,
+       "sha256": "5f77696a60ffbe6bdeb6a523e52a309f5b0592ee66bccb19090f57d9eb4e87bb"
+      },
+      "mbr_signature": "55aa",
+      "partitions": [
+       {
+        "index": 1,
+        "type": "0xc",
+        "start_lba": 32768,
+        "sectors": 4194304,
+        "size": 2147483648,
+        "fs_magic": "FAT32",
+        "listing": {
+         "fs": "FAT32",
+         "label": "EMUELEC"
+        },
+        "summary": {
+         "file_count": 18,
+         "dir_count": 1,
+         "top_dirs": [
+          "EXTLINUX"
+         ],
+         "root_files": [
+          "rf3536k3ka.dtb",
+          "BOOT.INI",
+          "KERNEL",
+          "SYSTEM",
+          "KERNEL.MD5",
+          "SYSTEM.MD5",
+          "LOGO.BMP",
+          "logo_kernel.bmp",
+          "get_kernel_log.sh",
+          "battery_0.bmp",
+          "battery_1.bmp",
+          "battery_2.bmp",
+          "battery_3.bmp",
+          "battery_4.bmp",
+          "battery_5.bmp",
+          "battery_fail.bmp"
+         ],
+         "ext_histogram_top": [
+          [
+           ".bmp",
+           9
+          ],
+          [
+           ".conf",
+           2
+          ],
+          [
+           "(none)",
+           2
+          ],
+          [
+           ".md5",
+           2
+          ],
+          [
+           ".dtb",
+           1
+          ],
+          [
+           ".ini",
+           1
+          ],
+          [
+           ".sh",
+           1
+          ]
+         ],
+         "suspected_rom_count": 0,
+         "suspected_rom_sample": [],
+         "suspected_rom_bytes": 0,
+         "total_file_bytes": 1137073228
+        },
+        "roms_dir_files": []
+       },
+       {
+        "index": 2,
+        "type": "0x83",
+        "start_lba": 4227072,
+        "sectors": 1048576,
+        "size": 536870912,
+        "fs_magic": "unknown"
+       },
+       {
+        "index": 3,
+        "type": "0x83",
+        "start_lba": 5275648,
+        "sectors": 65536,
+        "size": 33554432,
+        "fs_magic": "ext",
+        "listing": {
+         "fs": "ext4"
+        },
+        "summary": {
+         "file_count": 42,
+         "dir_count": 8,
+         "top_dirs": [
+          "lost+found",
+          "manual_install"
+         ],
+         "root_files": [
+          ".please_resize_me"
+         ],
+         "ext_histogram_top": [
+          [
+           ".png",
+           36
+          ],
+          [
+           ".sh",
+           3
+          ],
+          [
+           "(none)",
+           2
+          ],
+          [
+           ".gptk",
+           1
+          ]
+         ],
+         "suspected_rom_count": 0,
+         "suspected_rom_sample": [],
+         "suspected_rom_bytes": 0,
+         "total_file_bytes": 11672965
+        },
+        "roms_dir_files": []
+       }
+      ],
+      "image_total_partition_bytes": 2717908992
+     },
+     "suspected_rom_count": 0
+    },
+    {
+     "original_filename": "XFR36PRO-V1-B703_RF3536K3KA_ZED2024080062_67fc1b_20250911_EMMC_update.img.gz",
+     "release_asset_name": "XFR36PRO-V1-B703_RF3536K3KA_ZED2024080062_67fc1b_20250911_EMMC_update.img.gz",
+     "source_url": "https://github.com/handheld520/XiFan-R36Pro/releases/download/20250927/XFR36PRO-V1-B703_RF3536K3KA_ZED2024080062_67fc1b_20250911_EMMC_update.img.gz",
+     "size": 1040313405,
+     "sha256": "d99d2868f86eb9d8d572eab931b97cd5af4d0d4f6a3a17843b01e14bbc1d9a90",
+     "github_digest": "sha256:d99d2868f86eb9d8d572eab931b97cd5af4d0d4f6a3a17843b01e14bbc1d9a90",
+     "digest_result": "match",
+     "download": "already-present",
+     "variant": "EMMC (internal memory) update form",
+     "archive_listing": null,
+     "contents_inspection": {
+      "filename": "XFR36PRO-V1-B703_RF3536K3KA_ZED2024080062_67fc1b_20250911_EMMC_update.img.gz",
+      "size": 1040313405,
+      "sha256": "d99d2868f86eb9d8d572eab931b97cd5af4d0d4f6a3a17843b01e14bbc1d9a90",
+      "expected_digest": "sha256:d99d2868f86eb9d8d572eab931b97cd5af4d0d4f6a3a17843b01e14bbc1d9a90",
+      "digest_result": "match",
+      "download": "downloaded",
+      "gzip_inner": [
+       "XFR36PRO-V1-B703_RF3536K3KA_ZED2024080062_67fc1b_20250911_EMMC_update.img"
+      ],
+      "inner_image": {
+       "name": "XFR36PRO-V1-B703_RF3536K3KA_ZED2024080062_67fc1b_20250911_EMMC_update.img",
+       "size": 2190143960,
+       "sha256": "13c58b6d312500a43b02c6ee263d7e55130b30adbbc065f758bc2654006532d6"
+      },
+      "container": {
+       "format": "RKFW/RKAF",
+       "rkaf_offset": 354740
+      },
+      "partitions": [
+       {
+        "name": "package-file",
+        "filename": "package-file",
+        "pos": 2048,
+        "size": 225,
+        "tail_u32": [
+         0,
+         2048,
+         4294967295,
+         1,
+         225
+        ],
+        "fs_magic": "unknown",
+        "absolute_offset": 356788
+       },
+       {
+        "name": "bootloader",
+        "filename": "MiniLoaderAll.bin",
+        "pos": 4096,
+        "size": 354638,
+        "tail_u32": [
+         0,
+         4096,
+         4294967295,
+         174,
+         354638
+        ],
+        "fs_magic": "unknown",
+        "absolute_offset": 358836
+       },
+       {
+        "name": "parameter",
+        "filename": "parameter.txt",
+        "pos": 360448,
+        "size": 427,
+        "tail_u32": [
+         16384,
+         360448,
+         0,
+         1,
+         427
+        ],
+        "fs_magic": "unknown",
+        "absolute_offset": 715188
+       },
+       {
+        "name": "uboot",
+        "filename": "uboot.img",
+        "pos": 362496,
+        "size": 4194304,
+        "tail_u32": [
+         8192,
+         362496,
+         16384,
+         2048,
+         4194304
+        ],
+        "fs_magic": "unknown",
+        "absolute_offset": 717236
+       },
+       {
+        "name": "trust",
+        "filename": "trust.img",
+        "pos": 4556800,
+        "size": 4194304,
+        "tail_u32": [
+         8192,
+         4556800,
+         24576,
+         2048,
+         4194304
+        ],
+        "fs_magic": "unknown",
+        "absolute_offset": 4911540
+       },
+       {
+        "name": "EMUELEC",
+        "filename": "boot.img",
+        "pos": 8751104,
+        "size": 2147483648,
+        "tail_u32": [
+         4194304,
+         8751104,
+         32768,
+         1048576,
+         2147483648
+        ],
+        "fs_magic": "FAT32",
+        "absolute_offset": 9105844,
+        "listing": {
+         "fs": "FAT32",
+         "label": "EMUELEC"
+        },
+        "summary": {
+         "file_count": 18,
+         "dir_count": 1,
+         "top_dirs": [
+          "EXTLINUX"
+         ],
+         "root_files": [
+          "rf3536k3ka.dtb",
+          "BOOT.INI",
+          "KERNEL",
+          "SYSTEM",
+          "KERNEL.MD5",
+          "SYSTEM.MD5",
+          "LOGO.BMP",
+          "logo_kernel.bmp",
+          "get_kernel_log.sh",
+          "battery_0.bmp",
+          "battery_1.bmp",
+          "battery_2.bmp",
+          "battery_3.bmp",
+          "battery_4.bmp",
+          "battery_5.bmp",
+          "battery_fail.bmp"
+         ],
+         "ext_histogram_top": [
+          [
+           ".bmp",
+           9
+          ],
+          [
+           ".conf",
+           2
+          ],
+          [
+           "(none)",
+           2
+          ],
+          [
+           ".md5",
+           2
+          ],
+          [
+           ".dtb",
+           1
+          ],
+          [
+           ".ini",
+           1
+          ],
+          [
+           ".sh",
+           1
+          ]
+         ],
+         "suspected_rom_count": 0,
+         "suspected_rom_sample": [],
+         "suspected_rom_bytes": 0,
+         "total_file_bytes": 1137073228
+        },
+        "roms_dir_files": [],
+        "all_files_sample": [
+         {
+          "path": "rf3536k3ka.dtb",
+          "size": 107579
+         },
+         {
+          "path": "EXTLINUX/extlinux.conf",
+          "size": 211
+         },
+         {
+          "path": "EXTLINUX/rf3536k3ka.dtb.conf",
+          "size": 211
+         },
+         {
+          "path": "BOOT.INI",
+          "size": 502
+         },
+         {
+          "path": "KERNEL",
+          "size": 30781448
+         },
+         {
+          "path": "SYSTEM",
+          "size": 1103831040
+         },
+         {
+          "path": "KERNEL.MD5",
+          "size": 48
+         },
+         {
+          "path": "SYSTEM.MD5",
+          "size": 48
+         },
+         {
+          "path": "LOGO.BMP",
+          "size": 921738
+         },
+         {
+          "path": "logo_kernel.bmp",
+          "size": 921738
+         },
+         {
+          "path": "get_kernel_log.sh",
+          "size": 73
+         },
+         {
+          "path": "battery_0.bmp",
+          "size": 72656
+         },
+         {
+          "path": "battery_1.bmp",
+          "size": 72656
+         },
+         {
+          "path": "battery_2.bmp",
+          "size": 72656
+         },
+         {
+          "path": "battery_3.bmp",
+          "size": 72656
+         },
+         {
+          "path": "battery_4.bmp",
+          "size": 72656
+         },
+         {
+          "path": "battery_5.bmp",
+          "size": 72656
+         },
+         {
+          "path": "battery_fail.bmp",
+          "size": 72656
+         }
+        ],
+        "system_squashfs": {
+         "system_size": 1103831040,
+         "magic": "hsqs",
+         "entry_count": 17114,
+         "top_level": [
+          "bin",
+          "dev",
+          "ee_arch",
+          "emuelec",
+          "etc",
+          "etc\\ImageMagick-7",
+          "etc\\ImageMagick-7\\colors.xml",
+          "etc\\ImageMagick-7\\delegates.xml",
+          "etc\\ImageMagick-7\\log.xml",
+          "etc\\ImageMagick-7\\mime.xml",
+          "etc\\ImageMagick-7\\policy.xml",
+          "etc\\ImageMagick-7\\quantization-table.xml",
+          "etc\\ImageMagick-7\\thresholds.xml",
+          "etc\\ImageMagick-7\\type-apple.xml",
+          "etc\\ImageMagick-7\\type-dejavu.xml",
+          "etc\\ImageMagick-7\\type-ghostscript.xml",
+          "etc\\ImageMagick-7\\type-urw-base35.xml",
+          "etc\\ImageMagick-7\\type-windows.xml",
+          "etc\\ImageMagick-7\\type.xml",
+          "etc\\avahi",
+          "etc\\avahi\\avahi-daemon.conf",
+          "etc\\avahi\\hosts",
+          "etc\\avahi\\services",
+          "etc\\avahi\\services\\sftp-ssh.service",
+          "etc\\avahi\\services\\ssh.service",
+          "etc\\bindresvport.blacklist",
+          "etc\\binfmt.d",
+          "etc\\binfmt.d\\box64.conf",
+          "etc\\binfmt.d\\box86.conf",
+          "etc\\connman",
+          "etc\\connman\\main.conf",
+          "etc\\dbus-1",
+          "etc\\dbus-1\\session.conf",
+          "etc\\dbus-1\\system.conf",
+          "etc\\dbus-1\\system.d",
+          "etc\\dbus-1\\system.d\\avahi-dbus.conf",
+          "etc\\dbus-1\\system.d\\connman.conf",
+          "etc\\dbus-1\\system.d\\dbus-wpa_supplicant.conf",
+          "etc\\dbus-1\\system.d\\pulseaudio-system.conf",
+          "etc\\e2scrub.conf"
+         ],
+         "roms_entries": [],
+         "roms_entry_count": 0,
+         "sample": [
+          "bin",
+          "dev",
+          "ee_arch",
+          "emuelec",
+          "etc",
+          "flash",
+          "lib",
+          "media",
+          "portmaster",
+          "proc",
+          "roms",
+          "run",
+          "sbin",
+          "storage",
+          "sys",
+          "tmp",
+          "usr",
+          "var",
+          "etc\\ImageMagick-7",
+          "etc\\avahi",
+          "etc\\bindresvport.blacklist",
+          "etc\\binfmt.d",
+          "etc\\connman",
+          "etc\\dbus-1",
+          "etc\\e2scrub.conf",
+          "etc\\emulationstation",
+          "etc\\environment",
+          "etc\\ethertypes",
+          "etc\\fluidsynth",
+          "etc\\fonts"
+         ]
+        }
+       },
+       {
+        "name": "STORAGE",
+        "filename": "rootfs.img",
+        "pos": 2156234752,
+        "size": 33554432,
+        "tail_u32": [
+         4294967295,
+         2156234752,
+         5275648,
+         16384,
+         33554432
+        ],
+        "fs_magic": "ext",
+        "absolute_offset": 2156589492,
+        "listing": {
+         "fs": "ext4"
+        },
+        "summary": {
+         "file_count": 42,
+         "dir_count": 8,
+         "top_dirs": [
+          "lost+found",
+          "manual_install"
+         ],
+         "root_files": [
+          ".please_resize_me"
+         ],
+         "ext_histogram_top": [
+          [
+           ".png",
+           36
+          ],
+          [
+           ".sh",
+           3
+          ],
+          [
+           "(none)",
+           2
+          ],
+          [
+           ".gptk",
+           1
+          ]
+         ],
+         "suspected_rom_count": 0,
+         "suspected_rom_sample": [],
+         "suspected_rom_bytes": 0,
+         "total_file_bytes": 11672965
+        },
+        "roms_dir_files": [],
+        "all_files_sample": [
+         {
+          "path": "manual_install/Install_Manual.sh",
+          "size": 428
+         },
+         {
+          "path": "manual_install/manual_install/Friendly Reminder.sh",
+          "size": 394
+         },
+         {
+          "path": "manual_install/manual_install/User Manual.sh",
+          "size": 391
+         },
+         {
+          "path": "manual_install/manual_install/user_manual/eng/11.png",
+          "size": 298691
+         },
+         {
+          "path": "manual_install/manual_install/user_manual/eng/06.png",
+          "size": 1089402
+         },
+         {
+          "path": "manual_install/manual_install/user_manual/eng/09.png",
+          "size": 171077
+         },
+         {
+          "path": "manual_install/manual_install/user_manual/eng/14.png",
+          "size": 134395
+         },
+         {
+          "path": "manual_install/manual_install/user_manual/eng/15.png",
+          "size": 149183
+         },
+         {
+          "path": "manual_install/manual_install/user_manual/eng/02.png",
+          "size": 267833
+         },
+         {
+          "path": "manual_install/manual_install/user_manual/eng/18.png",
+          "size": 151633
+         },
+         {
+          "path": "manual_install/manual_install/user_manual/eng/08.png",
+          "size": 143123
+         },
+         {
+          "path": "manual_install/manual_install/user_manual/eng/03.png",
+          "size": 704113
+         },
+         {
+          "path": "manual_install/manual_install/user_manual/eng/16.png",
+          "size": 161085
+         },
+         {
+          "path": "manual_install/manual_install/user_manual/eng/12.png",
+          "size": 300584
+         },
+         {
+          "path": "manual_install/manual_install/user_manual/eng/04.png",
+          "size": 466943
+         },
+         {
+          "path": "manual_install/manual_install/user_manual/eng/07.png",
+          "size": 139436
+         },
+         {
+          "path": "manual_install/manual_install/user_manual/eng/17.png",
+          "size": 169346
+         },
+         {
+          "path": "manual_install/manual_install/user_manual/eng/13.png",
+          "size": 137070
+         },
+         {
+          "path": "manual_install/manual_install/user_manual/eng/19.png",
+          "size": 149330
+         },
+         {
+          "path": "manual_install/manual_install/user_manual/eng/01.png",
+          "size": 123094
+         },
+         {
+          "path": "manual_install/manual_install/user_manual/eng/05.png",
+          "size": 693756
+         },
+         {
+          "path": "manual_install/manual_install/user_manual/eng/10.png",
+          "size": 204605
+         },
+         {
+          "path": "manual_install/manual_install/user_manual/user_manual",
+          "size": 14400
+         },
+         {
+          "path": "manual_install/manual_install/user_manual/zh1/02.png",
+          "size": 405581
+         },
+         {
+          "path": "manual_install/manual_install/user_manual/zh1/01.png",
+          "size": 392772
+         },
+         {
+          "path": "manual_install/manual_install/user_manual/zh/11.png",
+          "size": 177361
+         },
+         {
+          "path": "manual_install/manual_install/user_manual/zh/06.png",
+          "size": 556769
+         },
+         {
+          "path": "manual_install/manual_install/user_manual/zh/09.png",
+          "size": 181495
+         },
+         {
+          "path": "manual_install/manual_install/user_manual/zh/02.png",
+          "size": 136599
+         },
+         {
+          "path": "manual_install/manual_install/user_manual/zh/08.png",
+          "size": 272699
+         },
+         {
+          "path": "manual_install/manual_install/user_manual/zh/03.png",
+          "size": 289148
+         },
+         {
+          "path": "manual_install/manual_install/user_manual/zh/12.png",
+          "size": 86560
+         },
+         {
+          "path": "manual_install/manual_install/user_manual/zh/04.png",
+          "size": 707166
+         },
+         {
+          "path": "manual_install/manual_install/user_manual/zh/07.png",
+          "size": 1362606
+         },
+         {
+          "path": "manual_install/manual_install/user_manual/zh/01.png",
+          "size": 329747
+         },
+         {
+          "path": "manual_install/manual_install/user_manual/zh/05.png",
+          "size": 443664
+         },
+         {
+          "path": "manual_install/manual_install/user_manual/zh/10.png",
+          "size": 162077
+         },
+         {
+          "path": "manual_install/manual_install/user_manual/eng1/02.png",
+          "size": 263269
+         },
+         {
+          "path": "manual_install/manual_install/user_manual/eng1/03.png",
+          "size": 116081
+         },
+         {
+          "path": "manual_install/manual_install/user_manual/eng1/01.png",
+          "size": 118535
+         },
+         {
+          "path": "manual_install/manual_install/user_manual/manual.gptk",
+          "size": 524
+         },
+         {
+          "path": ".please_resize_me",
+          "size": 0
+         }
+        ]
+       }
+      ],
+      "image_total_partition_bytes": 2189781978
+     },
+     "suspected_rom_count": 0
+    }
+   ],
+   "excluded_source_assets": [],
+   "split": null,
+   "notes": "RKFW/RKAF container. Contents gate per provenance. Plain = SD form, _EMMC_update = internal-memory form.",
+   "release_url": "https://github.com/KristopherTadlock/thimsy-firmware/releases/tag/xifan-r36pro/linux-emuelec-20250911",
+   "release_id": 504292608,
+   "release_assets": [
+    {
+     "name": "XFR36PRO-V1-B703_RF3536K3KA_ZED2024080062_67fc1b_20250911.img.gz",
+     "size": 1040316679,
+     "sha256": "7028fd5bef4108d01b575d64367872db1b42878d15d955148c24393d3ee81666",
+     "github_digest": "sha256:7028fd5bef4108d01b575d64367872db1b42878d15d955148c24393d3ee81666"
+    },
+    {
+     "name": "XFR36PRO-V1-B703_RF3536K3KA_ZED2024080062_67fc1b_20250911_EMMC_update.img.gz",
+     "size": 1040313405,
+     "sha256": "d99d2868f86eb9d8d572eab931b97cd5af4d0d4f6a3a17843b01e14bbc1d9a90",
+     "github_digest": "sha256:d99d2868f86eb9d8d572eab931b97cd5af4d0d4f6a3a17843b01e14bbc1d9a90"
+    },
+    {
+     "name": "SHA256SUMS.txt",
+     "size": 276,
+     "sha256": "3804f6e988243acc3415b364c5d7f2c23facf9966cd72e9039c980a571a44dc7",
+     "github_digest": "sha256:3804f6e988243acc3415b364c5d7f2c23facf9966cd72e9039c980a571a44dc7"
+    },
+    {
+     "name": "provenance.json",
+     "size": 22920,
+     "sha256": "908f0b3fef762004adc6033cfa2ec88cf05f9357a7be6ece5f805268982b4e40",
+     "github_digest": "sha256:908f0b3fef762004adc6033cfa2ec88cf05f9357a7be6ece5f805268982b4e40"
+    }
+   ],
+   "primary_sha256": "7028fd5bef4108d01b575d64367872db1b42878d15d955148c24393d3ee81666"
+  },
+  {
+   "device": "xifan-xf35h",
+   "device_name": "XiFan XF35H",
+   "os": "linux",
+   "version": "EmuELEC 20250911",
+   "version_slug": "emuelec-20250911",
+   "release_tag": "xifan-xf35h/linux-emuelec-20250911",
+   "release_title": "XiFan XF35H \u2014 Linux EmuELEC 20250911",
+   "source_url": "https://github.com/handheld520/XiFan-XF35H/releases/tag/20250926",
+   "source_page": "https://handheld520.github.io/handheld/XF35H.html",
+   "publisher": "maker (handheld520 / \u7a00\u8303\u79d1\u6280 XiFan Technology; see identity_verification)",
+   "retrieved_date": "2026-12-30",
+   "timezone": "America/Los_Angeles",
+   "latest_verification": {
+    "date": "2026-12-30",
+    "evidence": "Releases 20250626, 20250628, 20250703, 20250926 (build 20250911) - newest by published and build date. Matches PR #1. Plain + _EMMC_update variants both included.",
+    "listing_url": "https://github.com/handheld520/XiFan-XF35H/releases",
+    "method": "GitHub API release list for handheld520/XiFan-XF35H re-fetched in full",
+    "newest_seen": "tag 20250926 published 2025-09-26, build 20250911",
+    "timezone": "America/Los_Angeles"
+   },
+   "source_metadata_recheck_at_download": {
+    "repo": "handheld520/XiFan-XF35H",
+    "tag": "20250926",
+    "release_id": 250346079,
+    "published_at": "2025-09-26T15:58:29Z",
+    "updated_at": "2025-09-26T15:58:29Z",
+    "assets": {
+     "XF35H-V1-B703_dce6cd_20250911.img.gz": {
+      "id": 297591893,
+      "size": 1044913338,
+      "digest": "sha256:8c3f24a7f1f8d93db91c0e4a9a5bcd5629fdc989f259cf5547a95cacc917e0e5",
+      "created_at": "2025-09-26T15:50:23Z",
+      "updated_at": "2025-09-26T15:57:56Z"
+     },
+     "XF35H-V1-B703_dce6cd_20250911_EMMC_update.img.gz": {
+      "id": 297589925,
+      "size": 1044932887,
+      "digest": "sha256:309ddc3791df7a47487219f4ca906c60aa0605a3a9794e79c3f58d7e85004012",
+      "created_at": "2025-09-26T15:41:18Z",
+      "updated_at": "2025-09-26T15:50:23Z"
+     }
+    }
+   },
+   "published_checksum": "GitHub asset sha256 digests (verified at download)",
+   "integrity": "sha256 + byte size computed on laptop after download; compared with GitHub source asset digest where published; archive contents listed (names only) for device/version identity; nothing extracted or executed",
+   "manifest_check": null,
+   "identity_verification": {
+    "account": "handheld520 (GitHub user, created 2025-05-06, 20 public repos, profile name/company/blog/bio empty)",
+    "date": "2026-12-30",
+    "evidence": [
+     "handheld520.github.io site title is \u7a00\u8303\u79d1\u6280 (XiFan Technology), \u673a\u578b\u5c55\u793a (model showcase); repo CNAME is www.seefunplay.com and that domain serves the same \u7a00\u8303\u79d1\u6280 site (checked 2026-12-30)",
+     "All 20 public repos are XiFan device firmware repos (XiFan-XF40H, XiFan-R36Pro, XiFan-MINI40, ...) plus the site repo; site handheld/ directory has a page per device model (XF40H.html, R36Pro.html, XF35H.html, MINI40.html, ...)",
+     "Device pages link the same repos' releases (PR #1 research); model names carry XF (XiFan) prefixes; firmware filenames embed board/project IDs (XF40H-V1-B703, RF3536K3KA, ZED2024080062)",
+     "Release notes are maker-style engineering notes (e.g. R36Pro 20250422 'fix dpad/abxy missed-key issue', XF40H 'optimize language switching time')",
+     "Independent retail listing names manufacturer 'Shenzhen Xi Fan Technology Co., Ltd.' for model XF40H (TikTok Shop listing, AI-generated description - weak corroboration only)",
+     "Caveat: GitHub profile itself carries no company name/contact; devices are also marketed under generic 'Game Console' branding. Identity rests on the self-presented \u7a00\u8303\u79d1\u6280 site + custom domain + consistent device repo set, same self-presentation basis as other maker GitHub channels used in batch 1."
+    ],
+    "timezone": "America/Los_Angeles",
+    "verdict": "maker-attributed, established to release-process standard with caveat recorded"
+   },
+   "contents_gate": "RKFW/RKAF partition entries parsed; EMUELEC boot.img FAT32 + SYSTEM squashfs and STORAGE ext filesystems listed (names only, nothing executed); suspected ROM count 0 for every included file - stock EmuELEC system image, no game ROMs",
+   "files": [
+    {
+     "original_filename": "XF35H-V1-B703_dce6cd_20250911.img.gz",
+     "release_asset_name": "XF35H-V1-B703_dce6cd_20250911.img.gz",
+     "source_url": "https://github.com/handheld520/XiFan-XF35H/releases/download/20250926/XF35H-V1-B703_dce6cd_20250911.img.gz",
+     "size": 1044913338,
+     "sha256": "8c3f24a7f1f8d93db91c0e4a9a5bcd5629fdc989f259cf5547a95cacc917e0e5",
+     "github_digest": "sha256:8c3f24a7f1f8d93db91c0e4a9a5bcd5629fdc989f259cf5547a95cacc917e0e5",
+     "digest_result": "match",
+     "download": "already-present",
+     "variant": "plain (SD card) form",
+     "archive_listing": null,
+     "contents_inspection": {
+      "filename": "XF35H-V1-B703_dce6cd_20250911.img.gz",
+      "size": 1044913338,
+      "sha256": "8c3f24a7f1f8d93db91c0e4a9a5bcd5629fdc989f259cf5547a95cacc917e0e5",
+      "expected_digest": "sha256:8c3f24a7f1f8d93db91c0e4a9a5bcd5629fdc989f259cf5547a95cacc917e0e5",
+      "digest_result": "match",
+      "download": "downloaded",
+      "gzip_inner": [
+       "XF35H-V1-B703_dce6cd_20250911.img"
+      ],
+      "inner_image": {
+       "name": "XF35H-V1-B703_dce6cd_20250911.img",
+       "size": 2734686208,
+       "sha256": "54432e4f28d6d396fc495a17c1e8942cd5ecd8fe7460beabbca8b11cd58d7016"
+      },
+      "mbr_signature": "55aa",
+      "partitions": [
+       {
+        "index": 1,
+        "type": "0xc",
+        "start_lba": 32768,
+        "sectors": 4194304,
+        "size": 2147483648,
+        "fs_magic": "FAT32",
+        "listing": {
+         "fs": "FAT32",
+         "label": "EMUELEC"
+        },
+        "summary": {
+         "file_count": 18,
+         "dir_count": 1,
+         "top_dirs": [
+          "EXTLINUX"
+         ],
+         "root_files": [
+          "rf3640g3ka.dtb",
+          "BOOT.INI",
+          "KERNEL",
+          "SYSTEM",
+          "KERNEL.MD5",
+          "SYSTEM.MD5",
+          "LOGO.BMP",
+          "logo_kernel.bmp",
+          "get_kernel_log.sh",
+          "battery_0.bmp",
+          "battery_1.bmp",
+          "battery_2.bmp",
+          "battery_3.bmp",
+          "battery_4.bmp",
+          "battery_5.bmp",
+          "battery_fail.bmp"
+         ],
+         "ext_histogram_top": [
+          [
+           ".bmp",
+           9
+          ],
+          [
+           ".conf",
+           2
+          ],
+          [
+           "(none)",
+           2
+          ],
+          [
+           ".md5",
+           2
+          ],
+          [
+           ".dtb",
+           1
+          ],
+          [
+           ".ini",
+           1
+          ],
+          [
+           ".sh",
+           1
+          ]
+         ],
+         "suspected_rom_count": 0,
+         "suspected_rom_sample": [],
+         "suspected_rom_bytes": 0,
+         "total_file_bytes": 1141724586
+        },
+        "roms_dir_files": []
+       },
+       {
+        "index": 2,
+        "type": "0x83",
+        "start_lba": 4227072,
+        "sectors": 1048576,
+        "size": 536870912,
+        "fs_magic": "unknown"
+       },
+       {
+        "index": 3,
+        "type": "0x83",
+        "start_lba": 5275648,
+        "sectors": 65536,
+        "size": 33554432,
+        "fs_magic": "ext",
+        "listing": {
+         "fs": "ext4"
+        },
+        "summary": {
+         "file_count": 42,
+         "dir_count": 8,
+         "top_dirs": [
+          "lost+found",
+          "manual_install"
+         ],
+         "root_files": [
+          ".please_resize_me"
+         ],
+         "ext_histogram_top": [
+          [
+           ".png",
+           36
+          ],
+          [
+           ".sh",
+           3
+          ],
+          [
+           "(none)",
+           2
+          ],
+          [
+           ".gptk",
+           1
+          ]
+         ],
+         "suspected_rom_count": 0,
+         "suspected_rom_sample": [],
+         "suspected_rom_bytes": 0,
+         "total_file_bytes": 11672965
+        },
+        "roms_dir_files": []
+       }
+      ],
+      "image_total_partition_bytes": 2717908992
+     },
+     "suspected_rom_count": 0
+    },
+    {
+     "original_filename": "XF35H-V1-B703_dce6cd_20250911_EMMC_update.img.gz",
+     "release_asset_name": "XF35H-V1-B703_dce6cd_20250911_EMMC_update.img.gz",
+     "source_url": "https://github.com/handheld520/XiFan-XF35H/releases/download/20250926/XF35H-V1-B703_dce6cd_20250911_EMMC_update.img.gz",
+     "size": 1044932887,
+     "sha256": "309ddc3791df7a47487219f4ca906c60aa0605a3a9794e79c3f58d7e85004012",
+     "github_digest": "sha256:309ddc3791df7a47487219f4ca906c60aa0605a3a9794e79c3f58d7e85004012",
+     "digest_result": "match",
+     "download": "already-present",
+     "variant": "EMMC (internal memory) update form",
+     "archive_listing": null,
+     "contents_inspection": {
+      "filename": "XF35H-V1-B703_dce6cd_20250911_EMMC_update.img.gz",
+      "size": 1044932887,
+      "sha256": "309ddc3791df7a47487219f4ca906c60aa0605a3a9794e79c3f58d7e85004012",
+      "expected_digest": "sha256:309ddc3791df7a47487219f4ca906c60aa0605a3a9794e79c3f58d7e85004012",
+      "digest_result": "match",
+      "download": "downloaded",
+      "gzip_inner": [
+       "XF35H-V1-B703_dce6cd_20250911_EMMC_update.img"
+      ],
+      "inner_image": {
+       "name": "XF35H-V1-B703_dce6cd_20250911_EMMC_update.img",
+       "size": 2190143960,
+       "sha256": "6ee2b875af1686ad3dcdfa699361750baee35349ef78d7948a3cf02abe573aab"
+      },
+      "container": {
+       "format": "RKFW/RKAF",
+       "rkaf_offset": 354740
+      },
+      "partitions": [
+       {
+        "name": "package-file",
+        "filename": "package-file",
+        "pos": 2048,
+        "size": 225,
+        "tail_u32": [
+         0,
+         2048,
+         4294967295,
+         1,
+         225
+        ],
+        "fs_magic": "unknown",
+        "absolute_offset": 356788
+       },
+       {
+        "name": "bootloader",
+        "filename": "MiniLoaderAll.bin",
+        "pos": 4096,
+        "size": 354638,
+        "tail_u32": [
+         0,
+         4096,
+         4294967295,
+         174,
+         354638
+        ],
+        "fs_magic": "unknown",
+        "absolute_offset": 358836
+       },
+       {
+        "name": "parameter",
+        "filename": "parameter.txt",
+        "pos": 360448,
+        "size": 427,
+        "tail_u32": [
+         16384,
+         360448,
+         0,
+         1,
+         427
+        ],
+        "fs_magic": "unknown",
+        "absolute_offset": 715188
+       },
+       {
+        "name": "uboot",
+        "filename": "uboot.img",
+        "pos": 362496,
+        "size": 4194304,
+        "tail_u32": [
+         8192,
+         362496,
+         16384,
+         2048,
+         4194304
+        ],
+        "fs_magic": "unknown",
+        "absolute_offset": 717236
+       },
+       {
+        "name": "trust",
+        "filename": "trust.img",
+        "pos": 4556800,
+        "size": 4194304,
+        "tail_u32": [
+         8192,
+         4556800,
+         24576,
+         2048,
+         4194304
+        ],
+        "fs_magic": "unknown",
+        "absolute_offset": 4911540
+       },
+       {
+        "name": "EMUELEC",
+        "filename": "boot.img",
+        "pos": 8751104,
+        "size": 2147483648,
+        "tail_u32": [
+         4194304,
+         8751104,
+         32768,
+         1048576,
+         2147483648
+        ],
+        "fs_magic": "FAT32",
+        "absolute_offset": 9105844,
+        "listing": {
+         "fs": "FAT32",
+         "label": "EMUELEC"
+        },
+        "summary": {
+         "file_count": 18,
+         "dir_count": 1,
+         "top_dirs": [
+          "EXTLINUX"
+         ],
+         "root_files": [
+          "rf3640g3ka.dtb",
+          "BOOT.INI",
+          "KERNEL",
+          "SYSTEM",
+          "KERNEL.MD5",
+          "SYSTEM.MD5",
+          "LOGO.BMP",
+          "logo_kernel.bmp",
+          "get_kernel_log.sh",
+          "battery_0.bmp",
+          "battery_1.bmp",
+          "battery_2.bmp",
+          "battery_3.bmp",
+          "battery_4.bmp",
+          "battery_5.bmp",
+          "battery_fail.bmp"
+         ],
+         "ext_histogram_top": [
+          [
+           ".bmp",
+           9
+          ],
+          [
+           ".conf",
+           2
+          ],
+          [
+           "(none)",
+           2
+          ],
+          [
+           ".md5",
+           2
+          ],
+          [
+           ".dtb",
+           1
+          ],
+          [
+           ".ini",
+           1
+          ],
+          [
+           ".sh",
+           1
+          ]
+         ],
+         "suspected_rom_count": 0,
+         "suspected_rom_sample": [],
+         "suspected_rom_bytes": 0,
+         "total_file_bytes": 1141724586
+        },
+        "roms_dir_files": [],
+        "all_files_sample": [
+         {
+          "path": "rf3640g3ka.dtb",
+          "size": 108097
+         },
+         {
+          "path": "EXTLINUX/extlinux.conf",
+          "size": 211
+         },
+         {
+          "path": "EXTLINUX/rf3640g3ka.dtb.conf",
+          "size": 211
+         },
+         {
+          "path": "BOOT.INI",
+          "size": 502
+         },
+         {
+          "path": "KERNEL",
+          "size": 30849032
+         },
+         {
+          "path": "SYSTEM",
+          "size": 1108414464
+         },
+         {
+          "path": "KERNEL.MD5",
+          "size": 48
+         },
+         {
+          "path": "SYSTEM.MD5",
+          "size": 48
+         },
+         {
+          "path": "LOGO.BMP",
+          "size": 921654
+         },
+         {
+          "path": "logo_kernel.bmp",
+          "size": 921654
+         },
+         {
+          "path": "get_kernel_log.sh",
+          "size": 73
+         },
+         {
+          "path": "battery_0.bmp",
+          "size": 72656
+         },
+         {
+          "path": "battery_1.bmp",
+          "size": 72656
+         },
+         {
+          "path": "battery_2.bmp",
+          "size": 72656
+         },
+         {
+          "path": "battery_3.bmp",
+          "size": 72656
+         },
+         {
+          "path": "battery_4.bmp",
+          "size": 72656
+         },
+         {
+          "path": "battery_5.bmp",
+          "size": 72656
+         },
+         {
+          "path": "battery_fail.bmp",
+          "size": 72656
+         }
+        ],
+        "system_squashfs": {
+         "system_size": 1108414464,
+         "magic": "hsqs",
+         "entry_count": 16986,
+         "top_level": [
+          "bin",
+          "dev",
+          "ee_arch",
+          "emuelec",
+          "etc",
+          "etc\\ImageMagick-7",
+          "etc\\ImageMagick-7\\colors.xml",
+          "etc\\ImageMagick-7\\delegates.xml",
+          "etc\\ImageMagick-7\\log.xml",
+          "etc\\ImageMagick-7\\mime.xml",
+          "etc\\ImageMagick-7\\policy.xml",
+          "etc\\ImageMagick-7\\quantization-table.xml",
+          "etc\\ImageMagick-7\\thresholds.xml",
+          "etc\\ImageMagick-7\\type-apple.xml",
+          "etc\\ImageMagick-7\\type-dejavu.xml",
+          "etc\\ImageMagick-7\\type-ghostscript.xml",
+          "etc\\ImageMagick-7\\type-urw-base35.xml",
+          "etc\\ImageMagick-7\\type-windows.xml",
+          "etc\\ImageMagick-7\\type.xml",
+          "etc\\avahi",
+          "etc\\avahi\\avahi-daemon.conf",
+          "etc\\avahi\\hosts",
+          "etc\\avahi\\services",
+          "etc\\avahi\\services\\sftp-ssh.service",
+          "etc\\avahi\\services\\ssh.service",
+          "etc\\bindresvport.blacklist",
+          "etc\\binfmt.d",
+          "etc\\binfmt.d\\box64.conf",
+          "etc\\binfmt.d\\box86.conf",
+          "etc\\connman",
+          "etc\\connman\\main.conf",
+          "etc\\dbus-1",
+          "etc\\dbus-1\\session.conf",
+          "etc\\dbus-1\\system.conf",
+          "etc\\dbus-1\\system.d",
+          "etc\\dbus-1\\system.d\\avahi-dbus.conf",
+          "etc\\dbus-1\\system.d\\connman.conf",
+          "etc\\dbus-1\\system.d\\dbus-wpa_supplicant.conf",
+          "etc\\dbus-1\\system.d\\pulseaudio-system.conf",
+          "etc\\e2scrub.conf"
+         ],
+         "roms_entries": [],
+         "roms_entry_count": 0,
+         "sample": [
+          "bin",
+          "dev",
+          "ee_arch",
+          "emuelec",
+          "etc",
+          "flash",
+          "lib",
+          "media",
+          "portmaster",
+          "proc",
+          "roms",
+          "run",
+          "sbin",
+          "storage",
+          "sys",
+          "tmp",
+          "usr",
+          "var",
+          "etc\\ImageMagick-7",
+          "etc\\avahi",
+          "etc\\bindresvport.blacklist",
+          "etc\\binfmt.d",
+          "etc\\connman",
+          "etc\\dbus-1",
+          "etc\\e2scrub.conf",
+          "etc\\emulationstation",
+          "etc\\environment",
+          "etc\\ethertypes",
+          "etc\\fluidsynth",
+          "etc\\fonts"
+         ]
+        }
+       },
+       {
+        "name": "STORAGE",
+        "filename": "rootfs.img",
+        "pos": 2156234752,
+        "size": 33554432,
+        "tail_u32": [
+         4294967295,
+         2156234752,
+         5275648,
+         16384,
+         33554432
+        ],
+        "fs_magic": "ext",
+        "absolute_offset": 2156589492,
+        "listing": {
+         "fs": "ext4"
+        },
+        "summary": {
+         "file_count": 42,
+         "dir_count": 8,
+         "top_dirs": [
+          "lost+found",
+          "manual_install"
+         ],
+         "root_files": [
+          ".please_resize_me"
+         ],
+         "ext_histogram_top": [
+          [
+           ".png",
+           36
+          ],
+          [
+           ".sh",
+           3
+          ],
+          [
+           "(none)",
+           2
+          ],
+          [
+           ".gptk",
+           1
+          ]
+         ],
+         "suspected_rom_count": 0,
+         "suspected_rom_sample": [],
+         "suspected_rom_bytes": 0,
+         "total_file_bytes": 11672965
+        },
+        "roms_dir_files": [],
+        "all_files_sample": [
+         {
+          "path": "manual_install/Install_Manual.sh",
+          "size": 428
+         },
+         {
+          "path": "manual_install/manual_install/Friendly Reminder.sh",
+          "size": 394
+         },
+         {
+          "path": "manual_install/manual_install/User Manual.sh",
+          "size": 391
+         },
+         {
+          "path": "manual_install/manual_install/user_manual/eng/11.png",
+          "size": 298691
+         },
+         {
+          "path": "manual_install/manual_install/user_manual/eng/06.png",
+          "size": 1089402
+         },
+         {
+          "path": "manual_install/manual_install/user_manual/eng/09.png",
+          "size": 171077
+         },
+         {
+          "path": "manual_install/manual_install/user_manual/eng/14.png",
+          "size": 134395
+         },
+         {
+          "path": "manual_install/manual_install/user_manual/eng/15.png",
+          "size": 149183
+         },
+         {
+          "path": "manual_install/manual_install/user_manual/eng/02.png",
+          "size": 267833
+         },
+         {
+          "path": "manual_install/manual_install/user_manual/eng/18.png",
+          "size": 151633
+         },
+         {
+          "path": "manual_install/manual_install/user_manual/eng/08.png",
+          "size": 143123
+         },
+         {
+          "path": "manual_install/manual_install/user_manual/eng/03.png",
+          "size": 704113
+         },
+         {
+          "path": "manual_install/manual_install/user_manual/eng/16.png",
+          "size": 161085
+         },
+         {
+          "path": "manual_install/manual_install/user_manual/eng/12.png",
+          "size": 300584
+         },
+         {
+          "path": "manual_install/manual_install/user_manual/eng/04.png",
+          "size": 466943
+         },
+         {
+          "path": "manual_install/manual_install/user_manual/eng/07.png",
+          "size": 139436
+         },
+         {
+          "path": "manual_install/manual_install/user_manual/eng/17.png",
+          "size": 169346
+         },
+         {
+          "path": "manual_install/manual_install/user_manual/eng/13.png",
+          "size": 137070
+         },
+         {
+          "path": "manual_install/manual_install/user_manual/eng/19.png",
+          "size": 149330
+         },
+         {
+          "path": "manual_install/manual_install/user_manual/eng/01.png",
+          "size": 123094
+         },
+         {
+          "path": "manual_install/manual_install/user_manual/eng/05.png",
+          "size": 693756
+         },
+         {
+          "path": "manual_install/manual_install/user_manual/eng/10.png",
+          "size": 204605
+         },
+         {
+          "path": "manual_install/manual_install/user_manual/user_manual",
+          "size": 14400
+         },
+         {
+          "path": "manual_install/manual_install/user_manual/zh1/02.png",
+          "size": 405581
+         },
+         {
+          "path": "manual_install/manual_install/user_manual/zh1/01.png",
+          "size": 392772
+         },
+         {
+          "path": "manual_install/manual_install/user_manual/zh/11.png",
+          "size": 177361
+         },
+         {
+          "path": "manual_install/manual_install/user_manual/zh/06.png",
+          "size": 556769
+         },
+         {
+          "path": "manual_install/manual_install/user_manual/zh/09.png",
+          "size": 181495
+         },
+         {
+          "path": "manual_install/manual_install/user_manual/zh/02.png",
+          "size": 136599
+         },
+         {
+          "path": "manual_install/manual_install/user_manual/zh/08.png",
+          "size": 272699
+         },
+         {
+          "path": "manual_install/manual_install/user_manual/zh/03.png",
+          "size": 289148
+         },
+         {
+          "path": "manual_install/manual_install/user_manual/zh/12.png",
+          "size": 86560
+         },
+         {
+          "path": "manual_install/manual_install/user_manual/zh/04.png",
+          "size": 707166
+         },
+         {
+          "path": "manual_install/manual_install/user_manual/zh/07.png",
+          "size": 1362606
+         },
+         {
+          "path": "manual_install/manual_install/user_manual/zh/01.png",
+          "size": 329747
+         },
+         {
+          "path": "manual_install/manual_install/user_manual/zh/05.png",
+          "size": 443664
+         },
+         {
+          "path": "manual_install/manual_install/user_manual/zh/10.png",
+          "size": 162077
+         },
+         {
+          "path": "manual_install/manual_install/user_manual/eng1/02.png",
+          "size": 263269
+         },
+         {
+          "path": "manual_install/manual_install/user_manual/eng1/03.png",
+          "size": 116081
+         },
+         {
+          "path": "manual_install/manual_install/user_manual/eng1/01.png",
+          "size": 118535
+         },
+         {
+          "path": "manual_install/manual_install/user_manual/manual.gptk",
+          "size": 524
+         },
+         {
+          "path": ".please_resize_me",
+          "size": 0
+         }
+        ]
+       }
+      ],
+      "image_total_partition_bytes": 2189781978
+     },
+     "suspected_rom_count": 0
+    }
+   ],
+   "excluded_source_assets": [],
+   "split": null,
+   "notes": "RKFW/RKAF container. Contents gate per provenance. Plain = SD form, _EMMC_update = internal-memory form.",
+   "release_url": "https://github.com/KristopherTadlock/thimsy-firmware/releases/tag/xifan-xf35h/linux-emuelec-20250911",
+   "release_id": 504306968,
+   "release_assets": [
+    {
+     "name": "XF35H-V1-B703_dce6cd_20250911.img.gz",
+     "size": 1044913338,
+     "sha256": "8c3f24a7f1f8d93db91c0e4a9a5bcd5629fdc989f259cf5547a95cacc917e0e5",
+     "github_digest": "sha256:8c3f24a7f1f8d93db91c0e4a9a5bcd5629fdc989f259cf5547a95cacc917e0e5"
+    },
+    {
+     "name": "XF35H-V1-B703_dce6cd_20250911_EMMC_update.img.gz",
+     "size": 1044932887,
+     "sha256": "309ddc3791df7a47487219f4ca906c60aa0605a3a9794e79c3f58d7e85004012",
+     "github_digest": "sha256:309ddc3791df7a47487219f4ca906c60aa0605a3a9794e79c3f58d7e85004012"
+    },
+    {
+     "name": "SHA256SUMS.txt",
+     "size": 220,
+     "sha256": "b2b549532a0c7a048974e8acc52b99bf2fcdf15892511a086fc56efec16ca245",
+     "github_digest": "sha256:b2b549532a0c7a048974e8acc52b99bf2fcdf15892511a086fc56efec16ca245"
+    },
+    {
+     "name": "provenance.json",
+     "size": 22491,
+     "sha256": "efd84520bbd8409b3e48c032f58f1664f5b5ef7c15662b2164cb34efbb827c9e",
+     "github_digest": "sha256:efd84520bbd8409b3e48c032f58f1664f5b5ef7c15662b2164cb34efbb827c9e"
+    }
+   ],
+   "primary_sha256": "8c3f24a7f1f8d93db91c0e4a9a5bcd5629fdc989f259cf5547a95cacc917e0e5"
+  },
+  {
+   "device": "xifan-mini40",
+   "device_name": "XiFan MINI40",
+   "os": "linux",
+   "version": "EmuELEC 20251231",
+   "version_slug": "emuelec-20251231",
+   "release_tag": "xifan-mini40/linux-emuelec-20251231",
+   "release_title": "XiFan MINI40 \u2014 Linux EmuELEC 20251231",
+   "source_url": "https://github.com/handheld520/XiFan-MINI40/releases/tag/20260201",
+   "source_page": "https://github.com/handheld520/XiFan-MINI40/releases",
+   "publisher": "maker (handheld520 / \u7a00\u8303\u79d1\u6280 XiFan Technology; see identity_verification)",
+   "retrieved_date": "2026-12-30",
+   "timezone": "America/Los_Angeles",
+   "latest_verification": {
+    "date": "2026-12-30",
+    "evidence": "Exactly one release in repo. Matches PR #1 (device-page link misspelled/404 there; same account release used). Plain + _EMMC_update variants both included.",
+    "listing_url": "https://github.com/handheld520/XiFan-MINI40/releases",
+    "method": "GitHub API release list for handheld520/XiFan-MINI40 re-fetched in full",
+    "newest_seen": "tag 20260201 published 2026-02-01, build 20251231 (only release)",
+    "timezone": "America/Los_Angeles"
+   },
+   "source_metadata_recheck_at_download": {
+    "repo": "handheld520/XiFan-MINI40",
+    "tag": "20260201",
+    "release_id": 281895987,
+    "published_at": "2026-02-01T10:12:55Z",
+    "updated_at": "2026-02-01T10:12:55Z",
+    "assets": {
+     "S0945_RF35MG_YP2025120024_Mymini40_61beee_Dirty_20251231.img.gz": {
+      "id": 349035979,
+      "size": 1045780890,
+      "digest": "sha256:043a1eeff6575900fdc076db31413809b632f149bdf40bea1d1be5f962fb0b17",
+      "created_at": "2026-02-01T09:58:01Z",
+      "updated_at": "2026-02-01T10:08:52Z"
+     },
+     "S0945_RF35MG_YP2025120024_Mymini40_61beee_Dirty_20251231_EMMC_update.img.gz": {
+      "id": 349032566,
+      "size": 1045793019,
+      "digest": "sha256:6583169580463c1aab44bb77f57b150c1c2806f84e6d341d9583eff93967d8fa",
+      "created_at": "2026-02-01T09:42:40Z",
+      "updated_at": "2026-02-01T09:51:43Z"
+     }
+    }
+   },
+   "published_checksum": "GitHub asset sha256 digests (verified at download)",
+   "integrity": "sha256 + byte size computed on laptop after download; compared with GitHub source asset digest where published; archive contents listed (names only) for device/version identity; nothing extracted or executed",
+   "manifest_check": null,
+   "identity_verification": {
+    "account": "handheld520 (GitHub user, created 2025-05-06, 20 public repos, profile name/company/blog/bio empty)",
+    "date": "2026-12-30",
+    "evidence": [
+     "handheld520.github.io site title is \u7a00\u8303\u79d1\u6280 (XiFan Technology), \u673a\u578b\u5c55\u793a (model showcase); repo CNAME is www.seefunplay.com and that domain serves the same \u7a00\u8303\u79d1\u6280 site (checked 2026-12-30)",
+     "All 20 public repos are XiFan device firmware repos (XiFan-XF40H, XiFan-R36Pro, XiFan-MINI40, ...) plus the site repo; site handheld/ directory has a page per device model (XF40H.html, R36Pro.html, XF35H.html, MINI40.html, ...)",
+     "Device pages link the same repos' releases (PR #1 research); model names carry XF (XiFan) prefixes; firmware filenames embed board/project IDs (XF40H-V1-B703, RF3536K3KA, ZED2024080062)",
+     "Release notes are maker-style engineering notes (e.g. R36Pro 20250422 'fix dpad/abxy missed-key issue', XF40H 'optimize language switching time')",
+     "Independent retail listing names manufacturer 'Shenzhen Xi Fan Technology Co., Ltd.' for model XF40H (TikTok Shop listing, AI-generated description - weak corroboration only)",
+     "Caveat: GitHub profile itself carries no company name/contact; devices are also marketed under generic 'Game Console' branding. Identity rests on the self-presented \u7a00\u8303\u79d1\u6280 site + custom domain + consistent device repo set, same self-presentation basis as other maker GitHub channels used in batch 1."
+    ],
+    "timezone": "America/Los_Angeles",
+    "verdict": "maker-attributed, established to release-process standard with caveat recorded"
+   },
+   "contents_gate": "RKFW/RKAF partition entries parsed; EMUELEC boot.img FAT32 + SYSTEM squashfs and STORAGE ext filesystems listed (names only, nothing executed); suspected ROM count 0 for every included file - stock EmuELEC system image, no game ROMs",
+   "files": [
+    {
+     "original_filename": "S0945_RF35MG_YP2025120024_Mymini40_61beee_Dirty_20251231.img.gz",
+     "release_asset_name": "S0945_RF35MG_YP2025120024_Mymini40_61beee_Dirty_20251231.img.gz",
+     "source_url": "https://github.com/handheld520/XiFan-MINI40/releases/download/20260201/S0945_RF35MG_YP2025120024_Mymini40_61beee_Dirty_20251231.img.gz",
+     "size": 1045780890,
+     "sha256": "043a1eeff6575900fdc076db31413809b632f149bdf40bea1d1be5f962fb0b17",
+     "github_digest": "sha256:043a1eeff6575900fdc076db31413809b632f149bdf40bea1d1be5f962fb0b17",
+     "digest_result": "match",
+     "download": "already-present",
+     "variant": "plain (SD card) form",
+     "archive_listing": null,
+     "contents_inspection": {
+      "filename": "S0945_RF35MG_YP2025120024_Mymini40_61beee_Dirty_20251231.img.gz",
+      "size": 1045780890,
+      "sha256": "043a1eeff6575900fdc076db31413809b632f149bdf40bea1d1be5f962fb0b17",
+      "expected_digest": "sha256:043a1eeff6575900fdc076db31413809b632f149bdf40bea1d1be5f962fb0b17",
+      "digest_result": "match",
+      "download": "downloaded",
+      "gzip_inner": [
+       "S0945_RF35MG_YP2025120024_Mymini40_61beee_Dirty_20251231.img"
+      ],
+      "inner_image": {
+       "name": "S0945_RF35MG_YP2025120024_Mymini40_61beee_Dirty_20251231.img",
+       "size": 2734686208,
+       "sha256": "da7e4c2ff2fdb42f6d3b90131ac0423a4fe4ca950bf3acadef69b7af930a6d29"
+      },
+      "mbr_signature": "55aa",
+      "partitions": [
+       {
+        "index": 1,
+        "type": "0xc",
+        "start_lba": 32768,
+        "sectors": 4194304,
+        "size": 2147483648,
+        "fs_magic": "FAT32",
+        "listing": {
+         "fs": "FAT32",
+         "label": "EMUELEC"
+        },
+        "summary": {
+         "file_count": 18,
+         "dir_count": 1,
+         "top_dirs": [
+          "EXTLINUX"
+         ],
+         "root_files": [
+          "rf35mg3ka.dtb",
+          "BOOT.INI",
+          "KERNEL",
+          "SYSTEM",
+          "KERNEL.MD5",
+          "SYSTEM.MD5",
+          "LOGO.BMP",
+          "logo_kernel.bmp",
+          "get_kernel_log.sh",
+          "battery_0.bmp",
+          "battery_1.bmp",
+          "battery_2.bmp",
+          "battery_3.bmp",
+          "battery_4.bmp",
+          "battery_5.bmp",
+          "battery_fail.bmp"
+         ],
+         "ext_histogram_top": [
+          [
+           ".bmp",
+           9
+          ],
+          [
+           ".conf",
+           2
+          ],
+          [
+           "(none)",
+           2
+          ],
+          [
+           ".md5",
+           2
+          ],
+          [
+           ".dtb",
+           1
+          ],
+          [
+           ".ini",
+           1
+          ],
+          [
+           ".sh",
+           1
+          ]
+         ],
+         "suspected_rom_count": 0,
+         "suspected_rom_sample": [],
+         "suspected_rom_bytes": 0,
+         "total_file_bytes": 1154875685
+        },
+        "roms_dir_files": []
+       },
+       {
+        "index": 2,
+        "type": "0x83",
+        "start_lba": 4227072,
+        "sectors": 1048576,
+        "size": 536870912,
+        "fs_magic": "unknown"
+       },
+       {
+        "index": 3,
+        "type": "0x83",
+        "start_lba": 5275648,
+        "sectors": 65536,
+        "size": 33554432,
+        "fs_magic": "ext",
+        "listing": {
+         "fs": "ext4"
+        },
+        "summary": {
+         "file_count": 1,
+         "dir_count": 1,
+         "top_dirs": [
+          "lost+found"
+         ],
+         "root_files": [
+          ".please_resize_me"
+         ],
+         "ext_histogram_top": [
+          [
+           "(none)",
+           1
+          ]
+         ],
+         "suspected_rom_count": 0,
+         "suspected_rom_sample": [],
+         "suspected_rom_bytes": 0,
+         "total_file_bytes": 0
+        },
+        "roms_dir_files": []
+       }
+      ],
+      "image_total_partition_bytes": 2717908992
+     },
+     "suspected_rom_count": 0
+    },
+    {
+     "original_filename": "S0945_RF35MG_YP2025120024_Mymini40_61beee_Dirty_20251231_EMMC_update.img.gz",
+     "release_asset_name": "S0945_RF35MG_YP2025120024_Mymini40_61beee_Dirty_20251231_EMMC_update.img.gz",
+     "source_url": "https://github.com/handheld520/XiFan-MINI40/releases/download/20260201/S0945_RF35MG_YP2025120024_Mymini40_61beee_Dirty_20251231_EMMC_update.img.gz",
+     "size": 1045793019,
+     "sha256": "6583169580463c1aab44bb77f57b150c1c2806f84e6d341d9583eff93967d8fa",
+     "github_digest": "sha256:6583169580463c1aab44bb77f57b150c1c2806f84e6d341d9583eff93967d8fa",
+     "digest_result": "match",
+     "download": "already-present",
+     "variant": "EMMC (internal memory) update form",
+     "archive_listing": null,
+     "contents_inspection": {
+      "filename": "S0945_RF35MG_YP2025120024_Mymini40_61beee_Dirty_20251231_EMMC_update.img.gz",
+      "size": 1045793019,
+      "sha256": "6583169580463c1aab44bb77f57b150c1c2806f84e6d341d9583eff93967d8fa",
+      "expected_digest": "sha256:6583169580463c1aab44bb77f57b150c1c2806f84e6d341d9583eff93967d8fa",
+      "digest_result": "match",
+      "download": "downloaded",
+      "gzip_inner": [
+       "S0945_RF35MG_YP2025120024_Mymini40_61beee_Dirty_20251231_EMMC_update.img"
+      ],
+      "inner_image": {
+       "name": "S0945_RF35MG_YP2025120024_Mymini40_61beee_Dirty_20251231_EMMC_update.img",
+       "size": 2190143960,
+       "sha256": "8b3badaad667e4fa6574049831d9902f562d20ee417a465d0d78f83039869d0c"
+      },
+      "container": {
+       "format": "RKFW/RKAF",
+       "rkaf_offset": 354740
+      },
+      "partitions": [
+       {
+        "name": "package-file",
+        "filename": "package-file",
+        "pos": 2048,
+        "size": 225,
+        "tail_u32": [
+         0,
+         2048,
+         4294967295,
+         1,
+         225
+        ],
+        "fs_magic": "unknown",
+        "absolute_offset": 356788
+       },
+       {
+        "name": "bootloader",
+        "filename": "MiniLoaderAll.bin",
+        "pos": 4096,
+        "size": 354638,
+        "tail_u32": [
+         0,
+         4096,
+         4294967295,
+         174,
+         354638
+        ],
+        "fs_magic": "unknown",
+        "absolute_offset": 358836
+       },
+       {
+        "name": "parameter",
+        "filename": "parameter.txt",
+        "pos": 360448,
+        "size": 427,
+        "tail_u32": [
+         16384,
+         360448,
+         0,
+         1,
+         427
+        ],
+        "fs_magic": "unknown",
+        "absolute_offset": 715188
+       },
+       {
+        "name": "uboot",
+        "filename": "uboot.img",
+        "pos": 362496,
+        "size": 4194304,
+        "tail_u32": [
+         8192,
+         362496,
+         16384,
+         2048,
+         4194304
+        ],
+        "fs_magic": "unknown",
+        "absolute_offset": 717236
+       },
+       {
+        "name": "trust",
+        "filename": "trust.img",
+        "pos": 4556800,
+        "size": 4194304,
+        "tail_u32": [
+         8192,
+         4556800,
+         24576,
+         2048,
+         4194304
+        ],
+        "fs_magic": "unknown",
+        "absolute_offset": 4911540
+       },
+       {
+        "name": "EMUELEC",
+        "filename": "boot.img",
+        "pos": 8751104,
+        "size": 2147483648,
+        "tail_u32": [
+         4194304,
+         8751104,
+         32768,
+         1048576,
+         2147483648
+        ],
+        "fs_magic": "FAT32",
+        "absolute_offset": 9105844,
+        "listing": {
+         "fs": "FAT32",
+         "label": "EMUELEC"
+        },
+        "summary": {
+         "file_count": 18,
+         "dir_count": 1,
+         "top_dirs": [
+          "EXTLINUX"
+         ],
+         "root_files": [
+          "rf35mg3ka.dtb",
+          "BOOT.INI",
+          "KERNEL",
+          "SYSTEM",
+          "KERNEL.MD5",
+          "SYSTEM.MD5",
+          "LOGO.BMP",
+          "logo_kernel.bmp",
+          "get_kernel_log.sh",
+          "battery_0.bmp",
+          "battery_1.bmp",
+          "battery_2.bmp",
+          "battery_3.bmp",
+          "battery_4.bmp",
+          "battery_5.bmp",
+          "battery_fail.bmp"
+         ],
+         "ext_histogram_top": [
+          [
+           ".bmp",
+           9
+          ],
+          [
+           ".conf",
+           2
+          ],
+          [
+           "(none)",
+           2
+          ],
+          [
+           ".md5",
+           2
+          ],
+          [
+           ".dtb",
+           1
+          ],
+          [
+           ".ini",
+           1
+          ],
+          [
+           ".sh",
+           1
+          ]
+         ],
+         "suspected_rom_count": 0,
+         "suspected_rom_sample": [],
+         "suspected_rom_bytes": 0,
+         "total_file_bytes": 1154875685
+        },
+        "roms_dir_files": [],
+        "all_files_sample": [
+         {
+          "path": "rf35mg3ka.dtb",
+          "size": 107454
+         },
+         {
+          "path": "EXTLINUX/extlinux.conf",
+          "size": 210
+         },
+         {
+          "path": "EXTLINUX/rf35mg3ka.dtb.conf",
+          "size": 210
+         },
+         {
+          "path": "BOOT.INI",
+          "size": 502
+         },
+         {
+          "path": "KERNEL",
+          "size": 30781448
+         },
+         {
+          "path": "SYSTEM",
+          "size": 1120366592
+         },
+         {
+          "path": "KERNEL.MD5",
+          "size": 48
+         },
+         {
+          "path": "SYSTEM.MD5",
+          "size": 48
+         },
+         {
+          "path": "LOGO.BMP",
+          "size": 1555254
+         },
+         {
+          "path": "logo_kernel.bmp",
+          "size": 1555254
+         },
+         {
+          "path": "get_kernel_log.sh",
+          "size": 73
+         },
+         {
+          "path": "battery_0.bmp",
+          "size": 72656
+         },
+         {
+          "path": "battery_1.bmp",
+          "size": 72656
+         },
+         {
+          "path": "battery_2.bmp",
+          "size": 72656
+         },
+         {
+          "path": "battery_3.bmp",
+          "size": 72656
+         },
+         {
+          "path": "battery_4.bmp",
+          "size": 72656
+         },
+         {
+          "path": "battery_5.bmp",
+          "size": 72656
+         },
+         {
+          "path": "battery_fail.bmp",
+          "size": 72656
+         }
+        ],
+        "system_squashfs": {
+         "system_size": 1120366592,
+         "magic": "hsqs",
+         "entry_count": 16982,
+         "top_level": [
+          "bin",
+          "dev",
+          "ee_arch",
+          "emuelec",
+          "etc",
+          "etc\\ImageMagick-7",
+          "etc\\ImageMagick-7\\colors.xml",
+          "etc\\ImageMagick-7\\delegates.xml",
+          "etc\\ImageMagick-7\\log.xml",
+          "etc\\ImageMagick-7\\mime.xml",
+          "etc\\ImageMagick-7\\policy.xml",
+          "etc\\ImageMagick-7\\quantization-table.xml",
+          "etc\\ImageMagick-7\\thresholds.xml",
+          "etc\\ImageMagick-7\\type-apple.xml",
+          "etc\\ImageMagick-7\\type-dejavu.xml",
+          "etc\\ImageMagick-7\\type-ghostscript.xml",
+          "etc\\ImageMagick-7\\type-urw-base35.xml",
+          "etc\\ImageMagick-7\\type-windows.xml",
+          "etc\\ImageMagick-7\\type.xml",
+          "etc\\avahi",
+          "etc\\avahi\\avahi-daemon.conf",
+          "etc\\avahi\\hosts",
+          "etc\\avahi\\services",
+          "etc\\avahi\\services\\sftp-ssh.service",
+          "etc\\avahi\\services\\ssh.service",
+          "etc\\bindresvport.blacklist",
+          "etc\\binfmt.d",
+          "etc\\binfmt.d\\box64.conf",
+          "etc\\binfmt.d\\box86.conf",
+          "etc\\connman",
+          "etc\\connman\\main.conf",
+          "etc\\dbus-1",
+          "etc\\dbus-1\\session.conf",
+          "etc\\dbus-1\\system.conf",
+          "etc\\dbus-1\\system.d",
+          "etc\\dbus-1\\system.d\\avahi-dbus.conf",
+          "etc\\dbus-1\\system.d\\connman.conf",
+          "etc\\dbus-1\\system.d\\dbus-wpa_supplicant.conf",
+          "etc\\dbus-1\\system.d\\pulseaudio-system.conf",
+          "etc\\e2scrub.conf"
+         ],
+         "roms_entries": [],
+         "roms_entry_count": 0,
+         "sample": [
+          "bin",
+          "dev",
+          "ee_arch",
+          "emuelec",
+          "etc",
+          "flash",
+          "lib",
+          "media",
+          "portmaster",
+          "proc",
+          "roms",
+          "run",
+          "sbin",
+          "storage",
+          "sys",
+          "tmp",
+          "usr",
+          "var",
+          "etc\\ImageMagick-7",
+          "etc\\avahi",
+          "etc\\bindresvport.blacklist",
+          "etc\\binfmt.d",
+          "etc\\connman",
+          "etc\\dbus-1",
+          "etc\\e2scrub.conf",
+          "etc\\emulationstation",
+          "etc\\environment",
+          "etc\\ethertypes",
+          "etc\\fluidsynth",
+          "etc\\fonts"
+         ]
+        }
+       },
+       {
+        "name": "STORAGE",
+        "filename": "rootfs.img",
+        "pos": 2156234752,
+        "size": 33554432,
+        "tail_u32": [
+         4294967295,
+         2156234752,
+         5275648,
+         16384,
+         33554432
+        ],
+        "fs_magic": "ext",
+        "absolute_offset": 2156589492,
+        "listing": {
+         "fs": "ext4"
+        },
+        "summary": {
+         "file_count": 1,
+         "dir_count": 1,
+         "top_dirs": [
+          "lost+found"
+         ],
+         "root_files": [
+          ".please_resize_me"
+         ],
+         "ext_histogram_top": [
+          [
+           "(none)",
+           1
+          ]
+         ],
+         "suspected_rom_count": 0,
+         "suspected_rom_sample": [],
+         "suspected_rom_bytes": 0,
+         "total_file_bytes": 0
+        },
+        "roms_dir_files": [],
+        "all_files_sample": [
+         {
+          "path": ".please_resize_me",
+          "size": 0
+         }
+        ]
+       }
+      ],
+      "image_total_partition_bytes": 2189781978
+     },
+     "suspected_rom_count": 0
+    }
+   ],
+   "excluded_source_assets": [],
+   "split": null,
+   "notes": "RKFW/RKAF container. Contents gate per provenance. Plain = SD form, _EMMC_update = internal-memory form.",
+   "release_url": "https://github.com/KristopherTadlock/thimsy-firmware/releases/tag/xifan-mini40/linux-emuelec-20251231",
+   "release_id": 504321824,
+   "release_assets": [
+    {
+     "name": "S0945_RF35MG_YP2025120024_Mymini40_61beee_Dirty_20251231.img.gz",
+     "size": 1045780890,
+     "sha256": "043a1eeff6575900fdc076db31413809b632f149bdf40bea1d1be5f962fb0b17",
+     "github_digest": "sha256:043a1eeff6575900fdc076db31413809b632f149bdf40bea1d1be5f962fb0b17"
+    },
+    {
+     "name": "S0945_RF35MG_YP2025120024_Mymini40_61beee_Dirty_20251231_EMMC_update.img.gz",
+     "size": 1045793019,
+     "sha256": "6583169580463c1aab44bb77f57b150c1c2806f84e6d341d9583eff93967d8fa",
+     "github_digest": "sha256:6583169580463c1aab44bb77f57b150c1c2806f84e6d341d9583eff93967d8fa"
+    },
+    {
+     "name": "SHA256SUMS.txt",
+     "size": 274,
+     "sha256": "d1723d7d441d47f81df167c20b627de6f017c4d28a3da447d82944650d3404c1",
+     "github_digest": "sha256:d1723d7d441d47f81df167c20b627de6f017c4d28a3da447d82944650d3404c1"
+    },
+    {
+     "name": "provenance.json",
+     "size": 17710,
+     "sha256": "fc027cd320befbdc0e59ce7bd4f03b8ee13512c2e9595635520c2c2811aa229b",
+     "github_digest": "sha256:fc027cd320befbdc0e59ce7bd4f03b8ee13512c2e9595635520c2c2811aa229b"
+    }
+   ],
+   "primary_sha256": "043a1eeff6575900fdc076db31413809b632f149bdf40bea1d1be5f962fb0b17"
   }
  ]
 }
