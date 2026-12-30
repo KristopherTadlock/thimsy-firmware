@@ -1544,6 +1544,611 @@
     }
    ],
    "primary_sha256": "2c7ec1f4e0ce6a01fc0e5f069d9f014a623c99a6c679ec5fa5a2cae6dd38d442"
+  },
+  {
+   "device": "ayaneo-pocket-air-mini",
+   "device_name": "AYANEO Pocket Air Mini",
+   "os": "android",
+   "version": "20260716",
+   "version_slug": "20260716",
+   "release_tag": "ayaneo-pocket-air-mini/android-20260716",
+   "release_title": "AYANEO Pocket Air Mini \u2014 Android 20260716",
+   "source_url": "https://drive.google.com/file/d/1d0a3DzwPvivaMnfEgmrCqJDvRMv3Mdxk",
+   "source_page": "https://www.ayaneo.com/support/download",
+   "publisher": "maker",
+   "retrieved_date": "2026-12-29",
+   "timezone": "America/Los_Angeles",
+   "latest_verification": {
+    "date": "2026-12-29",
+    "timezone": "America/Los_Angeles",
+    "method": "Maker download listing re-checked via AYANEO's own support-download data endpoint (the JS page at https://www.ayaneo.com/support/download loads /download/download/item-list; Android Console type_id=3, product type_id=37 'AYANEO Pocket AIR mini')",
+    "listing_url": "https://www.ayaneo.com/download/download/item-list?type_id=37&page=1",
+    "newest_seen": "20260716",
+    "evidence": "Listing for AYANEO Pocket AIR mini contains exactly one flashing package: version 20260716, Drive file 1d0a3DzwPvivaMnfEgmrCqJDvRMv3Mdxk (plus a flashing tutorial). No newer version listed. Note from device list: 2025 packages carried name MP40AY2 instead of BW02; whether this package fits units with the older build is not stated by the maker - compare build number first."
+   },
+   "source_metadata_recheck_at_download": {
+    "method": "Google Drive download endpoint range request (filename/size from Content-Disposition/Content-Range)",
+    "files": {
+     "1d0a3DzwPvivaMnfEgmrCqJDvRMv3Mdxk": {
+      "drive_id": "1d0a3DzwPvivaMnfEgmrCqJDvRMv3Mdxk",
+      "filename": "BW02-20260716-260716_2032.zip",
+      "size": 1158051138,
+      "content_type": "application/octet-stream",
+      "last_modified": "Fri, 25 Dec 2026 10:13:45 GMT",
+      "http_status": 206,
+      "content_disposition": "attachment; filename=\"BW02-20260716-260716_2032.zip\"",
+      "content_range": "bytes 0-0/1158051138"
+     }
+    }
+   },
+   "published_checksum": null,
+   "integrity": "sha256 + byte size computed on laptop after download; size compared with Google Drive metadata; no maker-published checksum exists for these packages; archive contents listed (names only) for device/version identity; nothing extracted or executed",
+   "manifest_check": null,
+   "files": [
+    {
+     "original_filename": "BW02-20260716-260716_2032.zip",
+     "release_asset_name": "BW02-20260716-260716_2032.zip",
+     "source_url": "https://drive.google.com/file/d/1d0a3DzwPvivaMnfEgmrCqJDvRMv3Mdxk/view",
+     "drive_id": "1d0a3DzwPvivaMnfEgmrCqJDvRMv3Mdxk",
+     "size": 1158051138,
+     "sha256": "6e2d8d69771b172255e5032e6593aa7bd364262a44cb29134a72b5067262da61",
+     "github_digest": null,
+     "digest_result": "no maker-published checksum; size matches Drive metadata, own sha256 recorded",
+     "download": "downloaded",
+     "variant": "full flashing package for SP Flash Tool",
+     "archive_listing": {
+      "entry_count": 23,
+      "top_level_names": [
+       ".."
+      ],
+      "first_entries": [
+       "..\\MP40AY2-20260716-260716_2032",
+       "..\\MP40AY2-20260716-260716_2032\\gz-verified.img",
+       "..\\MP40AY2-20260716-260716_2032\\preloader_k85v1_64.bin",
+       "..\\MP40AY2-20260716-260716_2032\\tee-verified.img",
+       "..\\MP40AY2-20260716-260716_2032\\cam_vpu2-verified.img",
+       "..\\MP40AY2-20260716-260716_2032\\logo-verified.bin",
+       "..\\MP40AY2-20260716-260716_2032\\cam_vpu3-verified.img",
+       "..\\MP40AY2-20260716-260716_2032\\spmfw-verified.img",
+       "..\\MP40AY2-20260716-260716_2032\\DB",
+       "..\\MP40AY2-20260716-260716_2032\\DB\\APDB_MT6785_S01__W2235_ENUM",
+       "..\\MP40AY2-20260716-260716_2032\\DB\\APDB_MT6785_S01__W2235",
+       "..\\MP40AY2-20260716-260716_2032\\sspm-verified.img",
+       "..\\MP40AY2-20260716-260716_2032\\boot.img",
+       "..\\MP40AY2-20260716-260716_2032\\MT6785_Android_scatter.txt",
+       "..\\MP40AY2-20260716-260716_2032\\vbmeta.img",
+       "..\\MP40AY2-20260716-260716_2032\\cam_vpu1-verified.img",
+       "..\\MP40AY2-20260716-260716_2032\\md1img-verified.img",
+       "..\\MP40AY2-20260716-260716_2032\\userdata.img",
+       "..\\MP40AY2-20260716-260716_2032\\super.img",
+       "..\\MP40AY2-20260716-260716_2032\\dtbo-verified.img"
+      ]
+     }
+    }
+   ],
+   "excluded_source_assets": [],
+   "split": null,
+   "notes": "Maker note: compare build number before flashing; older 2025 packages were named MP40AY2 instead of BW02.",
+   "release_url": "https://github.com/KristopherTadlock/thimsy-firmware/releases/tag/ayaneo-pocket-air-mini/android-20260716",
+   "release_id": 503295889,
+   "release_assets": [
+    {
+     "name": "BW02-20260716-260716_2032.zip",
+     "size": 1158051138,
+     "sha256": "6e2d8d69771b172255e5032e6593aa7bd364262a44cb29134a72b5067262da61",
+     "github_digest": "sha256:6e2d8d69771b172255e5032e6593aa7bd364262a44cb29134a72b5067262da61"
+    },
+    {
+     "name": "SHA256SUMS.txt",
+     "size": 97,
+     "sha256": "0811a048ee48a3c216cb5d84e2108213f1c17932861a4496ef587da800bad035",
+     "github_digest": "sha256:0811a048ee48a3c216cb5d84e2108213f1c17932861a4496ef587da800bad035"
+    },
+    {
+     "name": "provenance.json",
+     "size": 4539,
+     "sha256": "63f72fa03e68f6d145ec17332f62b9d868da76f4a62779397bc7619308bf2c54",
+     "github_digest": "sha256:63f72fa03e68f6d145ec17332f62b9d868da76f4a62779397bc7619308bf2c54"
+    }
+   ],
+   "primary_sha256": "6e2d8d69771b172255e5032e6593aa7bd364262a44cb29134a72b5067262da61"
+  },
+  {
+   "device": "konkr-pocket-block",
+   "device_name": "KONKR Pocket Block",
+   "os": "android",
+   "version": "20261022",
+   "version_slug": "20261022",
+   "release_tag": "konkr-pocket-block/android-20261022",
+   "release_title": "KONKR Pocket Block \u2014 Android 20261022",
+   "source_url": "https://drive.google.com/file/d/1OPQQmcfm2jRFMJpBETGUk3SGVKO9rUuZ",
+   "source_page": "https://www.ayaneo.com/support/download",
+   "publisher": "maker",
+   "retrieved_date": "2026-12-29",
+   "timezone": "America/Los_Angeles",
+   "latest_verification": {
+    "date": "2026-12-29",
+    "timezone": "America/Los_Angeles",
+    "method": "Maker download listing re-checked via AYANEO's own support-download data endpoint (the JS page at https://www.ayaneo.com/support/download loads /download/download/item-list; Android Console type_id=3, product type_id=46 'KONKR Pocket Block')",
+    "listing_url": "https://www.ayaneo.com/download/download/item-list?type_id=46&page=1",
+    "newest_seen": "20261022",
+    "evidence": "Listing for KONKR Pocket Block contains exactly one flashing package: version 20261022, Drive file 1OPQQmcfm2jRFMJpBETGUk3SGVKO9rUuZ (plus a flashing tutorial). No newer version listed."
+   },
+   "source_metadata_recheck_at_download": {
+    "method": "Google Drive download endpoint range request (filename/size from Content-Disposition/Content-Range)",
+    "files": {
+     "1OPQQmcfm2jRFMJpBETGUk3SGVKO9rUuZ": {
+      "drive_id": "1OPQQmcfm2jRFMJpBETGUk3SGVKO9rUuZ",
+      "filename": "M8695_BW01_V02_20261022_user.zip",
+      "size": 1232623621,
+      "content_type": "application/octet-stream",
+      "last_modified": "Wed, 23 Dec 2026 07:44:12 GMT",
+      "http_status": 206,
+      "content_disposition": "attachment; filename=\"M8695_BW01_V02_20261022_user.zip\"",
+      "content_range": "bytes 0-0/1232623621"
+     }
+    }
+   },
+   "published_checksum": null,
+   "integrity": "sha256 + byte size computed on laptop after download; size compared with Google Drive metadata; no maker-published checksum exists for these packages; archive contents listed (names only) for device/version identity; nothing extracted or executed",
+   "manifest_check": null,
+   "files": [
+    {
+     "original_filename": "M8695_BW01_V02_20261022_user.zip",
+     "release_asset_name": "M8695_BW01_V02_20261022_user.zip",
+     "source_url": "https://drive.google.com/file/d/1OPQQmcfm2jRFMJpBETGUk3SGVKO9rUuZ/view",
+     "drive_id": "1OPQQmcfm2jRFMJpBETGUk3SGVKO9rUuZ",
+     "size": 1232623621,
+     "sha256": "38fe83c17e95915e11495d1af981ac85c319de17f65ef930f213fd67ec612e21",
+     "github_digest": null,
+     "digest_result": "no maker-published checksum; size matches Drive metadata, own sha256 recorded",
+     "download": "downloaded",
+     "variant": "full flashing package for SP Flash Tool",
+     "archive_listing": {
+      "entry_count": 32,
+      "top_level_names": [
+       "M8695_BW01_V02_20261022_user"
+      ],
+      "first_entries": [
+       "M8695_BW01_V02_20261022_user",
+       "M8695_BW01_V02_20261022_user\\gz.img",
+       "M8695_BW01_V02_20261022_user\\super.img",
+       "M8695_BW01_V02_20261022_user\\vbmeta_vendor.img",
+       "M8695_BW01_V02_20261022_user\\tee.img",
+       "M8695_BW01_V02_20261022_user\\database",
+       "M8695_BW01_V02_20261022_user\\database\\APDB_MT6768_S01__W2511",
+       "M8695_BW01_V02_20261022_user\\boot.img",
+       "M8695_BW01_V02_20261022_user\\logo.bin",
+       "M8695_BW01_V02_20261022_user\\spmfw.img",
+       "M8695_BW01_V02_20261022_user\\libflashtoolEx.so",
+       "M8695_BW01_V02_20261022_user\\FlashToolLibEx.dll",
+       "M8695_BW01_V02_20261022_user\\md1img.img",
+       "M8695_BW01_V02_20261022_user\\preloader_m8695_bw01.bin",
+       "M8695_BW01_V02_20261022_user\\vendor_boot-debug.img",
+       "M8695_BW01_V02_20261022_user\\sspm.img",
+       "M8695_BW01_V02_20261022_user\\dtbo.img",
+       "M8695_BW01_V02_20261022_user\\lk.img",
+       "M8695_BW01_V02_20261022_user\\FlashToolLib.v1.dll",
+       "M8695_BW01_V02_20261022_user\\CheckSum_Gen"
+      ]
+     }
+    }
+   ],
+   "excluded_source_assets": [],
+   "split": null,
+   "notes": null,
+   "release_url": "https://github.com/KristopherTadlock/thimsy-firmware/releases/tag/konkr-pocket-block/android-20261022",
+   "release_id": 503302570,
+   "release_assets": [
+    {
+     "name": "M8695_BW01_V02_20261022_user.zip",
+     "size": 1232623621,
+     "sha256": "38fe83c17e95915e11495d1af981ac85c319de17f65ef930f213fd67ec612e21",
+     "github_digest": "sha256:38fe83c17e95915e11495d1af981ac85c319de17f65ef930f213fd67ec612e21"
+    },
+    {
+     "name": "SHA256SUMS.txt",
+     "size": 100,
+     "sha256": "bb503b91689afd045850a5357662ee641308543849c54a83a3da5336301590c8",
+     "github_digest": "sha256:bb503b91689afd045850a5357662ee641308543849c54a83a3da5336301590c8"
+    },
+    {
+     "name": "provenance.json",
+     "size": 4100,
+     "sha256": "c1459f884fffaac150cca0198439fb93dfbdce46304efc51210b64395bd3f908",
+     "github_digest": "sha256:c1459f884fffaac150cca0198439fb93dfbdce46304efc51210b64395bd3f908"
+    }
+   ],
+   "primary_sha256": "38fe83c17e95915e11495d1af981ac85c319de17f65ef930f213fd67ec612e21"
+  },
+  {
+   "device": "konkr-pocket-advance",
+   "device_name": "KONKR Pocket ADVANCE",
+   "os": "android",
+   "version": "20260918",
+   "version_slug": "20260918",
+   "release_tag": "konkr-pocket-advance/android-20260918",
+   "release_title": "KONKR Pocket ADVANCE \u2014 Android 20260918",
+   "source_url": "https://drive.google.com/file/d/1S3IVwc0tLYlrfT1Zn-LGnFnzW2oyCMVQ",
+   "source_page": "https://www.ayaneo.com/support/download",
+   "publisher": "maker",
+   "retrieved_date": "2026-12-29",
+   "timezone": "America/Los_Angeles",
+   "latest_verification": {
+    "date": "2026-12-29",
+    "timezone": "America/Los_Angeles",
+    "method": "Maker download listing re-checked via AYANEO's own support-download data endpoint (the JS page at https://www.ayaneo.com/support/download loads /download/download/item-list; Android Console type_id=3, product type_id=43 'KONKR Pocket ADVANCE')",
+    "listing_url": "https://www.ayaneo.com/download/download/item-list?type_id=43&page=1",
+    "newest_seen": "20260918",
+    "evidence": "Listing for KONKR Pocket ADVANCE contains flashing package version 20260918 (Drive 1S3IVwc0tLYlrfT1Zn-LGnFnzW2oyCMVQ), an older 20260730 Fastboot ROM, and a tutorial. 20260918 is newest."
+   },
+   "source_metadata_recheck_at_download": {
+    "method": "Google Drive download endpoint range request (filename/size from Content-Disposition/Content-Range)",
+    "files": {
+     "1S3IVwc0tLYlrfT1Zn-LGnFnzW2oyCMVQ": {
+      "drive_id": "1S3IVwc0tLYlrfT1Zn-LGnFnzW2oyCMVQ",
+      "filename": "BW03_20260918-260918_1704.zip",
+      "size": 1361546022,
+      "content_type": "application/octet-stream",
+      "last_modified": "Wed, 21 Oct 2026 06:15:44 GMT",
+      "http_status": 206,
+      "content_disposition": "attachment; filename=\"BW03_20260918-260918_1704.zip\"",
+      "content_range": "bytes 0-0/1361546022"
+     }
+    }
+   },
+   "published_checksum": null,
+   "integrity": "sha256 + byte size computed on laptop after download; size compared with Google Drive metadata; no maker-published checksum exists for these packages; archive contents listed (names only) for device/version identity; nothing extracted or executed",
+   "manifest_check": null,
+   "files": [
+    {
+     "original_filename": "BW03_20260918-260918_1704.zip",
+     "release_asset_name": "BW03_20260918-260918_1704.zip",
+     "source_url": "https://drive.google.com/file/d/1S3IVwc0tLYlrfT1Zn-LGnFnzW2oyCMVQ/view",
+     "drive_id": "1S3IVwc0tLYlrfT1Zn-LGnFnzW2oyCMVQ",
+     "size": 1361546022,
+     "sha256": "0518688876fa865b641d28ffd86eae8bfacbd65432ec4323871cfe3de465f9ce",
+     "github_digest": null,
+     "digest_result": "no maker-published checksum; size matches Drive metadata, own sha256 recorded",
+     "download": "downloaded",
+     "variant": "full flashing package for SP Flash Tool",
+     "archive_listing": {
+      "entry_count": 24,
+      "top_level_names": [
+       ".."
+      ],
+      "first_entries": [
+       "..\\BW03_20260918-260918_1704",
+       "..\\BW03_20260918-260918_1704\\logo.bin",
+       "..\\BW03_20260918-260918_1704\\cam_vpu3.img",
+       "..\\BW03_20260918-260918_1704\\boot.img",
+       "..\\BW03_20260918-260918_1704\\dtbo.img",
+       "..\\BW03_20260918-260918_1704\\preloader_k85v1_64.bin",
+       "..\\BW03_20260918-260918_1704\\vbmeta.img",
+       "..\\BW03_20260918-260918_1704\\cam_vpu2.img",
+       "..\\BW03_20260918-260918_1704\\tee.img",
+       "..\\BW03_20260918-260918_1704\\vbmeta_vendor.img",
+       "..\\BW03_20260918-260918_1704\\sspm.img",
+       "..\\BW03_20260918-260918_1704\\userdata.img",
+       "..\\BW03_20260918-260918_1704\\MT6785_Android_scatter.xml",
+       "..\\BW03_20260918-260918_1704\\spmfw.img",
+       "..\\BW03_20260918-260918_1704\\MT6785_Android_scatter.txt",
+       "..\\BW03_20260918-260918_1704\\gz.img",
+       "..\\BW03_20260918-260918_1704\\DB",
+       "..\\BW03_20260918-260918_1704\\DB\\APDB_MT6785_S01__W2244_ENUM",
+       "..\\BW03_20260918-260918_1704\\DB\\APDB_MT6785_S01__W2244",
+       "..\\BW03_20260918-260918_1704\\md1img.img"
+      ]
+     }
+    }
+   ],
+   "excluded_source_assets": [],
+   "split": null,
+   "notes": null,
+   "release_url": "https://github.com/KristopherTadlock/thimsy-firmware/releases/tag/konkr-pocket-advance/android-20260918",
+   "release_id": 503308414,
+   "release_assets": [
+    {
+     "name": "BW03_20260918-260918_1704.zip",
+     "size": 1361546022,
+     "sha256": "0518688876fa865b641d28ffd86eae8bfacbd65432ec4323871cfe3de465f9ce",
+     "github_digest": "sha256:0518688876fa865b641d28ffd86eae8bfacbd65432ec4323871cfe3de465f9ce"
+    },
+    {
+     "name": "SHA256SUMS.txt",
+     "size": 97,
+     "sha256": "31bdf4d8ccacf6befdc4b1315aff86ca0c9ad07682d3b492d32514e41be99e87",
+     "github_digest": "sha256:31bdf4d8ccacf6befdc4b1315aff86ca0c9ad07682d3b492d32514e41be99e87"
+    },
+    {
+     "name": "provenance.json",
+     "size": 4108,
+     "sha256": "7e01e5e5c02883d11e6094e82ce700cc3aafb4ece20900bba779c78710dba484",
+     "github_digest": "sha256:7e01e5e5c02883d11e6094e82ce700cc3aafb4ece20900bba779c78710dba484"
+    }
+   ],
+   "primary_sha256": "0518688876fa865b641d28ffd86eae8bfacbd65432ec4323871cfe3de465f9ce"
+  },
+  {
+   "device": "ayaneo-pocket-micro",
+   "device_name": "AYANEO Pocket Micro",
+   "os": "android",
+   "version": "20241120",
+   "version_slug": "20241120",
+   "release_tag": "ayaneo-pocket-micro/android-20241120",
+   "release_title": "AYANEO Pocket Micro \u2014 Android 20241120",
+   "source_url": "https://drive.google.com/file/d/1KPpVTWkue0KbxrzvCuRpUPOFeTn5LWHI",
+   "source_page": "https://www.ayaneo.com/support/download",
+   "publisher": "maker",
+   "retrieved_date": "2026-12-29",
+   "timezone": "America/Los_Angeles",
+   "latest_verification": {
+    "date": "2026-12-29",
+    "timezone": "America/Los_Angeles",
+    "method": "Maker download listing re-checked via AYANEO's own support-download data endpoint (the JS page at https://www.ayaneo.com/support/download loads /download/download/item-list; Android Console type_id=3, product type_id=27 'AYANEO Pocket MICRO')",
+    "listing_url": "https://www.ayaneo.com/download/download/item-list?type_id=27&page=1",
+    "newest_seen": "20241120",
+    "evidence": "Listing for AYANEO Pocket MICRO contains exactly one package: system upgrade package version 20241120, Drive file 1KPpVTWkue0KbxrzvCuRpUPOFeTn5LWHI. No newer version listed. (Pocket Micro Classic and Pocket Micro 2 are separate products with their own listings.)"
+   },
+   "source_metadata_recheck_at_download": {
+    "method": "Google Drive download endpoint range request (filename/size from Content-Disposition/Content-Range)",
+    "files": {
+     "1KPpVTWkue0KbxrzvCuRpUPOFeTn5LWHI": {
+      "drive_id": "1KPpVTWkue0KbxrzvCuRpUPOFeTn5LWHI",
+      "filename": "AYANEO Pocket MICRO System Upgrade Package and Flashing Tool_20241120.zip",
+      "size": 1809809094,
+      "content_type": "application/octet-stream",
+      "last_modified": "Wed, 20 Nov 2024 09:44:59 GMT",
+      "http_status": 206,
+      "content_disposition": "attachment; filename=\"AYANEO Pocket MICRO System Upgrade Package and Flashing Tool_20241120.zip\"",
+      "content_range": "bytes 0-0/1809809094"
+     }
+    }
+   },
+   "published_checksum": null,
+   "integrity": "sha256 + byte size computed on laptop after download; size compared with Google Drive metadata; no maker-published checksum exists for these packages; archive contents listed (names only) for device/version identity; nothing extracted or executed",
+   "manifest_check": null,
+   "files": [
+    {
+     "original_filename": "AYANEO Pocket MICRO System Upgrade Package and Flashing Tool_20241120.zip",
+     "release_asset_name": "AYANEO.Pocket.MICRO.System.Upgrade.Package.and.Flashing.Tool_20241120.zip",
+     "source_url": "https://drive.google.com/file/d/1KPpVTWkue0KbxrzvCuRpUPOFeTn5LWHI/view",
+     "drive_id": "1KPpVTWkue0KbxrzvCuRpUPOFeTn5LWHI",
+     "size": 1809809094,
+     "sha256": "3fc9f9e769f70f26382bfe09b50cd93e3090c4f0c9753ea4968eb13614709ad7",
+     "github_digest": null,
+     "digest_result": "no maker-published checksum; size matches Drive metadata, own sha256 recorded",
+     "download": "already-present",
+     "variant": "system upgrade package with flashing tool",
+     "archive_listing": {
+      "entry_count": 166,
+      "top_level_names": [
+       "AYANEO Pocket MICRO System Upgrade Package and Flashing Tool"
+      ],
+      "first_entries": [
+       "AYANEO Pocket MICRO System Upgrade Package and Flashing Tool",
+       "AYANEO Pocket MICRO System Upgrade Package and Flashing Tool\\Flashing Tool",
+       "AYANEO Pocket MICRO System Upgrade Package and Flashing Tool\\Flashing Tool\\FlashToolSelector.exe",
+       "AYANEO Pocket MICRO System Upgrade Package and Flashing Tool\\Flashing Tool\\Qt5Core.dll",
+       "AYANEO Pocket MICRO System Upgrade Package and Flashing Tool\\Flashing Tool\\Qt5Gui.dll",
+       "AYANEO Pocket MICRO System Upgrade Package and Flashing Tool\\Flashing Tool\\Qt5Widgets.dll",
+       "AYANEO Pocket MICRO System Upgrade Package and Flashing Tool\\Flashing Tool\\Qt5Xml.dll",
+       "AYANEO Pocket MICRO System Upgrade Package and Flashing Tool\\Flashing Tool\\SP_Flash_Tool_V5",
+       "AYANEO Pocket MICRO System Upgrade Package and Flashing Tool\\Flashing Tool\\SP_Flash_Tool_V5\\BromAdapterTool.ini",
+       "AYANEO Pocket MICRO System Upgrade Package and Flashing Tool\\Flashing Tool\\SP_Flash_Tool_V5\\CustPT.ini",
+       "AYANEO Pocket MICRO System Upgrade Package and Flashing Tool\\Flashing Tool\\SP_Flash_Tool_V5\\DA_PL.bin",
+       "AYANEO Pocket MICRO System Upgrade Package and Flashing Tool\\Flashing Tool\\SP_Flash_Tool_V5\\DA_PL_CRYPTO20.bin",
+       "AYANEO Pocket MICRO System Upgrade Package and Flashing Tool\\Flashing Tool\\SP_Flash_Tool_V5\\DA_SWSEC.bin",
+       "AYANEO Pocket MICRO System Upgrade Package and Flashing Tool\\Flashing Tool\\SP_Flash_Tool_V5\\DA_SWSEC_CRYPTO20.bin",
+       "AYANEO Pocket MICRO System Upgrade Package and Flashing Tool\\Flashing Tool\\SP_Flash_Tool_V5\\FlashToolLib.dll",
+       "AYANEO Pocket MICRO System Upgrade Package and Flashing Tool\\Flashing Tool\\SP_Flash_Tool_V5\\FlashToolLib.v1.dll",
+       "AYANEO Pocket MICRO System Upgrade Package and Flashing Tool\\Flashing Tool\\SP_Flash_Tool_V5\\FlashtoollibEx.dll",
+       "AYANEO Pocket MICRO System Upgrade Package and Flashing Tool\\Flashing Tool\\SP_Flash_Tool_V5\\MTK_AllInOne_DA.bin",
+       "AYANEO Pocket MICRO System Upgrade Package and Flashing Tool\\Flashing Tool\\SP_Flash_Tool_V5\\QtCLucene4.dll",
+       "AYANEO Pocket MICRO System Upgrade Package and Flashing Tool\\Flashing Tool\\SP_Flash_Tool_V5\\QtCore4.dll"
+      ]
+     }
+    }
+   ],
+   "excluded_source_assets": [],
+   "split": null,
+   "notes": null,
+   "release_url": "https://github.com/KristopherTadlock/thimsy-firmware/releases/tag/ayaneo-pocket-micro/android-20241120",
+   "release_id": 503316255,
+   "release_assets": [
+    {
+     "name": "AYANEO.Pocket.MICRO.System.Upgrade.Package.and.Flashing.Tool_20241120.zip",
+     "size": 1809809094,
+     "sha256": "3fc9f9e769f70f26382bfe09b50cd93e3090c4f0c9753ea4968eb13614709ad7",
+     "github_digest": "sha256:3fc9f9e769f70f26382bfe09b50cd93e3090c4f0c9753ea4968eb13614709ad7"
+    },
+    {
+     "name": "SHA256SUMS.txt",
+     "size": 141,
+     "sha256": "04e6633f4ce064b4ddb2a46fd7da4a6cd95afbb0011fa1aeaff1ac2f7455d9cf",
+     "github_digest": "sha256:04e6633f4ce064b4ddb2a46fd7da4a6cd95afbb0011fa1aeaff1ac2f7455d9cf"
+    },
+    {
+     "name": "provenance.json",
+     "size": 5547,
+     "sha256": "c31bf14e592e4e9667b047e8b1e464d0b9bf962436bc8a7d952a20a864b832c7",
+     "github_digest": "sha256:c31bf14e592e4e9667b047e8b1e464d0b9bf962436bc8a7d952a20a864b832c7"
+    }
+   ],
+   "primary_sha256": "3fc9f9e769f70f26382bfe09b50cd93e3090c4f0c9753ea4968eb13614709ad7"
+  },
+  {
+   "device": "mangmi-air-x",
+   "device_name": "MANGMI Air X",
+   "os": "android",
+   "version": "1.1.14",
+   "version_slug": "1-1-14",
+   "release_tag": "mangmi-air-x/android-1-1-14",
+   "release_title": "MANGMI Air X \u2014 Android 1.1.14",
+   "source_url": "https://mangmi.com/pages/download",
+   "source_page": "https://mangmi.com/pages/download",
+   "publisher": "maker",
+   "retrieved_date": "2026-12-29",
+   "timezone": "America/Los_Angeles",
+   "latest_verification": {
+    "date": "2026-12-29",
+    "timezone": "America/Los_Angeles",
+    "method": "Maker download page https://mangmi.com/pages/download re-checked; it links one Google Drive folder per serial variant (MQ65 folder 1frVUMannFaeKXFLBiuojjo-xq4j3mYB7, MQ66 folder 18Rsp6xJLW9jNcFA7qhdWNYYItmiIF6N8), and both folders were listed",
+    "listing_url": "https://mangmi.com/pages/download",
+    "newest_seen": "1.1.14 (both MQ65 and MQ66)",
+    "evidence": "MQ65 folder contains 1.0.60 (2025-12-02), 1.1.6 (2026-05-06), 1.1.14 FlatBuild 20260618 (modified Jul 8, 2.79 GB). MQ66 folder contains 1.0.60, 1.1.6, 1.1.14 FlatBuild 20260618 (modified Jul 8, 2.82 GB). 1.1.14 is newest for both serial variants. Maker warns: select firmware by serial number; incorrect firmware may affect the device."
+   },
+   "source_metadata_recheck_at_download": {
+    "method": "Google Drive download endpoint range request (filename/size from Content-Disposition/Content-Range)",
+    "files": {
+     "1ljzXvfpOKgTC-O_QI4ZUDdAyFmkQmceW": {
+      "drive_id": "1ljzXvfpOKgTC-O_QI4ZUDdAyFmkQmceW",
+      "filename": "MQ65_1.1.14_FlatBuild_20260618.122547.zip",
+      "size": 2990962723,
+      "content_type": "application/octet-stream",
+      "last_modified": "Wed, 08 Jul 2026 10:36:29 GMT",
+      "http_status": 206,
+      "content_disposition": "attachment; filename=\"MQ65_1.1.14_FlatBuild_20260618.122547.zip\"",
+      "content_range": "bytes 0-0/2990962723"
+     },
+     "1ytMy3WH0MIgsSYYLy-UaDzPwdPOna9lZ": {
+      "drive_id": "1ytMy3WH0MIgsSYYLy-UaDzPwdPOna9lZ",
+      "filename": "MQ66_1.1.14_FlatBuild.20260618.zip",
+      "size": 3022759747,
+      "content_type": "application/octet-stream",
+      "last_modified": "Wed, 08 Jul 2026 10:56:40 GMT",
+      "http_status": 206,
+      "content_disposition": "attachment; filename=\"MQ66_1.1.14_FlatBuild.20260618.zip\"",
+      "content_range": "bytes 0-0/3022759747"
+     }
+    }
+   },
+   "published_checksum": null,
+   "integrity": "sha256 + byte size computed on laptop after download; size compared with Google Drive metadata; no maker-published checksum exists for these packages; archive contents listed (names only) for device/version identity; nothing extracted or executed",
+   "manifest_check": null,
+   "files": [
+    {
+     "original_filename": "MQ65_1.1.14_FlatBuild_20260618.122547.zip",
+     "release_asset_name": "MQ65_1.1.14_FlatBuild_20260618.122547.zip",
+     "source_url": "https://drive.google.com/file/d/1ljzXvfpOKgTC-O_QI4ZUDdAyFmkQmceW/view",
+     "drive_id": "1ljzXvfpOKgTC-O_QI4ZUDdAyFmkQmceW",
+     "size": 2990962723,
+     "sha256": "fc54e1613fffae37ee8ec434d30dabc9aca7da152e0da1ff811ce964a9bf954a",
+     "github_digest": null,
+     "digest_result": "no maker-published checksum; size matches Drive metadata, own sha256 recorded",
+     "download": "downloaded",
+     "variant": "ONLY for serial numbers starting with MQ65",
+     "archive_listing": {
+      "entry_count": 62,
+      "top_level_names": [
+       "Vex6115_I2C_FlatBuild_TurboX-C6115_xx.xx_la2.0.l.user.20260618.122547"
+      ],
+      "first_entries": [
+       "Vex6115_I2C_FlatBuild_TurboX-C6115_xx.xx_la2.0.l.user.20260618.122547",
+       "Vex6115_I2C_FlatBuild_TurboX-C6115_xx.xx_la2.0.l.user.20260618.122547\\emmc",
+       "Vex6115_I2C_FlatBuild_TurboX-C6115_xx.xx_la2.0.l.user.20260618.122547\\emmc\\abl.elf",
+       "Vex6115_I2C_FlatBuild_TurboX-C6115_xx.xx_la2.0.l.user.20260618.122547\\emmc\\apdp.mbn",
+       "Vex6115_I2C_FlatBuild_TurboX-C6115_xx.xx_la2.0.l.user.20260618.122547\\emmc\\boot.img"
+      ]
+     },
+     "split_parts": [
+      {
+       "name": "MQ65_1.1.14_FlatBuild_20260618.122547.zip.part001",
+       "size": 1992294400,
+       "sha256": "ea31e85c57fd92a9d1d2bfd6d8c5d409ea0a9ac9493593779446df8ca5a49fd0"
+      },
+      {
+       "name": "MQ65_1.1.14_FlatBuild_20260618.122547.zip.part002",
+       "size": 998668323,
+       "sha256": "a56aa1e00420d14283e59565d7f0afcedcb958bd7f98699f6812336b954a438b"
+      }
+     ]
+    },
+    {
+     "original_filename": "MQ66_1.1.14_FlatBuild.20260618.zip",
+     "release_asset_name": "MQ66_1.1.14_FlatBuild.20260618.zip",
+     "source_url": "https://drive.google.com/file/d/1ytMy3WH0MIgsSYYLy-UaDzPwdPOna9lZ/view",
+     "drive_id": "1ytMy3WH0MIgsSYYLy-UaDzPwdPOna9lZ",
+     "size": 3022759747,
+     "sha256": "9fd886ac30710e235a744214c847ca6c46765b0aed75a09749fa838be1ccd9db",
+     "github_digest": null,
+     "digest_result": "no maker-published checksum; size matches Drive metadata, own sha256 recorded",
+     "download": "downloaded",
+     "variant": "ONLY for serial numbers starting with MQ66",
+     "archive_listing": {
+      "entry_count": 62,
+      "top_level_names": [
+       "Vex6115_FlatBuild_TurboX-C6115_xx.xx_la2.0.l.user.20260618.201155"
+      ],
+      "first_entries": [
+       "Vex6115_FlatBuild_TurboX-C6115_xx.xx_la2.0.l.user.20260618.201155",
+       "Vex6115_FlatBuild_TurboX-C6115_xx.xx_la2.0.l.user.20260618.201155\\QSaharaServer",
+       "Vex6115_FlatBuild_TurboX-C6115_xx.xx_la2.0.l.user.20260618.201155\\fh_loader",
+       "Vex6115_FlatBuild_TurboX-C6115_xx.xx_la2.0.l.user.20260618.201155\\turbox_flat_flash.sh",
+       "Vex6115_FlatBuild_TurboX-C6115_xx.xx_la2.0.l.user.20260618.201155\\emmc"
+      ]
+     },
+     "split_parts": [
+      {
+       "name": "MQ66_1.1.14_FlatBuild.20260618.zip.part001",
+       "size": 1992294400,
+       "sha256": "421fbfa7ddf2c853689932c4c0d3f1c902a9c1d20316a4dccabf576d42140c00"
+      },
+      {
+       "name": "MQ66_1.1.14_FlatBuild.20260618.zip.part002",
+       "size": 1030465347,
+       "sha256": "0331d7fbf242d0afbfcdbd1182fcdb7a399f804d973b0554255dfea79027f614"
+      }
+     ]
+    }
+   ],
+   "excluded_source_assets": [],
+   "split": {
+    "part_size_bytes": 1992294400,
+    "method": "plain concatenation in part order"
+   },
+   "notes": "WARNING: two hardware variants; serial prefix MQ65 vs MQ66 decides. Wrong package may harm the device (maker). A third variant MQ66B is named by custom firmware projects; no maker package for it was listed.",
+   "release_url": "https://github.com/KristopherTadlock/thimsy-firmware/releases/tag/mangmi-air-x/android-1-1-14",
+   "release_id": 503354266,
+   "release_assets": [
+    {
+     "name": "MQ65_1.1.14_FlatBuild_20260618.122547.zip.part001",
+     "size": 1992294400,
+     "sha256": "ea31e85c57fd92a9d1d2bfd6d8c5d409ea0a9ac9493593779446df8ca5a49fd0",
+     "github_digest": "sha256:ea31e85c57fd92a9d1d2bfd6d8c5d409ea0a9ac9493593779446df8ca5a49fd0"
+    },
+    {
+     "name": "MQ65_1.1.14_FlatBuild_20260618.122547.zip.part002",
+     "size": 998668323,
+     "sha256": "a56aa1e00420d14283e59565d7f0afcedcb958bd7f98699f6812336b954a438b",
+     "github_digest": "sha256:a56aa1e00420d14283e59565d7f0afcedcb958bd7f98699f6812336b954a438b"
+    },
+    {
+     "name": "MQ66_1.1.14_FlatBuild.20260618.zip.part001",
+     "size": 1992294400,
+     "sha256": "421fbfa7ddf2c853689932c4c0d3f1c902a9c1d20316a4dccabf576d42140c00",
+     "github_digest": "sha256:421fbfa7ddf2c853689932c4c0d3f1c902a9c1d20316a4dccabf576d42140c00"
+    },
+    {
+     "name": "MQ66_1.1.14_FlatBuild.20260618.zip.part002",
+     "size": 1030465347,
+     "sha256": "0331d7fbf242d0afbfcdbd1182fcdb7a399f804d973b0554255dfea79027f614",
+     "github_digest": "sha256:0331d7fbf242d0afbfcdbd1182fcdb7a399f804d973b0554255dfea79027f614"
+    },
+    {
+     "name": "SHA256SUMS.txt",
+     "size": 707,
+     "sha256": "97caabd94ddcddbcca375eef3731cb3beb740222aba8b10e7ae8837fae69ac6e",
+     "github_digest": "sha256:97caabd94ddcddbcca375eef3731cb3beb740222aba8b10e7ae8837fae69ac6e"
+    },
+    {
+     "name": "provenance.json",
+     "size": 9363,
+     "sha256": "493de4f057579f139a999403e42388c6bc14d445a35654de430469fd4dd61f7d",
+     "github_digest": "sha256:493de4f057579f139a999403e42388c6bc14d445a35654de430469fd4dd61f7d"
+    }
+   ],
+   "primary_sha256": "fc54e1613fffae37ee8ec434d30dabc9aca7da152e0da1ff811ce964a9bf954a"
   }
  ]
 }
