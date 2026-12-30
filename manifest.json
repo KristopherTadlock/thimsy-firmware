@@ -2149,6 +2149,781 @@
     }
    ],
    "primary_sha256": "fc54e1613fffae37ee8ec434d30dabc9aca7da152e0da1ff811ce964a9bf954a"
+  },
+  {
+   "device": "ayaneo-pocket-micro-2",
+   "device_name": "AYANEO Pocket Micro 2",
+   "os": "android",
+   "version": "202610271814",
+   "version_slug": "202610271814",
+   "release_tag": "ayaneo-pocket-micro-2/android-202610271814",
+   "release_title": "AYANEO Pocket Micro 2 \u2014 Android 202610271814",
+   "source_url": "https://drive.google.com/file/d/1q5KkZVSYOGRwPj9yn1A4FZgKqgIaR6Ay",
+   "source_page": "https://www.ayaneo.com/support/download",
+   "publisher": "maker",
+   "retrieved_date": "2026-12-29",
+   "timezone": "America/Los_Angeles",
+   "latest_verification": {
+    "date": "2026-12-29",
+    "evidence": "Listing for AYANEO Pocket Micro 2 contains exactly one item: 'AYANEO Pocket Micro 2 Flashing', version 202610271814, Drive file 1q5KkZVSYOGRwPj9yn1A4FZgKqgIaR6Ay. No newer flashing package listed. A later over-the-air update (fan-noise/display fix) was reported in December 2026, but AYANEO lists no newer full/flashing package; this release is the newest full package the maker publishes. The Chinese-system package V1.0.10.CN_20260814 on ayaneo.com.cn (Baidu share) is older and for the Chinese system; the international package is the release here, Baidu not fetched.",
+    "listing_url": "https://www.ayaneo.com/download/download/item-list?type_id=44&page=1",
+    "method": "Maker download listing re-checked via AYANEO's own support-download data endpoint (the JS page at https://www.ayaneo.com/support/download loads /download/download/item-list; Android Console type_id=3, product type_id=44 'AYANEO Pocket Micro 2')",
+    "newest_seen": "202610271814",
+    "timezone": "America/Los_Angeles"
+   },
+   "source_metadata_recheck_at_download": {
+    "method": "Google Drive download endpoint range request (filename/size from Content-Disposition/Content-Range)",
+    "files": {
+     "1q5KkZVSYOGRwPj9yn1A4FZgKqgIaR6Ay": {
+      "drive_id": "1q5KkZVSYOGRwPj9yn1A4FZgKqgIaR6Ay",
+      "filename": "AR18-user-202610271814.zip",
+      "size": 1599183146,
+      "content_type": "application/octet-stream",
+      "last_modified": "Wed, 23 Dec 2026 06:48:58 GMT",
+      "http_status": 206,
+      "content_disposition": "attachment; filename=\"AR18-user-202610271814.zip\"",
+      "content_range": "bytes 0-0/1599183146"
+     }
+    }
+   },
+   "published_checksum": null,
+   "integrity": "sha256 + byte size computed on laptop after download; size compared with Google Drive metadata; no maker-published checksum exists for these packages; archive contents listed (names only) for device/version identity; nothing extracted or executed",
+   "manifest_check": null,
+   "files": [
+    {
+     "original_filename": "AR18-user-202610271814.zip",
+     "release_asset_name": "AR18-user-202610271814.zip",
+     "source_url": "https://drive.google.com/file/d/1q5KkZVSYOGRwPj9yn1A4FZgKqgIaR6Ay/view",
+     "drive_id": "1q5KkZVSYOGRwPj9yn1A4FZgKqgIaR6Ay",
+     "size": 1599183146,
+     "sha256": "2e02ef04f67af039b1bb52a3f317949e94ee978ea594a668807bffd6d201521d",
+     "github_digest": null,
+     "digest_result": "no maker-published checksum; size matches Drive metadata, own sha256 recorded",
+     "download": "downloaded",
+     "variant": "full flashing package (international system)",
+     "archive_listing": {
+      "entry_count": 115,
+      "top_level_names": [
+       "bin-user-202610271814"
+      ],
+      "first_entries": [
+       "bin-user-202610271814",
+       "bin-user-202610271814\\abl.elf",
+       "bin-user-202610271814\\amss_build_revision",
+       "bin-user-202610271814\\Android_update.bat",
+       "bin-user-202610271814\\aop.mbn",
+       "bin-user-202610271814\\apdp.mbn",
+       "bin-user-202610271814\\boot.img",
+       "bin-user-202610271814\\BTFM.bin",
+       "bin-user-202610271814\\cmnlib.mbn",
+       "bin-user-202610271814\\cmnlib64.mbn",
+       "bin-user-202610271814\\devcfg.mbn",
+       "bin-user-202610271814\\devinfo.img",
+       "bin-user-202610271814\\dspso.bin",
+       "bin-user-202610271814\\dtbo.img",
+       "bin-user-202610271814\\featenabler.mbn",
+       "bin-user-202610271814\\fh_loader.exe",
+       "bin-user-202610271814\\gpt_backup0.bin",
+       "bin-user-202610271814\\gpt_backup1.bin",
+       "bin-user-202610271814\\gpt_backup2.bin",
+       "bin-user-202610271814\\gpt_backup3.bin"
+      ]
+     }
+    }
+   ],
+   "excluded_source_assets": [],
+   "split": null,
+   "notes": "Newest full/flashing package on AYANEO's international listing. A newer OTA-only update was reported in December 2026; no full package for it is listed.",
+   "release_url": "https://github.com/KristopherTadlock/thimsy-firmware/releases/tag/ayaneo-pocket-micro-2/android-202610271814",
+   "release_id": 503417157,
+   "release_assets": [
+    {
+     "name": "AR18-user-202610271814.zip",
+     "size": 1599183146,
+     "sha256": "2e02ef04f67af039b1bb52a3f317949e94ee978ea594a668807bffd6d201521d",
+     "github_digest": "sha256:2e02ef04f67af039b1bb52a3f317949e94ee978ea594a668807bffd6d201521d"
+    },
+    {
+     "name": "SHA256SUMS.txt",
+     "size": 94,
+     "sha256": "f27a1b2dcaf5f01bcc5e23eb328900b6804040f053814e48b898d57c3a6af0ce",
+     "github_digest": "sha256:f27a1b2dcaf5f01bcc5e23eb328900b6804040f053814e48b898d57c3a6af0ce"
+    },
+    {
+     "name": "provenance.json",
+     "size": 4488,
+     "sha256": "4da5095ca47c52d90d610e8c4b4a0f35bebb8ac6b4f9c6ce1e868575baac5ab8",
+     "github_digest": "sha256:4da5095ca47c52d90d610e8c4b4a0f35bebb8ac6b4f9c6ce1e868575baac5ab8"
+    }
+   ],
+   "primary_sha256": "2e02ef04f67af039b1bb52a3f317949e94ee978ea594a668807bffd6d201521d"
+  },
+  {
+   "device": "ayn-odin",
+   "device_name": "AYN Odin (Base / Pro / 256)",
+   "os": "android",
+   "version": "rescue package (M0/M2, no version given)",
+   "version_slug": "rescue-package-m0-m2-no-version-given",
+   "release_tag": "ayn-odin/android-rescue-package-m0-m2-no-version-given",
+   "release_title": "AYN Odin (Base / Pro / 256) \u2014 Android rescue package (M0/M2, no version given)",
+   "source_url": "https://www.ayntec.com/pages/software",
+   "source_page": "https://www.ayntec.com/pages/software",
+   "publisher": "maker",
+   "retrieved_date": "2026-12-29",
+   "timezone": "America/Los_Angeles",
+   "latest_verification": {
+    "date": "2026-12-29",
+    "evidence": "AYN's firmware page lists, under 'Odin Base/Pro/256': M0 version Drive 1GYJnVKNES_zY3R0jH1d3ijPla8FNUtH9, M2 version Drive 1uhBt0CBcftNFwZ0dIN1-s70wLm_crAzM, plus an Instruction&Tool file Drive 1opc72SdyoNEE0LzSUJ-HUzmnP7J09UVP. Page note: 'Please choose the M0 and M2 version according to your build number. These firmwares are only provided to OTA fail, or the machine has been flashed by other third-party OS and cannot start normally or OTA. If your Odin 1 device can work via OTA normally, you don't need this.' No version number is named and no other Odin package is listed; these are the only (hence newest) full packages AYN publishes for the device. No version is invented in this release's label.",
+    "listing_url": "https://www.ayntec.com/pages/software",
+    "method": "Maker firmware page https://www.ayntec.com/pages/software re-checked in full",
+    "newest_seen": "rescue package (M0/M2, no version given)",
+    "timezone": "America/Los_Angeles"
+   },
+   "source_metadata_recheck_at_download": {
+    "method": "Google Drive download endpoint range request (filename/size from Content-Disposition/Content-Range)",
+    "files": {
+     "1GYJnVKNES_zY3R0jH1d3ijPla8FNUtH9": {
+      "drive_id": "1GYJnVKNES_zY3R0jH1d3ijPla8FNUtH9",
+      "filename": "SD845-M0.rar",
+      "size": 1262072636,
+      "content_type": "application/octet-stream",
+      "last_modified": "Thu, 29 Dec 2022 10:37:47 GMT",
+      "http_status": 206,
+      "content_disposition": "attachment; filename=\"SD845-M0.rar\"",
+      "content_range": "bytes 0-0/1262072636"
+     },
+     "1uhBt0CBcftNFwZ0dIN1-s70wLm_crAzM": {
+      "drive_id": "1uhBt0CBcftNFwZ0dIN1-s70wLm_crAzM",
+      "filename": "SD845-M2.rar",
+      "size": 1262055344,
+      "content_type": "application/octet-stream",
+      "last_modified": "Thu, 29 Dec 2022 10:45:53 GMT",
+      "http_status": 206,
+      "content_disposition": "attachment; filename=\"SD845-M2.rar\"",
+      "content_range": "bytes 0-0/1262055344"
+     },
+     "1opc72SdyoNEE0LzSUJ-HUzmnP7J09UVP": {
+      "drive_id": "1opc72SdyoNEE0LzSUJ-HUzmnP7J09UVP",
+      "filename": "SD845-tool.rar",
+      "size": 57027865,
+      "content_type": "application/octet-stream",
+      "last_modified": "Thu, 29 Dec 2022 10:46:16 GMT",
+      "http_status": 206,
+      "content_disposition": "attachment; filename=\"SD845-tool.rar\"",
+      "content_range": "bytes 0-0/57027865"
+     }
+    }
+   },
+   "published_checksum": null,
+   "integrity": "sha256 + byte size computed on laptop after download; size compared with Google Drive metadata; no maker-published checksum exists for these packages; archive contents listed (names only) for device/version identity; nothing extracted or executed",
+   "manifest_check": null,
+   "files": [
+    {
+     "original_filename": "SD845-M0.rar",
+     "release_asset_name": "SD845-M0.rar",
+     "source_url": "https://drive.google.com/file/d/1GYJnVKNES_zY3R0jH1d3ijPla8FNUtH9/view",
+     "drive_id": "1GYJnVKNES_zY3R0jH1d3ijPla8FNUtH9",
+     "size": 1262072636,
+     "sha256": "063c9e4f86def8a7a8a07faf53a637a7b3289d546dbb31ab518821200114617a",
+     "github_digest": null,
+     "digest_result": "no maker-published checksum; size matches Drive metadata, own sha256 recorded",
+     "download": "downloaded",
+     "variant": "ONLY for devices whose build number is M0",
+     "archive_listing": {
+      "entry_count": 2,
+      "top_level_names": [
+       "M0"
+      ],
+      "first_entries": [
+       "M0\\ufs_M0_user.7z",
+       "M0"
+      ]
+     }
+    },
+    {
+     "original_filename": "SD845-M2.rar",
+     "release_asset_name": "SD845-M2.rar",
+     "source_url": "https://drive.google.com/file/d/1uhBt0CBcftNFwZ0dIN1-s70wLm_crAzM/view",
+     "drive_id": "1uhBt0CBcftNFwZ0dIN1-s70wLm_crAzM",
+     "size": 1262055344,
+     "sha256": "d16919d3902754af7e316702f672654f54aff4f68884e973be1cafa2ed7b3fa5",
+     "github_digest": null,
+     "digest_result": "no maker-published checksum; size matches Drive metadata, own sha256 recorded",
+     "download": "downloaded",
+     "variant": "ONLY for devices whose build number is M2",
+     "archive_listing": {
+      "entry_count": 2,
+      "top_level_names": [
+       "M2"
+      ],
+      "first_entries": [
+       "M2\\ufs_M2_user.7z",
+       "M2"
+      ]
+     }
+    },
+    {
+     "original_filename": "SD845-tool.rar",
+     "release_asset_name": "SD845-tool.rar",
+     "source_url": "https://drive.google.com/file/d/1opc72SdyoNEE0LzSUJ-HUzmnP7J09UVP/view",
+     "drive_id": "1opc72SdyoNEE0LzSUJ-HUzmnP7J09UVP",
+     "size": 57027865,
+     "sha256": "d168b0153f2114ec82ee4962dacdac15061a115086c1c78784e53f6c2f5307dd",
+     "github_digest": null,
+     "digest_result": "no maker-published checksum; size matches Drive metadata, own sha256 recorded",
+     "download": "downloaded",
+     "variant": "companion Instruction&Tool package from the same maker page section (not firmware itself)",
+     "archive_listing": {
+      "entry_count": 4,
+      "top_level_names": [
+       "SD845 tool"
+      ],
+      "first_entries": [
+       "SD845 tool\\Qualcomm USB Driver V1.0.exe",
+       "SD845 tool\\Instruction.docx",
+       "SD845 tool\\qpst.win.2.7_installer_00495.1.zip",
+       "SD845 tool"
+      ]
+     }
+    }
+   ],
+   "excluded_source_assets": [],
+   "split": null,
+   "notes": "WARNING: two hardware/build variants - choose M0 or M2 by the device build number; the wrong package is not interchangeable. AYN offers these only as rescue when OTA fails or a third-party OS left the device unable to start/OTA; if OTA works normally, AYN says you do not need this. AYN names no version for these packages.",
+   "release_url": "https://github.com/KristopherTadlock/thimsy-firmware/releases/tag/ayn-odin/android-rescue-package-m0-m2-no-version-given",
+   "release_id": 503428707,
+   "release_assets": [
+    {
+     "name": "SD845-M0.rar",
+     "size": 1262072636,
+     "sha256": "063c9e4f86def8a7a8a07faf53a637a7b3289d546dbb31ab518821200114617a",
+     "github_digest": "sha256:063c9e4f86def8a7a8a07faf53a637a7b3289d546dbb31ab518821200114617a"
+    },
+    {
+     "name": "SD845-M2.rar",
+     "size": 1262055344,
+     "sha256": "d16919d3902754af7e316702f672654f54aff4f68884e973be1cafa2ed7b3fa5",
+     "github_digest": "sha256:d16919d3902754af7e316702f672654f54aff4f68884e973be1cafa2ed7b3fa5"
+    },
+    {
+     "name": "SD845-tool.rar",
+     "size": 57027865,
+     "sha256": "d168b0153f2114ec82ee4962dacdac15061a115086c1c78784e53f6c2f5307dd",
+     "github_digest": "sha256:d168b0153f2114ec82ee4962dacdac15061a115086c1c78784e53f6c2f5307dd"
+    },
+    {
+     "name": "SHA256SUMS.txt",
+     "size": 242,
+     "sha256": "1d94dabb2d6c221ae76650d76a516d1356ca0227178ee43867c1640342bb27f0",
+     "github_digest": "sha256:1d94dabb2d6c221ae76650d76a516d1356ca0227178ee43867c1640342bb27f0"
+    },
+    {
+     "name": "provenance.json",
+     "size": 6235,
+     "sha256": "725bdc5996d45877fa9376f4d00e8dd0db011f5951ae4ae3940764ced743bba1",
+     "github_digest": "sha256:725bdc5996d45877fa9376f4d00e8dd0db011f5951ae4ae3940764ced743bba1"
+    }
+   ],
+   "primary_sha256": "063c9e4f86def8a7a8a07faf53a637a7b3289d546dbb31ab518821200114617a"
+  },
+  {
+   "device": "ayn-odin-lite",
+   "device_name": "AYN Odin Lite",
+   "os": "android",
+   "version": "rescue package (M0/M2, no version given)",
+   "version_slug": "rescue-package-m0-m2-no-version-given",
+   "release_tag": "ayn-odin-lite/android-rescue-package-m0-m2-no-version-given",
+   "release_title": "AYN Odin Lite \u2014 Android rescue package (M0/M2, no version given)",
+   "source_url": "https://www.ayntec.com/pages/software",
+   "source_page": "https://www.ayntec.com/pages/software",
+   "publisher": "maker",
+   "retrieved_date": "2026-12-29",
+   "timezone": "America/Los_Angeles",
+   "latest_verification": {
+    "date": "2026-12-29",
+    "evidence": "AYN's firmware page lists, under 'Odin Lite': M0 Drive 1IwWccuTPH4dKaoPr5nq5Q_jS3s6v8E2h, M2 Drive 12fss4yfklnQssaAWEPjmuelzfivu4EuL, plus an Instruction&Tool file Drive 1kviswxYGLTwhPOhjo0YfImE4zsnBi9Zq, with the same choose-by-build-number / OTA-fail-only note as Odin. No version number is named and no other Odin Lite package is listed; these are the only (hence newest) full packages AYN publishes for the device. No version is invented in this release's label.",
+    "listing_url": "https://www.ayntec.com/pages/software",
+    "method": "Maker firmware page https://www.ayntec.com/pages/software re-checked in full",
+    "newest_seen": "rescue package (M0/M2, no version given)",
+    "timezone": "America/Los_Angeles"
+   },
+   "source_metadata_recheck_at_download": {
+    "method": "Google Drive download endpoint range request (filename/size from Content-Disposition/Content-Range)",
+    "files": {
+     "1IwWccuTPH4dKaoPr5nq5Q_jS3s6v8E2h": {
+      "drive_id": "1IwWccuTPH4dKaoPr5nq5Q_jS3s6v8E2h",
+      "filename": "Lite M0.zip",
+      "size": 2275121294,
+      "content_type": "application/octet-stream",
+      "last_modified": "Thu, 29 Dec 2022 11:13:55 GMT",
+      "http_status": 206,
+      "content_disposition": "attachment; filename=\"Lite M0.zip\"",
+      "content_range": "bytes 0-0/2275121294"
+     },
+     "12fss4yfklnQssaAWEPjmuelzfivu4EuL": {
+      "drive_id": "12fss4yfklnQssaAWEPjmuelzfivu4EuL",
+      "filename": "Lite M2.zip",
+      "size": 2275302276,
+      "content_type": "application/octet-stream",
+      "last_modified": "Thu, 29 Dec 2022 11:28:21 GMT",
+      "http_status": 206,
+      "content_disposition": "attachment; filename=\"Lite M2.zip\"",
+      "content_range": "bytes 0-0/2275302276"
+     },
+     "1kviswxYGLTwhPOhjo0YfImE4zsnBi9Zq": {
+      "drive_id": "1kviswxYGLTwhPOhjo0YfImE4zsnBi9Zq",
+      "filename": "Lite tool.zip",
+      "size": 116832688,
+      "content_type": "application/octet-stream",
+      "last_modified": "Thu, 29 Dec 2022 11:29:05 GMT",
+      "http_status": 206,
+      "content_disposition": "attachment; filename=\"Lite tool.zip\"",
+      "content_range": "bytes 0-0/116832688"
+     }
+    }
+   },
+   "published_checksum": null,
+   "integrity": "sha256 + byte size computed on laptop after download; size compared with Google Drive metadata; no maker-published checksum exists for these packages; archive contents listed (names only) for device/version identity; nothing extracted or executed",
+   "manifest_check": null,
+   "files": [
+    {
+     "original_filename": "Lite M0.zip",
+     "release_asset_name": "Lite.M0.zip",
+     "source_url": "https://drive.google.com/file/d/1IwWccuTPH4dKaoPr5nq5Q_jS3s6v8E2h/view",
+     "drive_id": "1IwWccuTPH4dKaoPr5nq5Q_jS3s6v8E2h",
+     "size": 2275121294,
+     "sha256": "f38ab4b5a55fc99113aad01cf1aad4ff2c577c2d1f2af9a72d47d74ff47fd467",
+     "github_digest": null,
+     "digest_result": "no maker-published checksum; size matches Drive metadata, own sha256 recorded",
+     "download": "downloaded",
+     "variant": "ONLY for devices whose build number is M0",
+     "archive_listing": {
+      "entry_count": 35,
+      "top_level_names": [
+       "Lite M0"
+      ],
+      "first_entries": [
+       "Lite M0\\MT6877 user manual.doc",
+       "Lite M0\\odinlite_6877_fhd_v1_20221117",
+       "Lite M0\\odinlite_6877_fhd_v1_20221117\\APDB_MT6853_S01__W2134",
+       "Lite M0\\odinlite_6877_fhd_v1_20221117\\APDB_MT6853_S01__W2134_ENUM",
+       "Lite M0\\odinlite_6877_fhd_v1_20221117\\audio_dsp-verified.img",
+       "Lite M0\\odinlite_6877_fhd_v1_20221117\\back",
+       "Lite M0\\odinlite_6877_fhd_v1_20221117\\back\\ProjectConfig.mk",
+       "Lite M0\\odinlite_6877_fhd_v1_20221117\\back\\vmlinux",
+       "Lite M0\\odinlite_6877_fhd_v1_20221117\\boot.img",
+       "Lite M0\\odinlite_6877_fhd_v1_20221117\\cam_vpu1-verified.img",
+       "Lite M0\\odinlite_6877_fhd_v1_20221117\\cam_vpu2-verified.img",
+       "Lite M0\\odinlite_6877_fhd_v1_20221117\\cam_vpu3-verified.img",
+       "Lite M0\\odinlite_6877_fhd_v1_20221117\\dpm-verified.img",
+       "Lite M0\\odinlite_6877_fhd_v1_20221117\\dtbo-verified.img",
+       "Lite M0\\odinlite_6877_fhd_v1_20221117\\gz-verified.img",
+       "Lite M0\\odinlite_6877_fhd_v1_20221117\\KTE_LCM_CAMERA_INFO.txt",
+       "Lite M0\\odinlite_6877_fhd_v1_20221117\\lk-verified.img",
+       "Lite M0\\odinlite_6877_fhd_v1_20221117\\logo-verified.bin",
+       "Lite M0\\odinlite_6877_fhd_v1_20221117\\mcupm-verified.img",
+       "Lite M0\\odinlite_6877_fhd_v1_20221117\\md1img-verified.img"
+      ]
+     },
+     "split_parts": [
+      {
+       "name": "Lite.M0.zip.part001",
+       "size": 1992294400,
+       "sha256": "5ced2fb895bb91b7bf849ccdea2dfe78787108a693f5d4c98f3ca2bfdbf23af3"
+      },
+      {
+       "name": "Lite.M0.zip.part002",
+       "size": 282826894,
+       "sha256": "e5140f4baf27ddccd05680176e90a451ffb3da8d433b961494833b4b41602d81"
+      }
+     ]
+    },
+    {
+     "original_filename": "Lite M2.zip",
+     "release_asset_name": "Lite.M2.zip",
+     "source_url": "https://drive.google.com/file/d/12fss4yfklnQssaAWEPjmuelzfivu4EuL/view",
+     "drive_id": "12fss4yfklnQssaAWEPjmuelzfivu4EuL",
+     "size": 2275302276,
+     "sha256": "6c2bf1028c04ad8e8bfd227518129c72c3dc3a85789393863a59f020da1ff603",
+     "github_digest": null,
+     "digest_result": "no maker-published checksum; size matches Drive metadata, own sha256 recorded",
+     "download": "downloaded",
+     "variant": "ONLY for devices whose build number is M2",
+     "archive_listing": {
+      "entry_count": 35,
+      "top_level_names": [
+       "Lite M2"
+      ],
+      "first_entries": [
+       "Lite M2\\MT6877 user manual.doc",
+       "Lite M2\\odinlite_6877_fhd_v1_20221202",
+       "Lite M2\\odinlite_6877_fhd_v1_20221202\\APDB_MT6853_S01__W2134",
+       "Lite M2\\odinlite_6877_fhd_v1_20221202\\APDB_MT6853_S01__W2134_ENUM",
+       "Lite M2\\odinlite_6877_fhd_v1_20221202\\audio_dsp-verified.img",
+       "Lite M2\\odinlite_6877_fhd_v1_20221202\\back",
+       "Lite M2\\odinlite_6877_fhd_v1_20221202\\back\\ProjectConfig.mk",
+       "Lite M2\\odinlite_6877_fhd_v1_20221202\\back\\vmlinux",
+       "Lite M2\\odinlite_6877_fhd_v1_20221202\\boot.img",
+       "Lite M2\\odinlite_6877_fhd_v1_20221202\\cam_vpu1-verified.img",
+       "Lite M2\\odinlite_6877_fhd_v1_20221202\\cam_vpu2-verified.img",
+       "Lite M2\\odinlite_6877_fhd_v1_20221202\\cam_vpu3-verified.img",
+       "Lite M2\\odinlite_6877_fhd_v1_20221202\\dpm-verified.img",
+       "Lite M2\\odinlite_6877_fhd_v1_20221202\\dtbo-verified.img",
+       "Lite M2\\odinlite_6877_fhd_v1_20221202\\gz-verified.img",
+       "Lite M2\\odinlite_6877_fhd_v1_20221202\\KTE_LCM_CAMERA_INFO.txt",
+       "Lite M2\\odinlite_6877_fhd_v1_20221202\\lk-verified.img",
+       "Lite M2\\odinlite_6877_fhd_v1_20221202\\logo-verified.bin",
+       "Lite M2\\odinlite_6877_fhd_v1_20221202\\mcupm-verified.img",
+       "Lite M2\\odinlite_6877_fhd_v1_20221202\\md1img-verified.img"
+      ]
+     },
+     "split_parts": [
+      {
+       "name": "Lite.M2.zip.part001",
+       "size": 1992294400,
+       "sha256": "7571c933d4f191f0f03b1777fd869e2b74e972893db730289933785be80e1e68"
+      },
+      {
+       "name": "Lite.M2.zip.part002",
+       "size": 283007876,
+       "sha256": "56fc4fb768eb130f71baedc30a3bf860f04be0a72709b0ee380436d5f0067359"
+      }
+     ]
+    },
+    {
+     "original_filename": "Lite tool.zip",
+     "release_asset_name": "Lite.tool.zip",
+     "source_url": "https://drive.google.com/file/d/1kviswxYGLTwhPOhjo0YfImE4zsnBi9Zq/view",
+     "drive_id": "1kviswxYGLTwhPOhjo0YfImE4zsnBi9Zq",
+     "size": 116832688,
+     "sha256": "a619fc2a780d76bd5234ebb84f32fa63736890c237121ed4e210df49819ed821",
+     "github_digest": null,
+     "digest_result": "no maker-published checksum; size matches Drive metadata, own sha256 recorded",
+     "download": "downloaded",
+     "variant": "companion Instruction&Tool package from the same maker page section (not firmware itself)",
+     "archive_listing": {
+      "entry_count": 2,
+      "top_level_names": [
+       "Lite tool"
+      ],
+      "first_entries": [
+       "Lite tool\\MT6877 user manual.doc",
+       "Lite tool\\Tool.zip"
+      ]
+     }
+    }
+   ],
+   "excluded_source_assets": [],
+   "split": {
+    "part_size_bytes": 1992294400,
+    "method": "plain concatenation in part order"
+   },
+   "notes": "WARNING: two hardware/build variants - choose M0 or M2 by the device build number; the wrong package is not interchangeable. AYN offers these only as rescue when OTA fails or a third-party OS left the device unable to start/OTA; if OTA works normally, AYN says you do not need this. AYN names no version for these packages.",
+   "release_url": "https://github.com/KristopherTadlock/thimsy-firmware/releases/tag/ayn-odin-lite/android-rescue-package-m0-m2-no-version-given",
+   "release_id": 503443729,
+   "release_assets": [
+    {
+     "name": "Lite.M0.zip.part001",
+     "size": 1992294400,
+     "sha256": "5ced2fb895bb91b7bf849ccdea2dfe78787108a693f5d4c98f3ca2bfdbf23af3",
+     "github_digest": "sha256:5ced2fb895bb91b7bf849ccdea2dfe78787108a693f5d4c98f3ca2bfdbf23af3"
+    },
+    {
+     "name": "Lite.M0.zip.part002",
+     "size": 282826894,
+     "sha256": "e5140f4baf27ddccd05680176e90a451ffb3da8d433b961494833b4b41602d81",
+     "github_digest": "sha256:e5140f4baf27ddccd05680176e90a451ffb3da8d433b961494833b4b41602d81"
+    },
+    {
+     "name": "Lite.M2.zip.part001",
+     "size": 1992294400,
+     "sha256": "7571c933d4f191f0f03b1777fd869e2b74e972893db730289933785be80e1e68",
+     "github_digest": "sha256:7571c933d4f191f0f03b1777fd869e2b74e972893db730289933785be80e1e68"
+    },
+    {
+     "name": "Lite.M2.zip.part002",
+     "size": 283007876,
+     "sha256": "56fc4fb768eb130f71baedc30a3bf860f04be0a72709b0ee380436d5f0067359",
+     "github_digest": "sha256:56fc4fb768eb130f71baedc30a3bf860f04be0a72709b0ee380436d5f0067359"
+    },
+    {
+     "name": "Lite.tool.zip",
+     "size": 116832688,
+     "sha256": "a619fc2a780d76bd5234ebb84f32fa63736890c237121ed4e210df49819ed821",
+     "github_digest": "sha256:a619fc2a780d76bd5234ebb84f32fa63736890c237121ed4e210df49819ed821"
+    },
+    {
+     "name": "SHA256SUMS.txt",
+     "size": 629,
+     "sha256": "b74d80b884ac906f45652f66507b8dd84bef4d1d11d7c1fb2736271ce50ab09d",
+     "github_digest": "sha256:b74d80b884ac906f45652f66507b8dd84bef4d1d11d7c1fb2736271ce50ab09d"
+    },
+    {
+     "name": "provenance.json",
+     "size": 9212,
+     "sha256": "6425e1d2040921d70582b3d66ad67429cba56ad76927225b689501c1a834f6e9",
+     "github_digest": "sha256:6425e1d2040921d70582b3d66ad67429cba56ad76927225b689501c1a834f6e9"
+    }
+   ],
+   "primary_sha256": "f38ab4b5a55fc99113aad01cf1aad4ff2c577c2d1f2af9a72d47d74ff47fd467"
+  },
+  {
+   "device": "mangmi-air-y",
+   "device_name": "MANGMI Air Y",
+   "os": "android",
+   "version": "1.1.24",
+   "version_slug": "1-1-24",
+   "release_tag": "mangmi-air-y/android-1-1-24",
+   "release_title": "MANGMI Air Y \u2014 Android 1.1.24",
+   "source_url": "https://drive.google.com/file/d/1XilBF-Qt1KjtPZ9qaDkcvaHc6-SH6WAx/view",
+   "source_page": "https://mangmi.com/pages/download",
+   "publisher": "maker",
+   "retrieved_date": "2026-12-29",
+   "timezone": "America/Los_Angeles",
+   "latest_verification": {
+    "date": "2026-12-29",
+    "evidence": "The maker page's 'AIR Y Firmware Download' section links exactly one file: Drive 1XilBF-Qt1KjtPZ9qaDkcvaHc6-SH6WAx (version 1.1.24 per device-list research of the same page; build date in filename). Unlike Air X there are no serial-number variants and no version folder for Air Y - a single direct file link is the whole listing, so it is the newest full package MANGMI publishes for the device. The page's other Drive links are Air X MQ65/MQ66 folders, Air Y Pro file, and Pocket Max folder.",
+    "listing_url": "https://mangmi.com/pages/download",
+    "method": "Maker download page https://mangmi.com/pages/download re-checked (full page HTML link extraction, since text extraction only surfaces the Air X section)",
+    "newest_seen": "1.1.24",
+    "timezone": "America/Los_Angeles"
+   },
+   "source_metadata_recheck_at_download": {
+    "method": "Google Drive download endpoint range request (filename/size from Content-Disposition/Content-Range)",
+    "files": {
+     "1XilBF-Qt1KjtPZ9qaDkcvaHc6-SH6WAx": {
+      "drive_id": "1XilBF-Qt1KjtPZ9qaDkcvaHc6-SH6WAx",
+      "filename": "AIR_Y_1.1.24_20260812.144546.zip",
+      "size": 3081474503,
+      "content_type": "application/octet-stream",
+      "last_modified": "Mon, 28 Sep 2026 03:02:25 GMT",
+      "http_status": 206,
+      "content_disposition": "attachment; filename=\"AIR_Y_1.1.24_20260812.144546.zip\"",
+      "content_range": "bytes 0-0/3081474503"
+     }
+    }
+   },
+   "published_checksum": null,
+   "integrity": "sha256 + byte size computed on laptop after download; size compared with Google Drive metadata; no maker-published checksum exists for these packages; archive contents listed (names only) for device/version identity; nothing extracted or executed",
+   "manifest_check": null,
+   "files": [
+    {
+     "original_filename": "AIR_Y_1.1.24_20260812.144546.zip",
+     "release_asset_name": "AIR_Y_1.1.24_20260812.144546.zip",
+     "source_url": "https://drive.google.com/file/d/1XilBF-Qt1KjtPZ9qaDkcvaHc6-SH6WAx/view",
+     "drive_id": "1XilBF-Qt1KjtPZ9qaDkcvaHc6-SH6WAx",
+     "size": 3081474503,
+     "sha256": "f6a8368d5c60354d2589eaa23827f9c5cc26915dbb8c431f481a7e9180ae15b9",
+     "github_digest": null,
+     "digest_result": "no maker-published checksum; size matches Drive metadata, own sha256 recorded",
+     "download": "downloaded",
+     "variant": "full firmware package (single package; no serial variants listed by maker)",
+     "archive_listing": {
+      "entry_count": 62,
+      "top_level_names": [
+       "Vex6115_I2C_FlatBuild_TurboX-C6115_xx.xx_la2.0.l.user.20260812.144546"
+      ],
+      "first_entries": [
+       "Vex6115_I2C_FlatBuild_TurboX-C6115_xx.xx_la2.0.l.user.20260812.144546",
+       "Vex6115_I2C_FlatBuild_TurboX-C6115_xx.xx_la2.0.l.user.20260812.144546\\QSaharaServer",
+       "Vex6115_I2C_FlatBuild_TurboX-C6115_xx.xx_la2.0.l.user.20260812.144546\\fh_loader",
+       "Vex6115_I2C_FlatBuild_TurboX-C6115_xx.xx_la2.0.l.user.20260812.144546\\turbox_flat_flash.sh",
+       "Vex6115_I2C_FlatBuild_TurboX-C6115_xx.xx_la2.0.l.user.20260812.144546\\emmc",
+       "Vex6115_I2C_FlatBuild_TurboX-C6115_xx.xx_la2.0.l.user.20260812.144546\\emmc\\uefi_sec.mbn",
+       "Vex6115_I2C_FlatBuild_TurboX-C6115_xx.xx_la2.0.l.user.20260812.144546\\emmc\\super_1.img",
+       "Vex6115_I2C_FlatBuild_TurboX-C6115_xx.xx_la2.0.l.user.20260812.144546\\emmc\\gpt_backup0.bin",
+       "Vex6115_I2C_FlatBuild_TurboX-C6115_xx.xx_la2.0.l.user.20260812.144546\\emmc\\patch0.xml",
+       "Vex6115_I2C_FlatBuild_TurboX-C6115_xx.xx_la2.0.l.user.20260812.144546\\emmc\\super_2.img",
+       "Vex6115_I2C_FlatBuild_TurboX-C6115_xx.xx_la2.0.l.user.20260812.144546\\emmc\\hyp.mbn",
+       "Vex6115_I2C_FlatBuild_TurboX-C6115_xx.xx_la2.0.l.user.20260812.144546\\emmc\\prog_firehose_ddr.elf",
+       "Vex6115_I2C_FlatBuild_TurboX-C6115_xx.xx_la2.0.l.user.20260812.144546\\emmc\\super_6.img",
+       "Vex6115_I2C_FlatBuild_TurboX-C6115_xx.xx_la2.0.l.user.20260812.144546\\emmc\\metadata_4.img",
+       "Vex6115_I2C_FlatBuild_TurboX-C6115_xx.xx_la2.0.l.user.20260812.144546\\emmc\\multi_image.mbn",
+       "Vex6115_I2C_FlatBuild_TurboX-C6115_xx.xx_la2.0.l.user.20260812.144546\\emmc\\qupv3fw.elf",
+       "Vex6115_I2C_FlatBuild_TurboX-C6115_xx.xx_la2.0.l.user.20260812.144546\\emmc\\Turbox_download_config_flat.xml",
+       "Vex6115_I2C_FlatBuild_TurboX-C6115_xx.xx_la2.0.l.user.20260812.144546\\emmc\\prog_firehose_lite.elf",
+       "Vex6115_I2C_FlatBuild_TurboX-C6115_xx.xx_la2.0.l.user.20260812.144546\\emmc\\vendor_boot.img",
+       "Vex6115_I2C_FlatBuild_TurboX-C6115_xx.xx_la2.0.l.user.20260812.144546\\emmc\\vbmeta_system.img"
+      ]
+     },
+     "split_parts": [
+      {
+       "name": "AIR_Y_1.1.24_20260812.144546.zip.part001",
+       "size": 1992294400,
+       "sha256": "884ccf9343f3d1b4f29676d22cda9202d2e9c36e99934f263cdedd9599060a3d"
+      },
+      {
+       "name": "AIR_Y_1.1.24_20260812.144546.zip.part002",
+       "size": 1089180103,
+       "sha256": "e110fd1a67e08573f953e18b28f49a2b6306b94688eb21d55a6be34e7f2c9f8f"
+      }
+     ]
+    }
+   ],
+   "excluded_source_assets": [],
+   "split": {
+    "part_size_bytes": 1992294400,
+    "method": "plain concatenation in part order"
+   },
+   "notes": null,
+   "release_url": "https://github.com/KristopherTadlock/thimsy-firmware/releases/tag/mangmi-air-y/android-1-1-24",
+   "release_id": 503461858,
+   "release_assets": [
+    {
+     "name": "AIR_Y_1.1.24_20260812.144546.zip.part001",
+     "size": 1992294400,
+     "sha256": "884ccf9343f3d1b4f29676d22cda9202d2e9c36e99934f263cdedd9599060a3d",
+     "github_digest": "sha256:884ccf9343f3d1b4f29676d22cda9202d2e9c36e99934f263cdedd9599060a3d"
+    },
+    {
+     "name": "AIR_Y_1.1.24_20260812.144546.zip.part002",
+     "size": 1089180103,
+     "sha256": "e110fd1a67e08573f953e18b28f49a2b6306b94688eb21d55a6be34e7f2c9f8f",
+     "github_digest": "sha256:e110fd1a67e08573f953e18b28f49a2b6306b94688eb21d55a6be34e7f2c9f8f"
+    },
+    {
+     "name": "SHA256SUMS.txt",
+     "size": 337,
+     "sha256": "3e47f737038d9f283dbcb09042f5bd50c0654827872c679b5ecf3b55447726a1",
+     "github_digest": "sha256:3e47f737038d9f283dbcb09042f5bd50c0654827872c679b5ecf3b55447726a1"
+    },
+    {
+     "name": "provenance.json",
+     "size": 5723,
+     "sha256": "96d56e26b927b380558082c776bfe7224619736d804189df06d39e559abadb09",
+     "github_digest": "sha256:96d56e26b927b380558082c776bfe7224619736d804189df06d39e559abadb09"
+    }
+   ],
+   "primary_sha256": "f6a8368d5c60354d2589eaa23827f9c5cc26915dbb8c431f481a7e9180ae15b9"
+  },
+  {
+   "device": "mangmi-air-y-pro",
+   "device_name": "MANGMI Air Y Pro",
+   "os": "android",
+   "version": "1.0.62",
+   "version_slug": "1-0-62",
+   "release_tag": "mangmi-air-y-pro/android-1-0-62",
+   "release_title": "MANGMI Air Y Pro \u2014 Android 1.0.62",
+   "source_url": "https://drive.google.com/file/d/18hLXf0oNT49b091v5s8KEI8RABNMwivd/view",
+   "source_page": "https://mangmi.com/pages/download",
+   "publisher": "maker",
+   "retrieved_date": "2026-12-29",
+   "timezone": "America/Los_Angeles",
+   "latest_verification": {
+    "date": "2026-12-29",
+    "evidence": "The maker page's 'AIR Y Pro Firmware Download' section links exactly one file: Drive 18hLXf0oNT49b091v5s8KEI8RABNMwivd (version 1.0.62 per device-list research of the same page; build date in filename). No serial-number variants and no version folder for Air Y Pro - a single direct file link is the whole listing, so it is the newest full package MANGMI publishes for the device.",
+    "listing_url": "https://mangmi.com/pages/download",
+    "method": "Maker download page https://mangmi.com/pages/download re-checked (full page HTML link extraction, since text extraction only surfaces the Air X section)",
+    "newest_seen": "1.0.62",
+    "timezone": "America/Los_Angeles"
+   },
+   "source_metadata_recheck_at_download": {
+    "method": "Google Drive download endpoint range request (filename/size from Content-Disposition/Content-Range)",
+    "files": {
+     "18hLXf0oNT49b091v5s8KEI8RABNMwivd": {
+      "drive_id": "18hLXf0oNT49b091v5s8KEI8RABNMwivd",
+      "filename": "AIR_Y_Pro_1.0.62_20260808.093340.zip",
+      "size": 3080510231,
+      "content_type": "application/octet-stream",
+      "last_modified": "Fri, 11 Sep 2026 09:29:54 GMT",
+      "http_status": 206,
+      "content_disposition": "attachment; filename=\"AIR_Y_Pro_1.0.62_20260808.093340.zip\"",
+      "content_range": "bytes 0-0/3080510231"
+     }
+    }
+   },
+   "published_checksum": null,
+   "integrity": "sha256 + byte size computed on laptop after download; size compared with Google Drive metadata; no maker-published checksum exists for these packages; archive contents listed (names only) for device/version identity; nothing extracted or executed",
+   "manifest_check": null,
+   "files": [
+    {
+     "original_filename": "AIR_Y_Pro_1.0.62_20260808.093340.zip",
+     "release_asset_name": "AIR_Y_Pro_1.0.62_20260808.093340.zip",
+     "source_url": "https://drive.google.com/file/d/18hLXf0oNT49b091v5s8KEI8RABNMwivd/view",
+     "drive_id": "18hLXf0oNT49b091v5s8KEI8RABNMwivd",
+     "size": 3080510231,
+     "sha256": "cd6d5badb911ffb10d39189f2ddf6319cf3dbb70c9aee158900e22abca7413a0",
+     "github_digest": null,
+     "digest_result": "no maker-published checksum; size matches Drive metadata, own sha256 recorded",
+     "download": "already-present",
+     "variant": "full firmware package (single package; no serial variants listed by maker)",
+     "archive_listing": {
+      "entry_count": 78,
+      "top_level_names": [
+       "VIEGO_04_FlatBuild_TurboX_C2130_xx.xx_LA1.2.l.user.20260808.093340"
+      ],
+      "first_entries": [
+       "VIEGO_04_FlatBuild_TurboX_C2130_xx.xx_LA1.2.l.user.20260808.093340",
+       "VIEGO_04_FlatBuild_TurboX_C2130_xx.xx_LA1.2.l.user.20260808.093340\\QSaharaServer",
+       "VIEGO_04_FlatBuild_TurboX_C2130_xx.xx_LA1.2.l.user.20260808.093340\\fh_loader",
+       "VIEGO_04_FlatBuild_TurboX_C2130_xx.xx_LA1.2.l.user.20260808.093340\\ufs",
+       "VIEGO_04_FlatBuild_TurboX_C2130_xx.xx_LA1.2.l.user.20260808.093340\\ufs\\uefi_sec.mbn",
+       "VIEGO_04_FlatBuild_TurboX_C2130_xx.xx_LA1.2.l.user.20260808.093340\\ufs\\rawprogram5.xml",
+       "VIEGO_04_FlatBuild_TurboX_C2130_xx.xx_LA1.2.l.user.20260808.093340\\ufs\\super_1.img",
+       "VIEGO_04_FlatBuild_TurboX_C2130_xx.xx_LA1.2.l.user.20260808.093340\\ufs\\gpt_backup0.bin",
+       "VIEGO_04_FlatBuild_TurboX_C2130_xx.xx_LA1.2.l.user.20260808.093340\\ufs\\patch0.xml",
+       "VIEGO_04_FlatBuild_TurboX_C2130_xx.xx_LA1.2.l.user.20260808.093340\\ufs\\super_2.img",
+       "VIEGO_04_FlatBuild_TurboX_C2130_xx.xx_LA1.2.l.user.20260808.093340\\ufs\\hyp.mbn",
+       "VIEGO_04_FlatBuild_TurboX_C2130_xx.xx_LA1.2.l.user.20260808.093340\\ufs\\prog_firehose_ddr.elf",
+       "VIEGO_04_FlatBuild_TurboX_C2130_xx.xx_LA1.2.l.user.20260808.093340\\ufs\\super_6.img",
+       "VIEGO_04_FlatBuild_TurboX_C2130_xx.xx_LA1.2.l.user.20260808.093340\\ufs\\multi_image.mbn",
+       "VIEGO_04_FlatBuild_TurboX_C2130_xx.xx_LA1.2.l.user.20260808.093340\\ufs\\gpt_main1.bin",
+       "VIEGO_04_FlatBuild_TurboX_C2130_xx.xx_LA1.2.l.user.20260808.093340\\ufs\\qupv3fw.elf",
+       "VIEGO_04_FlatBuild_TurboX_C2130_xx.xx_LA1.2.l.user.20260808.093340\\ufs\\patch4.xml",
+       "VIEGO_04_FlatBuild_TurboX_C2130_xx.xx_LA1.2.l.user.20260808.093340\\ufs\\prog_firehose_lite.elf",
+       "VIEGO_04_FlatBuild_TurboX_C2130_xx.xx_LA1.2.l.user.20260808.093340\\ufs\\rawprogram3.xml",
+       "VIEGO_04_FlatBuild_TurboX_C2130_xx.xx_LA1.2.l.user.20260808.093340\\ufs\\vbmeta_system.img"
+      ]
+     },
+     "split_parts": [
+      {
+       "name": "AIR_Y_Pro_1.0.62_20260808.093340.zip.part001",
+       "size": 1992294400,
+       "sha256": "88dfbd7bf80def734d10c83c95847f60268f711f93427769ae1b80c479e84815"
+      },
+      {
+       "name": "AIR_Y_Pro_1.0.62_20260808.093340.zip.part002",
+       "size": 1088215831,
+       "sha256": "3b1d09105fbbfda6af73a6ff6216062ee676bd78864bd41792dc0bdcc2e7e4e5"
+      }
+     ]
+    }
+   ],
+   "excluded_source_assets": [],
+   "split": {
+    "part_size_bytes": 1992294400,
+    "method": "plain concatenation in part order"
+   },
+   "notes": null,
+   "release_url": "https://github.com/KristopherTadlock/thimsy-firmware/releases/tag/mangmi-air-y-pro/android-1-0-62",
+   "release_id": 503474045,
+   "release_assets": [
+    {
+     "name": "AIR_Y_Pro_1.0.62_20260808.093340.zip.part001",
+     "size": 1992294400,
+     "sha256": "88dfbd7bf80def734d10c83c95847f60268f711f93427769ae1b80c479e84815",
+     "github_digest": "sha256:88dfbd7bf80def734d10c83c95847f60268f711f93427769ae1b80c479e84815"
+    },
+    {
+     "name": "AIR_Y_Pro_1.0.62_20260808.093340.zip.part002",
+     "size": 1088215831,
+     "sha256": "3b1d09105fbbfda6af73a6ff6216062ee676bd78864bd41792dc0bdcc2e7e4e5",
+     "github_digest": "sha256:3b1d09105fbbfda6af73a6ff6216062ee676bd78864bd41792dc0bdcc2e7e4e5"
+    },
+    {
+     "name": "SHA256SUMS.txt",
+     "size": 349,
+     "sha256": "281cdff3680013abbdfd4d7ff0bd81479e5ba3927addbad69df9d754b638faf6",
+     "github_digest": "sha256:281cdff3680013abbdfd4d7ff0bd81479e5ba3927addbad69df9d754b638faf6"
+    },
+    {
+     "name": "provenance.json",
+     "size": 5559,
+     "sha256": "427c0b11a88f3a5b48ff26ec7ee6398bed361c034e5336c0b6ddf02d1c50828b",
+     "github_digest": "sha256:427c0b11a88f3a5b48ff26ec7ee6398bed361c034e5336c0b6ddf02d1c50828b"
+    }
+   ],
+   "primary_sha256": "cd6d5badb911ffb10d39189f2ddf6319cf3dbb70c9aee158900e22abca7413a0"
   }
  ]
 }
