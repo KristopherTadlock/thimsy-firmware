@@ -18149,6 +18149,229 @@
     }
    ],
    "primary_sha256": "c1dd20f45643ddc405533b9bd81fdd2941b75f7ac256b09103622aa786e3fb92"
+  },
+  {
+   "device": "magicx-one-35",
+   "device_name": "MagicX One 35",
+   "devices": [
+    "magicx-one-35"
+   ],
+   "os": "android",
+   "version": "20260110 (0.1 beta)",
+   "version_slug": "20260110-0-1-beta",
+   "release_tag": "magicx-one-35/android-20260110-0-1-beta",
+   "release_title": "MagicX One 35 \u2014 Android 20260110 (0.1 beta)",
+   "source_url": "https://github.com/Magicx-Breeze/One35/releases/tag/Firmware-update-0.1",
+   "source_page": "https://github.com/Magicx-Breeze/One35/releases",
+   "publisher": "maker",
+   "retrieved_date": "2026-12-30",
+   "timezone": "America/Los_Angeles",
+   "latest_verification": {
+    "date": "2026-12-30",
+    "timezone": "America/Los_Angeles",
+    "method": "Magicx-Breeze/One35 release list re-fetched via gh api 2026-12-30 (all releases)",
+    "listing_url": "https://github.com/Magicx-Breeze/One35/releases",
+    "newest_seen": "Firmware-update-0.1 (2026-01-10)",
+    "evidence": "Release list newest-first: 1.022 Dawn 1.02(5) Beta APK 2026-01-27, 1.021 Dawn APK, 1.02 Dawn APK, Firmware-update-0.1 'MagicX One 35 Firmware Update Beta' 2026-01-10 (update.zip 3,422,928 B, sha256 digest df3b094b...), 1.01 Dawn APK. Newer releases are Dawn launcher APKs only; Firmware-update-0.1 remains the newest firmware update. Step update from 20251218 per PR #1 research."
+   },
+   "package_type": "update-only",
+   "source_metadata_recheck_at_download": {
+    "method": "Google Drive download endpoint range request (filename/size from Content-Disposition/Content-Range)",
+    "files": {
+     "update.zip": {
+      "url": "https://github.com/Magicx-Breeze/One35/releases/download/Firmware-update-0.1/update.zip",
+      "expected_size": 3422928,
+      "github_digest": "sha256:df3b094bb84e18d9652599eaace90663659652fcd84e6eb010d9cb1695b481b6"
+     }
+    }
+   },
+   "published_checksum": "GitHub asset sha256 digest df3b094bb84e18d9652599eaace90663659652fcd84e6eb010d9cb1695b481b6",
+   "integrity": "sha256 + byte size computed on laptop after download; size compared with Google Drive metadata; no maker-published checksum exists for these packages; archive contents listed (names only) for device/version identity; nothing extracted or executed",
+   "manifest_check": null,
+   "contents_gate": null,
+   "files": [
+    {
+     "original_filename": "update.zip",
+     "local_filename": "magicx-one-35-20260110-0-1-beta-update.zip",
+     "ota_metadata": {
+      "META-INF/com/android/metadata": "ota-property-files=payload_metadata.bin:3666:185425,payload.bin:3666:3415902,payload_properties.txt:3419626:153,care_map.pb:3162:457,metadata:69:734,metadata.pb:871:1563               \nota-required-cache=0\nota-streaming-property-files=payload.bin:3666:3415902,payload_properties.txt:3419626:153,care_map.pb:3162:457,metadata:69:734,metadata.pb:871:1563                 \nota-type=AB\npost-build=MagicX/MagicX_One_35/MagicX_One_35:12/SP1A.210812.016/mp1V1715:user/release-keys\npost-build-incremental=mp1V1715\npost-sdk-level=31\npost-security-patch-level=2024-12-05\npost-timestamp=1768020932\npre-build=MagicX/MagicX_One_35/MagicX_One_35:12/SP1A.210812.016/mp1V1715:user/release-keys\npre-build-incremental=mp1V1715\npre-device=MagicX_One_35\n",
+      "payload_properties.txt": "FILE_HASH=CqvMA1lNMraHBA5MlK4XaoMTyh6sqUY0p6MfXRntjis=\nFILE_SIZE=3415902\nMETADATA_HASH=9fmu3djx/Pe1JkMdi+CAHJnBDfMyBToBvxzXsyw1RcI=\nMETADATA_SIZE=185158\n",
+      "has_payload_bin": true,
+      "entry_names_sample": [
+       "META-INF/com/android/metadata",
+       "META-INF/com/android/metadata.pb",
+       "apex_info.pb",
+       "care_map.pb",
+       "payload.bin",
+       "payload_properties.txt",
+       "META-INF/com/android/otacert"
+      ]
+     },
+     "release_asset_name": "magicx-one-35-20260110-0-1-beta-update.zip",
+     "source_url": "https://github.com/Magicx-Breeze/One35/releases/tag/Firmware-update-0.1",
+     "drive_id": null,
+     "size": 3422928,
+     "sha256": "df3b094bb84e18d9652599eaace90663659652fcd84e6eb010d9cb1695b481b6",
+     "github_digest": "sha256:df3b094bb84e18d9652599eaace90663659652fcd84e6eb010d9cb1695b481b6",
+     "digest_result": "match",
+     "download": "downloaded",
+     "variant": "UPDATE step 0.1 beta (from 20251218)",
+     "archive_listing": {
+      "entry_count": 7,
+      "top_level_names": [
+       "META-INF",
+       "apex_info.pb",
+       "care_map.pb",
+       "payload.bin",
+       "payload_properties.txt"
+      ],
+      "first_entries": [
+       "META-INF\\com\\android\\metadata",
+       "META-INF\\com\\android\\metadata.pb",
+       "apex_info.pb",
+       "care_map.pb",
+       "payload.bin",
+       "payload_properties.txt",
+       "META-INF\\com\\android\\otacert"
+      ]
+     }
+    }
+   ],
+   "excluded_source_assets": [],
+   "split": null,
+   "notes": "UPDATE-ONLY beta step update (0.1 beta, from 20251218 build per PR #1). Newer Dawn releases are launcher APKs, not firmware.",
+   "release_url": "https://github.com/KristopherTadlock/thimsy-firmware/releases/tag/magicx-one-35/android-20260110-0-1-beta",
+   "release_id": 505017399,
+   "release_assets": [
+    {
+     "name": "magicx-one-35-20260110-0-1-beta-update.zip",
+     "size": 3422928,
+     "sha256": "df3b094bb84e18d9652599eaace90663659652fcd84e6eb010d9cb1695b481b6",
+     "github_digest": "sha256:df3b094bb84e18d9652599eaace90663659652fcd84e6eb010d9cb1695b481b6"
+    },
+    {
+     "name": "SHA256SUMS.txt",
+     "size": 110,
+     "sha256": "1f4293acb971f726e782e5d1a76de5dc09cd9fc2bf831750d8e2bdf21b38bdad",
+     "github_digest": "sha256:1f4293acb971f726e782e5d1a76de5dc09cd9fc2bf831750d8e2bdf21b38bdad"
+    },
+    {
+     "name": "provenance.json",
+     "size": 4854,
+     "sha256": "05f50f0467bedae9c386d6ce76a46154f932270bc2193d75de5145b68bd17a63",
+     "github_digest": "sha256:05f50f0467bedae9c386d6ce76a46154f932270bc2193d75de5145b68bd17a63"
+    }
+   ],
+   "primary_sha256": "df3b094bb84e18d9652599eaace90663659652fcd84e6eb010d9cb1695b481b6"
+  },
+  {
+   "device": "miyoo-a30",
+   "device_name": "Miyoo A30",
+   "devices": [
+    "miyoo-a30"
+   ],
+   "os": "linux",
+   "version": "20240713",
+   "version_slug": "20240713",
+   "release_tag": "miyoo-a30/linux-20240713",
+   "release_title": "Miyoo A30 \u2014 Linux 20240713",
+   "source_url": "https://drive.google.com/file/d/13xynSPzmfukWPcI-GCpm0Zepd9-NH1Bn/view",
+   "source_page": "https://lomiyoo.com/pages/firmware",
+   "publisher": "maker",
+   "retrieved_date": "2026-12-30",
+   "timezone": "America/Los_Angeles",
+   "latest_verification": {
+    "date": "2026-12-30",
+    "timezone": "America/Los_Angeles",
+    "method": "Miyoo firmware page lomiyoo.com/pages/firmware re-fetched 2026-12-30; Drive file resolved (filename/size)",
+    "listing_url": "https://lomiyoo.com/pages/firmware",
+    "newest_seen": "20240713",
+    "evidence": "Page section 'Miyoo A30 Official Firmware' lists 'Firmware 20240713' linking Drive file 13xynSPzmfukWPcI-GCpm0Zepd9-NH1Bn (Miyoo A30 Firmware 20240713.zip, 28,972,315 B). No newer A30 official firmware listed; custom OS options (Spruce/MinUI/Carl) are not maker firmware. UPDATE package per PR #1; required base not stated."
+   },
+   "package_type": "update-only",
+   "source_metadata_recheck_at_download": {
+    "method": "Google Drive download endpoint range request (filename/size from Content-Disposition/Content-Range)",
+    "files": {
+     "13xynSPzmfukWPcI-GCpm0Zepd9-NH1Bn": {
+      "drive_id": "13xynSPzmfukWPcI-GCpm0Zepd9-NH1Bn",
+      "filename": "Miyoo A30 Firmware 20240713.zip",
+      "size": 28972315,
+      "content_type": "application/octet-stream",
+      "last_modified": "Thu, 12 Mar 2026 06:42:02 GMT",
+      "http_status": 206,
+      "content_disposition": "attachment; filename=\"Miyoo A30 Firmware 20240713.zip\"",
+      "content_range": "bytes 0-0/28972315"
+     }
+    }
+   },
+   "published_checksum": null,
+   "integrity": "sha256 + byte size computed on laptop after download; size compared with Google Drive metadata; no maker-published checksum exists for these packages; archive contents listed (names only) for device/version identity; nothing extracted or executed",
+   "manifest_check": null,
+   "contents_gate": null,
+   "files": [
+    {
+     "original_filename": "Miyoo A30 Firmware 20240713.zip",
+     "local_filename": "Miyoo A30 Firmware 20240713.zip",
+     "ota_metadata": {
+      "has_payload_bin": false,
+      "entry_names_sample": [
+       "Miyoo A30 \u56fa\u4ef620240713/miyoo282_fw_20240713/Brush tutorial.txt",
+       "Miyoo A30 \u56fa\u4ef620240713/miyoo282_fw_20240713/miyoo282_fw.img",
+       "Miyoo A30 \u56fa\u4ef620240713/miyoo282_fw_20240713/\u65b0\u5efa\u6587\u672c\u6587\u6863.txt",
+       "Miyoo A30 \u56fa\u4ef620240713/miyoo282_fw_20240713/miyoo282_fw_20240713.zip",
+       "Miyoo A30 \u56fa\u4ef620240713/"
+      ]
+     },
+     "release_asset_name": "Miyoo.A30.Firmware.20240713.zip",
+     "source_url": "https://drive.google.com/file/d/13xynSPzmfukWPcI-GCpm0Zepd9-NH1Bn/view",
+     "drive_id": "13xynSPzmfukWPcI-GCpm0Zepd9-NH1Bn",
+     "size": 28972315,
+     "sha256": "2d08d3481048c25bc098be6e3ff9966dac4e78bfbf52688bd6f6fc97e69d8041",
+     "github_digest": null,
+     "digest_result": "no maker-published checksum; size matches source metadata, own sha256 recorded",
+     "download": "downloaded",
+     "variant": "UPDATE firmware package 20240713 (base not stated)",
+     "archive_listing": {
+      "entry_count": 5,
+      "top_level_names": [
+       "Miyoo A30 __20240713"
+      ],
+      "first_entries": [
+       "Miyoo A30 __20240713\\miyoo282_fw_20240713\\Brush tutorial.txt",
+       "Miyoo A30 __20240713\\miyoo282_fw_20240713\\miyoo282_fw.img",
+       "Miyoo A30 __20240713\\miyoo282_fw_20240713\\______.txt",
+       "Miyoo A30 __20240713\\miyoo282_fw_20240713\\miyoo282_fw_20240713.zip",
+       "Miyoo A30 __20240713"
+      ]
+     }
+    }
+   ],
+   "excluded_source_assets": [],
+   "split": null,
+   "notes": "UPDATE-ONLY maker firmware package 20240713; required base version not stated by maker. Third-party archive.org copy and spruce stock-card copy not included.",
+   "release_url": "https://github.com/KristopherTadlock/thimsy-firmware/releases/tag/miyoo-a30/linux-20240713",
+   "release_id": 505031834,
+   "release_assets": [
+    {
+     "name": "Miyoo.A30.Firmware.20240713.zip",
+     "size": 28972315,
+     "sha256": "2d08d3481048c25bc098be6e3ff9966dac4e78bfbf52688bd6f6fc97e69d8041",
+     "github_digest": "sha256:2d08d3481048c25bc098be6e3ff9966dac4e78bfbf52688bd6f6fc97e69d8041"
+    },
+    {
+     "name": "SHA256SUMS.txt",
+     "size": 99,
+     "sha256": "dbf003b6316c5c7e522b52ee2e21d269d64f47744389295597c8d50820668829",
+     "github_digest": "sha256:dbf003b6316c5c7e522b52ee2e21d269d64f47744389295597c8d50820668829"
+    },
+    {
+     "name": "provenance.json",
+     "size": 4064,
+     "sha256": "1dcc6761f0952a48fd3d86f58a3bf4447f3c14542583fd1822fa6d3900cae8e7",
+     "github_digest": "sha256:1dcc6761f0952a48fd3d86f58a3bf4447f3c14542583fd1822fa6d3900cae8e7"
+    }
+   ],
+   "primary_sha256": "2d08d3481048c25bc098be6e3ff9966dac4e78bfbf52688bd6f6fc97e69d8041"
   }
  ]
 }
