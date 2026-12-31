@@ -17544,6 +17544,611 @@
     }
    ],
    "primary_sha256": "57903d7f70be64ce3ce8f20a1e3770166a724acf55b7e1b62d4caa9e4770b790"
+  },
+  {
+   "device": "konkr-pocket-fit",
+   "device_name": "KONKR Pocket FIT",
+   "devices": [
+    "konkr-pocket-fit"
+   ],
+   "os": "android",
+   "version": "20251226",
+   "version_slug": "20251226",
+   "release_tag": "konkr-pocket-fit/android-20251226",
+   "release_title": "KONKR Pocket FIT \u2014 Android 20251226",
+   "source_url": "https://drive.google.com/drive/folders/1aW26yzBet-497ec_sm9xqXt8WHsiDjNy",
+   "source_page": "https://www.ayaneo.com/support/download",
+   "publisher": "maker",
+   "retrieved_date": "2026-12-30",
+   "timezone": "America/Los_Angeles",
+   "latest_verification": {
+    "date": "2026-12-30",
+    "timezone": "America/Los_Angeles",
+    "method": "AYANEO support-download data endpoint (item-list type_id=38 'KONKR Pocket FIT'; Android Console type_id=3) re-checked in full",
+    "listing_url": "https://www.ayaneo.com/download/download/item-list?type_id=38&page=1",
+    "newest_seen": "20251226 (QFIL flashing 20251226.0651 + OTA 20251226, same build)",
+    "evidence": "Product listing contains exactly two items (totalCount 2), both the 20251226 build: 'KONKR Pocket FIT Flashing package' version 20251226.0651 (Drive folder 1aW26yzBet-497ec_sm9xqXt8WHsiDjNy) and 'KONKR Pocket FIT OTA Package' version 20251226, desc 'Full Flash Package' (Drive folder 1LQY7r3HS6aL8jXn8aY77wjccbxTQTI8F). Same version in two install forms, so both are published in this one release, labelled by install method. QFIL folder listed in full 2026-12-30: FlatBuild_Snapdragon_Premium_High_2023.SPF.1.0_xx.xx_Lanai.LA.1.0.D.user.20251226.0651.zip, AYANEO Pocket S_S2_FIT_ACE_EVO_DMG Flashing Guide.docx, Graph-QFIL Flashing Guide.pdf, qpst.win.2.7_installer_00495.1.zip, Qualcomm_USB_Driver.zip. OTA folder listed in full: AR14_20251226_OTA-user.zip and Pocket FIT OTA local upgrade tutorial.docx. Re-checked 2026-12-30 (batch 7 resume): endpoint type_id=38 still lists exactly the same two items (totalCount 2) \u2014 Flashing 20251226.0651 folder 1aW26yzBet-497ec_sm9xqXt8WHsiDjNy and OTA 20251226 folder 1LQY7r3HS6aL8jXn8aY77wjccbxTQTI8F. No newer build. Batch 6 state: OTA zip complete/verified on laptop (3,758,284,810 B, sha256 51f6686aede59e7bc9dc3044d3842604212c1cb63fc3fb900199267c93d658b2); QFIL .part 3,137,339,392/4,366,562,567 B preserved; companions pending. Batch 11 re-check 2026-12-30: AYANEO endpoint type_id=38 still exactly two items, Flashing 20251226.0651 + OTA 20251226, same Drive folders. No newer build."
+   },
+   "source_metadata_recheck_at_download": {
+    "method": "Google Drive download endpoint range request (filename/size from Content-Disposition/Content-Range)",
+    "files": {
+     "18hNr9QdiZntswRMvOXiT3Yua051PLcap": {
+      "drive_id": "18hNr9QdiZntswRMvOXiT3Yua051PLcap",
+      "filename": "AR14_20251226_OTA-user.zip",
+      "size": 3758284810,
+      "content_type": "application/octet-stream",
+      "last_modified": "Fri, 23 Jan 2026 10:44:29 GMT",
+      "http_status": 206,
+      "content_disposition": "attachment; filename=\"AR14_20251226_OTA-user.zip\"",
+      "content_range": "bytes 0-0/3758284810"
+     },
+     "1OIoiVxBbAI8AFqJoqoiF2D_iZnCPz2Kb": {
+      "drive_id": "1OIoiVxBbAI8AFqJoqoiF2D_iZnCPz2Kb",
+      "filename": "FlatBuild_Snapdragon_Premium_High_2023.SPF.1.0_xx.xx_Lanai.LA.1.0.D.user.20251226.0651.zip",
+      "size": 4366562567,
+      "content_type": "application/octet-stream",
+      "last_modified": "Fri, 23 Jan 2026 06:59:33 GMT",
+      "http_status": 206,
+      "content_disposition": "attachment; filename=\"FlatBuild_Snapdragon_Premium_High_2023.SPF.1.0_xx.xx_Lanai.LA.1.0.D.user.20251226.0651.zip\"",
+      "content_range": "bytes 0-0/4366562567"
+     },
+     "1MOqMLyASPzcWWIPIWCHj_u-TCE-NGxlJ": {
+      "drive_id": "1MOqMLyASPzcWWIPIWCHj_u-TCE-NGxlJ",
+      "filename": "Pocket FIT OTA local upgrade tutorial.docx",
+      "size": 484095,
+      "content_type": "application/octet-stream",
+      "last_modified": "Fri, 23 Jan 2026 13:56:55 GMT",
+      "http_status": 206,
+      "content_disposition": "attachment; filename=\"Pocket FIT OTA local upgrade tutorial.docx\"",
+      "content_range": "bytes 0-0/484095"
+     },
+     "138nv9a5BaCOU6CGYQMnfmfVt4VIUJO5P": {
+      "drive_id": "138nv9a5BaCOU6CGYQMnfmfVt4VIUJO5P",
+      "filename": "AYANEO Pocket S_S2_FIT_ACE_EVO_DMG Flashing Guide.docx",
+      "size": 4536965,
+      "content_type": "application/octet-stream",
+      "last_modified": "Fri, 23 Jan 2026 14:06:17 GMT",
+      "http_status": 206,
+      "content_disposition": "attachment; filename=\"AYANEO Pocket S_S2_FIT_ACE_EVO_DMG Flashing Guide.docx\"",
+      "content_range": "bytes 0-0/4536965"
+     },
+     "1ojEULB3zhiLQ2uUHgyjENPLo3Oz8TvKX": {
+      "drive_id": "1ojEULB3zhiLQ2uUHgyjENPLo3Oz8TvKX",
+      "filename": "Graph-QFIL Flashing Guide.pdf",
+      "size": 568565,
+      "content_type": "application/octet-stream",
+      "last_modified": "Fri, 23 Jan 2026 10:51:45 GMT",
+      "http_status": 206,
+      "content_disposition": "attachment; filename=\"Graph-QFIL Flashing Guide.pdf\"",
+      "content_range": "bytes 0-0/568565"
+     },
+     "1hwojh0QWLxKq0zDoxPy563z3MFiDX0eE": {
+      "drive_id": "1hwojh0QWLxKq0zDoxPy563z3MFiDX0eE",
+      "filename": "qpst.win.2.7_installer_00495.1.zip",
+      "size": 42025387,
+      "content_type": "application/octet-stream",
+      "last_modified": "Fri, 23 Jan 2026 10:51:49 GMT",
+      "http_status": 206,
+      "content_disposition": "attachment; filename=\"qpst.win.2.7_installer_00495.1.zip\"",
+      "content_range": "bytes 0-0/42025387"
+     },
+     "1nh0gQDsUW9OnEvZWzY1NHvbxSGSD3Afi": {
+      "drive_id": "1nh0gQDsUW9OnEvZWzY1NHvbxSGSD3Afi",
+      "filename": "Qualcomm_USB_Driver.zip",
+      "size": 16561705,
+      "content_type": "application/octet-stream",
+      "last_modified": "Fri, 23 Jan 2026 10:51:52 GMT",
+      "http_status": 206,
+      "content_disposition": "attachment; filename=\"Qualcomm_USB_Driver.zip\"",
+      "content_range": "bytes 0-0/16561705"
+     }
+    }
+   },
+   "published_checksum": null,
+   "integrity": "sha256 + byte size computed on laptop after download; size compared with Google Drive metadata; no maker-published checksum exists for these packages; archive contents listed (names only) for device/version identity; nothing extracted or executed",
+   "manifest_check": null,
+   "contents_gate": null,
+   "files": [
+    {
+     "original_filename": "AR14_20251226_OTA-user.zip",
+     "release_asset_name": "AR14_20251226_OTA-user.zip",
+     "source_url": "https://drive.google.com/file/d/18hNr9QdiZntswRMvOXiT3Yua051PLcap/view",
+     "drive_id": "18hNr9QdiZntswRMvOXiT3Yua051PLcap",
+     "size": 3758284810,
+     "sha256": "51f6686aede59e7bc9dc3044d3842604212c1cb63fc3fb900199267c93d658b2",
+     "github_digest": null,
+     "digest_result": "no maker-published checksum; size matches Drive metadata, own sha256 recorded",
+     "download": "already-present",
+     "variant": "complete local-update (OTA) package 20251226; do not unzip",
+     "archive_listing": {
+      "entry_count": 7,
+      "top_level_names": [
+       "META-INF",
+       "apex_info.pb",
+       "care_map.pb",
+       "payload.bin",
+       "payload_properties.txt"
+      ],
+      "first_entries": [
+       "META-INF\\com\\android\\metadata",
+       "META-INF\\com\\android\\metadata.pb",
+       "apex_info.pb",
+       "care_map.pb",
+       "payload.bin",
+       "payload_properties.txt",
+       "META-INF\\com\\android\\otacert"
+      ]
+     },
+     "split_parts": [
+      {
+       "name": "AR14_20251226_OTA-user.zip.part001",
+       "size": 1992294400,
+       "sha256": "249c19a0d3a412b7b74bcde0b573d9ebaffb2597792d888b635241af926eb639"
+      },
+      {
+       "name": "AR14_20251226_OTA-user.zip.part002",
+       "size": 1765990410,
+       "sha256": "382d8569292df2e8fe191a999b5ba6e56b6c40987bcd7f6fcd5695b1476dcc83"
+      }
+     ]
+    },
+    {
+     "original_filename": "FlatBuild_Snapdragon_Premium_High_2023.SPF.1.0_xx.xx_Lanai.LA.1.0.D.user.20251226.0651.zip",
+     "release_asset_name": "FlatBuild_Snapdragon_Premium_High_2023.SPF.1.0_xx.xx_Lanai.LA.1.0.D.user.20251226.0651.zip",
+     "source_url": "https://drive.google.com/file/d/1OIoiVxBbAI8AFqJoqoiF2D_iZnCPz2Kb/view",
+     "drive_id": "1OIoiVxBbAI8AFqJoqoiF2D_iZnCPz2Kb",
+     "size": 4366562567,
+     "sha256": "9f1ac43e88ccbb3114e75eab0b507658a8f5b54654f25f907f38a5f725072111",
+     "github_digest": null,
+     "digest_result": "no maker-published checksum; size matches Drive metadata, own sha256 recorded",
+     "download": "downloaded-range",
+     "variant": "QFIL rescue/flashing firmware 20251226.0651 - WIPES device",
+     "archive_listing": {
+      "entry_count": 106,
+      "top_level_names": [
+       "FlatBuild_Snapdragon_Premium_High_2023.SPF.1.0_xx.xx_Lanai.LA.1.0.D.user.20251226.0651"
+      ],
+      "first_entries": [
+       "FlatBuild_Snapdragon_Premium_High_2023.SPF.1.0_xx.xx_Lanai.LA.1.0.D.user.20251226.0651",
+       "FlatBuild_Snapdragon_Premium_High_2023.SPF.1.0_xx.xx_Lanai.LA.1.0.D.user.20251226.0651\\QSaharaServer",
+       "FlatBuild_Snapdragon_Premium_High_2023.SPF.1.0_xx.xx_Lanai.LA.1.0.D.user.20251226.0651\\ufs",
+       "FlatBuild_Snapdragon_Premium_High_2023.SPF.1.0_xx.xx_Lanai.LA.1.0.D.user.20251226.0651\\ufs\\super_3.img",
+       "FlatBuild_Snapdragon_Premium_High_2023.SPF.1.0_xx.xx_Lanai.LA.1.0.D.user.20251226.0651\\ufs\\patch5.xml",
+       "FlatBuild_Snapdragon_Premium_High_2023.SPF.1.0_xx.xx_Lanai.LA.1.0.D.user.20251226.0651\\ufs\\vbmeta_system.img",
+       "FlatBuild_Snapdragon_Premium_High_2023.SPF.1.0_xx.xx_Lanai.LA.1.0.D.user.20251226.0651\\ufs\\userdata_7.img",
+       "FlatBuild_Snapdragon_Premium_High_2023.SPF.1.0_xx.xx_Lanai.LA.1.0.D.user.20251226.0651\\ufs\\userdata_3.img",
+       "FlatBuild_Snapdragon_Premium_High_2023.SPF.1.0_xx.xx_Lanai.LA.1.0.D.user.20251226.0651\\ufs\\dtbo.img",
+       "FlatBuild_Snapdragon_Premium_High_2023.SPF.1.0_xx.xx_Lanai.LA.1.0.D.user.20251226.0651\\ufs\\vm-bootsys_2.img",
+       "FlatBuild_Snapdragon_Premium_High_2023.SPF.1.0_xx.xx_Lanai.LA.1.0.D.user.20251226.0651\\ufs\\abl.elf",
+       "FlatBuild_Snapdragon_Premium_High_2023.SPF.1.0_xx.xx_Lanai.LA.1.0.D.user.20251226.0651\\ufs\\gpt_backup5.bin",
+       "FlatBuild_Snapdragon_Premium_High_2023.SPF.1.0_xx.xx_Lanai.LA.1.0.D.user.20251226.0651\\ufs\\super_5.img",
+       "FlatBuild_Snapdragon_Premium_High_2023.SPF.1.0_xx.xx_Lanai.LA.1.0.D.user.20251226.0651\\ufs\\vm-bootsys_4.img",
+       "FlatBuild_Snapdragon_Premium_High_2023.SPF.1.0_xx.xx_Lanai.LA.1.0.D.user.20251226.0651\\ufs\\XblRamdump.elf",
+       "FlatBuild_Snapdragon_Premium_High_2023.SPF.1.0_xx.xx_Lanai.LA.1.0.D.user.20251226.0651\\ufs\\pvmfw.img",
+       "FlatBuild_Snapdragon_Premium_High_2023.SPF.1.0_xx.xx_Lanai.LA.1.0.D.user.20251226.0651\\ufs\\vm-bootsys_3.img",
+       "FlatBuild_Snapdragon_Premium_High_2023.SPF.1.0_xx.xx_Lanai.LA.1.0.D.user.20251226.0651\\ufs\\tz.mbn",
+       "FlatBuild_Snapdragon_Premium_High_2023.SPF.1.0_xx.xx_Lanai.LA.1.0.D.user.20251226.0651\\ufs\\gpt_main5.bin",
+       "FlatBuild_Snapdragon_Premium_High_2023.SPF.1.0_xx.xx_Lanai.LA.1.0.D.user.20251226.0651\\ufs\\vm-bootsys_6.img"
+      ]
+     },
+     "split_parts": [
+      {
+       "name": "FlatBuild_Snapdragon_Premium_High_2023.SPF.1.0_xx.xx_Lanai.LA.1.0.D.user.20251226.0651.zip.part001",
+       "size": 1992294400,
+       "sha256": "0a0e84a8949eafc69a486d9f827731c9d9696154ff3c2a7326bbdb511db3f6c3"
+      },
+      {
+       "name": "FlatBuild_Snapdragon_Premium_High_2023.SPF.1.0_xx.xx_Lanai.LA.1.0.D.user.20251226.0651.zip.part002",
+       "size": 1992294400,
+       "sha256": "59091753b20b08580e5099bffcc639ce0165d2c8b6e32cfc7f58a95de1c8c6c1"
+      },
+      {
+       "name": "FlatBuild_Snapdragon_Premium_High_2023.SPF.1.0_xx.xx_Lanai.LA.1.0.D.user.20251226.0651.zip.part003",
+       "size": 381973767,
+       "sha256": "59ca661ca053feb07a0e7c8419d2971bfe59e40152506c03aada4dff078a99f9"
+      }
+     ]
+    },
+    {
+     "original_filename": "Pocket FIT OTA local upgrade tutorial.docx",
+     "release_asset_name": "Pocket.FIT.OTA.local.upgrade.tutorial.docx",
+     "source_url": "https://drive.google.com/file/d/1MOqMLyASPzcWWIPIWCHj_u-TCE-NGxlJ/view",
+     "drive_id": "1MOqMLyASPzcWWIPIWCHj_u-TCE-NGxlJ",
+     "size": 484095,
+     "sha256": "e0f9640b893daae5a8b9e384cb55a09861f7b7764833b5ed41434b5e44c8d3eb",
+     "github_digest": null,
+     "digest_result": "no maker-published checksum; size matches Drive metadata, own sha256 recorded",
+     "download": "downloaded",
+     "variant": "companion OTA local-upgrade tutorial from maker OTA folder (not firmware)",
+     "archive_listing": null
+    },
+    {
+     "original_filename": "AYANEO Pocket S_S2_FIT_ACE_EVO_DMG Flashing Guide.docx",
+     "release_asset_name": "AYANEO.Pocket.S_S2_FIT_ACE_EVO_DMG.Flashing.Guide.docx",
+     "source_url": "https://drive.google.com/file/d/138nv9a5BaCOU6CGYQMnfmfVt4VIUJO5P/view",
+     "drive_id": "138nv9a5BaCOU6CGYQMnfmfVt4VIUJO5P",
+     "size": 4536965,
+     "sha256": "e607ccfdb03671459e020822363995e3be5a8536cb5e00124348da8d77433e1d",
+     "github_digest": null,
+     "digest_result": "no maker-published checksum; size matches Drive metadata, own sha256 recorded",
+     "download": "downloaded",
+     "variant": "companion flashing guide from maker QFIL folder (not firmware)",
+     "archive_listing": null
+    },
+    {
+     "original_filename": "Graph-QFIL Flashing Guide.pdf",
+     "release_asset_name": "Graph-QFIL.Flashing.Guide.pdf",
+     "source_url": "https://drive.google.com/file/d/1ojEULB3zhiLQ2uUHgyjENPLo3Oz8TvKX/view",
+     "drive_id": "1ojEULB3zhiLQ2uUHgyjENPLo3Oz8TvKX",
+     "size": 568565,
+     "sha256": "f8e234efc22d6f685c47d26331b16aa5280ebc4cabce11b207f49b1dfeea9b73",
+     "github_digest": null,
+     "digest_result": "no maker-published checksum; size matches Drive metadata, own sha256 recorded",
+     "download": "downloaded",
+     "variant": "companion Graph-QFIL flashing guide from maker QFIL folder (not firmware)",
+     "archive_listing": null
+    },
+    {
+     "original_filename": "qpst.win.2.7_installer_00495.1.zip",
+     "release_asset_name": "qpst.win.2.7_installer_00495.1.zip",
+     "source_url": "https://drive.google.com/file/d/1hwojh0QWLxKq0zDoxPy563z3MFiDX0eE/view",
+     "drive_id": "1hwojh0QWLxKq0zDoxPy563z3MFiDX0eE",
+     "size": 42025387,
+     "sha256": "ab87120b2dfbe0382f49f8b46979a3cc17bdf3dd9757a76a39a7f91cfe8773d9",
+     "github_digest": null,
+     "digest_result": "no maker-published checksum; size matches Drive metadata, own sha256 recorded",
+     "download": "downloaded",
+     "variant": "companion QPST/QFIL tool installer from maker QFIL folder (not firmware)",
+     "archive_listing": {
+      "entry_count": 4,
+      "top_level_names": [
+       "BuildProducts.txt",
+       "QPST.2.7.495.1.exe",
+       "QPST_MergeModule.msm",
+       "QpstServer.png"
+      ],
+      "first_entries": [
+       "BuildProducts.txt",
+       "QPST.2.7.495.1.exe",
+       "QPST_MergeModule.msm",
+       "QpstServer.png"
+      ]
+     }
+    },
+    {
+     "original_filename": "Qualcomm_USB_Driver.zip",
+     "release_asset_name": "Qualcomm_USB_Driver.zip",
+     "source_url": "https://drive.google.com/file/d/1nh0gQDsUW9OnEvZWzY1NHvbxSGSD3Afi/view",
+     "drive_id": "1nh0gQDsUW9OnEvZWzY1NHvbxSGSD3Afi",
+     "size": 16561705,
+     "sha256": "cc4a94b42839d78c07f99f93ab1d2255c5e1524122903c96f7dc3f3021cf044e",
+     "github_digest": null,
+     "digest_result": "no maker-published checksum; size matches Drive metadata, own sha256 recorded",
+     "download": "downloaded",
+     "variant": "companion Qualcomm USB driver from maker QFIL folder (not firmware)",
+     "archive_listing": {
+      "entry_count": 25,
+      "top_level_names": [
+       "Qualcomm_USB_Driver"
+      ],
+      "first_entries": [
+       "Qualcomm_USB_Driver",
+       "Qualcomm_USB_Driver\\_____64_win8",
+       "Qualcomm_USB_Driver\\_____64_win8\\adb",
+       "Qualcomm_USB_Driver\\_____64_win8\\adb\\adb.exe",
+       "Qualcomm_USB_Driver\\_____64_win8\\adb\\AdbWinApi.dll",
+       "Qualcomm_USB_Driver\\_____64_win8\\adb\\AdbWinUsbApi.dll",
+       "Qualcomm_USB_Driver\\_____64_win8\\adb\\fastboot.exe",
+       "Qualcomm_USB_Driver\\_____64_win8\\adb\\shell.bat",
+       "Qualcomm_USB_Driver\\_____64_win8\\Setup.exe",
+       "Qualcomm_USB_Driver\\_____64_win8\\usb_driver",
+       "Qualcomm_USB_Driver\\_____64_win8\\usb_driver\\amd64",
+       "Qualcomm_USB_Driver\\_____64_win8\\usb_driver\\amd64\\androidusb.sys",
+       "Qualcomm_USB_Driver\\_____64_win8\\usb_driver\\amd64\\androidusba64.cat",
+       "Qualcomm_USB_Driver\\_____64_win8\\usb_driver\\amd64\\android_usb.inf",
+       "Qualcomm_USB_Driver\\_____64_win8\\usb_driver\\amd64\\android_usb.inf.bak",
+       "Qualcomm_USB_Driver\\_____64_win8\\usb_driver\\amd64\\WdfCoInstaller01005.dll",
+       "Qualcomm_USB_Driver\\_____64_win8\\usb_driver\\fastboot",
+       "Qualcomm_USB_Driver\\_____64_win8\\usb_driver\\fastboot\\androidusb.sys",
+       "Qualcomm_USB_Driver\\_____64_win8\\usb_driver\\fastboot\\android_usb.inf",
+       "Qualcomm_USB_Driver\\_____64_win8\\usb_driver\\fastboot\\WdfCoInstaller01005.dll"
+      ]
+     }
+    }
+   ],
+   "excluded_source_assets": [],
+   "split": {
+    "part_size_bytes": 1992294400,
+    "method": "plain concatenation in part order"
+   },
+   "notes": "Same 20251226 build in two install forms: (1) complete local-update OTA package AR14_20251226_OTA-user.zip (do not unzip) with tutorial; (2) Qualcomm QFIL rescue/flashing package FlatBuild...20251226.0651.zip - flashing WIPES the device - with QPST tool, Qualcomm USB driver, and flashing guides. Prefer the OTA form unless rescuing a device that cannot update.",
+   "release_url": "https://github.com/KristopherTadlock/thimsy-firmware/releases/tag/konkr-pocket-fit/android-20251226",
+   "release_id": 504798613,
+   "release_assets": [
+    {
+     "browser_download_url": "https://github.com/KristopherTadlock/thimsy-firmware/releases/download/konkr-pocket-fit/android-20251226/AR14_20251226_OTA-user.zip.part001",
+     "digest": "sha256:249c19a0d3a412b7b74bcde0b573d9ebaffb2597792d888b635241af926eb639",
+     "name": "AR14_20251226_OTA-user.zip.part001",
+     "size": 1992294400
+    },
+    {
+     "browser_download_url": "https://github.com/KristopherTadlock/thimsy-firmware/releases/download/konkr-pocket-fit/android-20251226/AR14_20251226_OTA-user.zip.part002",
+     "digest": "sha256:382d8569292df2e8fe191a999b5ba6e56b6c40987bcd7f6fcd5695b1476dcc83",
+     "name": "AR14_20251226_OTA-user.zip.part002",
+     "size": 1765990410
+    },
+    {
+     "browser_download_url": "https://github.com/KristopherTadlock/thimsy-firmware/releases/download/konkr-pocket-fit/android-20251226/AYANEO.Pocket.S_S2_FIT_ACE_EVO_DMG.Flashing.Guide.docx",
+     "digest": "sha256:e607ccfdb03671459e020822363995e3be5a8536cb5e00124348da8d77433e1d",
+     "name": "AYANEO.Pocket.S_S2_FIT_ACE_EVO_DMG.Flashing.Guide.docx",
+     "size": 4536965
+    },
+    {
+     "browser_download_url": "https://github.com/KristopherTadlock/thimsy-firmware/releases/download/konkr-pocket-fit/android-20251226/FlatBuild_Snapdragon_Premium_High_2023.SPF.1.0_xx.xx_Lanai.LA.1.0.D.user.20251226.0651.zip.part001",
+     "digest": "sha256:0a0e84a8949eafc69a486d9f827731c9d9696154ff3c2a7326bbdb511db3f6c3",
+     "name": "FlatBuild_Snapdragon_Premium_High_2023.SPF.1.0_xx.xx_Lanai.LA.1.0.D.user.20251226.0651.zip.part001",
+     "size": 1992294400
+    },
+    {
+     "browser_download_url": "https://github.com/KristopherTadlock/thimsy-firmware/releases/download/konkr-pocket-fit/android-20251226/FlatBuild_Snapdragon_Premium_High_2023.SPF.1.0_xx.xx_Lanai.LA.1.0.D.user.20251226.0651.zip.part002",
+     "digest": "sha256:59091753b20b08580e5099bffcc639ce0165d2c8b6e32cfc7f58a95de1c8c6c1",
+     "name": "FlatBuild_Snapdragon_Premium_High_2023.SPF.1.0_xx.xx_Lanai.LA.1.0.D.user.20251226.0651.zip.part002",
+     "size": 1992294400
+    },
+    {
+     "browser_download_url": "https://github.com/KristopherTadlock/thimsy-firmware/releases/download/konkr-pocket-fit/android-20251226/FlatBuild_Snapdragon_Premium_High_2023.SPF.1.0_xx.xx_Lanai.LA.1.0.D.user.20251226.0651.zip.part003",
+     "digest": "sha256:59ca661ca053feb07a0e7c8419d2971bfe59e40152506c03aada4dff078a99f9",
+     "name": "FlatBuild_Snapdragon_Premium_High_2023.SPF.1.0_xx.xx_Lanai.LA.1.0.D.user.20251226.0651.zip.part003",
+     "size": 381973767
+    },
+    {
+     "browser_download_url": "https://github.com/KristopherTadlock/thimsy-firmware/releases/download/konkr-pocket-fit/android-20251226/Graph-QFIL.Flashing.Guide.pdf",
+     "digest": "sha256:f8e234efc22d6f685c47d26331b16aa5280ebc4cabce11b207f49b1dfeea9b73",
+     "name": "Graph-QFIL.Flashing.Guide.pdf",
+     "size": 568565
+    },
+    {
+     "browser_download_url": "https://github.com/KristopherTadlock/thimsy-firmware/releases/download/konkr-pocket-fit/android-20251226/Pocket.FIT.OTA.local.upgrade.tutorial.docx",
+     "digest": "sha256:e0f9640b893daae5a8b9e384cb55a09861f7b7764833b5ed41434b5e44c8d3eb",
+     "name": "Pocket.FIT.OTA.local.upgrade.tutorial.docx",
+     "size": 484095
+    },
+    {
+     "browser_download_url": "https://github.com/KristopherTadlock/thimsy-firmware/releases/download/konkr-pocket-fit/android-20251226/provenance.json",
+     "digest": "sha256:9e82efb876100f17ac1c9cf44757ef27095efa9664263c937d90816f59c8a2ff",
+     "name": "provenance.json",
+     "size": 17291
+    },
+    {
+     "browser_download_url": "https://github.com/KristopherTadlock/thimsy-firmware/releases/download/konkr-pocket-fit/android-20251226/qpst.win.2.7_installer_00495.1.zip",
+     "digest": "sha256:ab87120b2dfbe0382f49f8b46979a3cc17bdf3dd9757a76a39a7f91cfe8773d9",
+     "name": "qpst.win.2.7_installer_00495.1.zip",
+     "size": 42025387
+    },
+    {
+     "browser_download_url": "https://github.com/KristopherTadlock/thimsy-firmware/releases/download/konkr-pocket-fit/android-20251226/Qualcomm_USB_Driver.zip",
+     "digest": "sha256:cc4a94b42839d78c07f99f93ab1d2255c5e1524122903c96f7dc3f3021cf044e",
+     "name": "Qualcomm_USB_Driver.zip",
+     "size": 16561705
+    },
+    {
+     "browser_download_url": "https://github.com/KristopherTadlock/thimsy-firmware/releases/download/konkr-pocket-fit/android-20251226/SHA256SUMS.txt",
+     "digest": "sha256:5fa9462aaa01be78140b40811b3231d2840d86d27aeddbc7e45ede977846fbcd",
+     "name": "SHA256SUMS.txt",
+     "size": 1518
+    }
+   ],
+   "primary_sha256": "51f6686aede59e7bc9dc3044d3842604212c1cb63fc3fb900199267c93d658b2"
+  },
+  {
+   "device": "ayaneo-pocket-s2",
+   "device_name": "AYANEO Pocket S2 / S2 Pro",
+   "devices": [
+    "ayaneo-pocket-s2"
+   ],
+   "os": "android",
+   "version": "20250829.1303",
+   "version_slug": "20250829-1303",
+   "release_tag": "ayaneo-pocket-s2/android-20250829-1303",
+   "release_title": "AYANEO Pocket S2 / S2 Pro \u2014 Android 20250829.1303",
+   "source_url": "https://drive.google.com/file/d/17baiGM0yKhmKpaEfE9DAmBjA7cuPfomZ",
+   "source_page": "https://www.ayaneo.com/support/download",
+   "publisher": "maker",
+   "retrieved_date": "2026-12-30",
+   "timezone": "America/Los_Angeles",
+   "latest_verification": {
+    "date": "2026-12-30",
+    "timezone": "America/Los_Angeles",
+    "method": "AYANEO support-download data endpoint (item-list type_id=32 'AYANEO Pocket S2'; Android Console type_id=3) re-checked in full",
+    "listing_url": "https://www.ayaneo.com/download/download/item-list?type_id=32&page=1",
+    "newest_seen": "20250829.1303 (Flashing/QFIL + OTA complete local-update, same build)",
+    "evidence": "Product listing contains exactly three items (totalCount 3): 'AYANEO Pocket S2 Flashing package' v20250829.1303 (Drive 17baiGM0yKhmKpaEfE9DAmBjA7cuPfomZ, Qualcomm QFIL rescue, wipes device), 'AYANEO Pocket S2 OTA Package' 20250829.1303 desc 'Full Flash Package' (Drive 1-PbSI8SqY-u-lqywaxEiyzB_4S0llJOj, complete local-update), and older 'AYANEO Pocket S2 OTA Package and Tutorial' v20250612.0115 (Drive 1Rlbh-XeQCnrGxXP1U0dIXgeYvObcAeNt). Same newest build in two install forms, so both are published in one release labelled by install method. The older 20250612.0115 package is excluded and documented (device-list research notes its filename is that of a rescue package despite the OTA title). No separate guide/tool item is listed for this device. Batch 11 re-check 2026-12-30: AYANEO endpoint type_id=32 still exactly three items; newest both forms 20250829.1303, same Drive files; 20250612.0115 older. No newer build."
+   },
+   "source_metadata_recheck_at_download": {
+    "method": "Google Drive download endpoint range request (filename/size from Content-Disposition/Content-Range)",
+    "files": {
+     "1-PbSI8SqY-u-lqywaxEiyzB_4S0llJOj": {
+      "drive_id": "1-PbSI8SqY-u-lqywaxEiyzB_4S0llJOj",
+      "filename": null,
+      "size": 2040,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "http_status": 200,
+      "content_disposition": "",
+      "content_range": "",
+      "quota_at_resolve": true
+     },
+     "17baiGM0yKhmKpaEfE9DAmBjA7cuPfomZ": {
+      "drive_id": "17baiGM0yKhmKpaEfE9DAmBjA7cuPfomZ",
+      "filename": "FlatBuild_Snapdragon_Premium_High_2023.SPF.1.0_xx.xx_Lanai.LA.1.0.D.user.20250829.1303.zip",
+      "size": 4191599260,
+      "content_type": "application/octet-stream",
+      "last_modified": "Mon, 01 Sep 2025 09:34:21 GMT",
+      "http_status": 206,
+      "content_disposition": "attachment; filename=\"FlatBuild_Snapdragon_Premium_High_2023.SPF.1.0_xx.xx_Lanai.LA.1.0.D.user.20250829.1303.zip\"",
+      "content_range": "bytes 0-0/4191599260"
+     }
+    }
+   },
+   "published_checksum": null,
+   "integrity": "sha256 + byte size computed on laptop after download; size compared with Google Drive metadata; no maker-published checksum exists for these packages; archive contents listed (names only) for device/version identity; nothing extracted or executed",
+   "manifest_check": null,
+   "contents_gate": null,
+   "files": [
+    {
+     "original_filename": "01.00_20250829_private_user-user.zip",
+     "release_asset_name": "01.00_20250829_private_user-user.zip",
+     "source_url": "https://drive.google.com/file/d/1-PbSI8SqY-u-lqywaxEiyzB_4S0llJOj/view",
+     "drive_id": "1-PbSI8SqY-u-lqywaxEiyzB_4S0llJOj",
+     "size": 3591062834,
+     "sha256": "c1dd20f45643ddc405533b9bd81fdd2941b75f7ac256b09103622aa786e3fb92",
+     "github_digest": null,
+     "digest_result": "no maker-published checksum; size matches Drive metadata, own sha256 recorded",
+     "download": "downloaded-range",
+     "variant": "complete local-update (OTA) package 20250829.1303; do not unzip",
+     "archive_listing": {
+      "entry_count": 7,
+      "top_level_names": [
+       "META-INF",
+       "apex_info.pb",
+       "care_map.pb",
+       "payload.bin",
+       "payload_properties.txt"
+      ],
+      "first_entries": [
+       "META-INF\\com\\android\\metadata",
+       "META-INF\\com\\android\\metadata.pb",
+       "apex_info.pb",
+       "care_map.pb",
+       "payload.bin",
+       "payload_properties.txt",
+       "META-INF\\com\\android\\otacert"
+      ]
+     },
+     "split_parts": [
+      {
+       "name": "01.00_20250829_private_user-user.zip.part001",
+       "size": 1992294400,
+       "sha256": "a34d55852ef8e959f8b75412844862eae5c4c13d32eabe1a98d0b884b8d6043c"
+      },
+      {
+       "name": "01.00_20250829_private_user-user.zip.part002",
+       "size": 1598768434,
+       "sha256": "7eb9298e538260f7da7f3221a67cae46a54970c2b55ce3629b8b6a1175190e4b"
+      }
+     ]
+    },
+    {
+     "original_filename": "FlatBuild_Snapdragon_Premium_High_2023.SPF.1.0_xx.xx_Lanai.LA.1.0.D.user.20250829.1303.zip",
+     "release_asset_name": "FlatBuild_Snapdragon_Premium_High_2023.SPF.1.0_xx.xx_Lanai.LA.1.0.D.user.20250829.1303.zip",
+     "source_url": "https://drive.google.com/file/d/17baiGM0yKhmKpaEfE9DAmBjA7cuPfomZ/view",
+     "drive_id": "17baiGM0yKhmKpaEfE9DAmBjA7cuPfomZ",
+     "size": 4191599260,
+     "sha256": "7db24652d9c2c835e8e11d205d7eb70a074e3b70ad8ab6b8cf50cb8713b26798",
+     "github_digest": null,
+     "digest_result": "no maker-published checksum; size matches Drive metadata, own sha256 recorded",
+     "download": "downloaded",
+     "variant": "QFIL rescue/flashing firmware 20250829.1303 - WIPES device",
+     "archive_listing": {
+      "entry_count": 102,
+      "top_level_names": [
+       "FlatBuild_Snapdragon_Premium_High_2023.SPF.1.0_xx.xx_Lanai.LA.1.0.D.user.20250829.1303"
+      ],
+      "first_entries": [
+       "FlatBuild_Snapdragon_Premium_High_2023.SPF.1.0_xx.xx_Lanai.LA.1.0.D.user.20250829.1303",
+       "FlatBuild_Snapdragon_Premium_High_2023.SPF.1.0_xx.xx_Lanai.LA.1.0.D.user.20250829.1303\\QSaharaServer",
+       "FlatBuild_Snapdragon_Premium_High_2023.SPF.1.0_xx.xx_Lanai.LA.1.0.D.user.20250829.1303\\ufs",
+       "FlatBuild_Snapdragon_Premium_High_2023.SPF.1.0_xx.xx_Lanai.LA.1.0.D.user.20250829.1303\\ufs\\super_3.img",
+       "FlatBuild_Snapdragon_Premium_High_2023.SPF.1.0_xx.xx_Lanai.LA.1.0.D.user.20250829.1303\\ufs\\patch5.xml",
+       "FlatBuild_Snapdragon_Premium_High_2023.SPF.1.0_xx.xx_Lanai.LA.1.0.D.user.20250829.1303\\ufs\\vbmeta_system.img",
+       "FlatBuild_Snapdragon_Premium_High_2023.SPF.1.0_xx.xx_Lanai.LA.1.0.D.user.20250829.1303\\ufs\\userdata_7.img",
+       "FlatBuild_Snapdragon_Premium_High_2023.SPF.1.0_xx.xx_Lanai.LA.1.0.D.user.20250829.1303\\ufs\\userdata_3.img",
+       "FlatBuild_Snapdragon_Premium_High_2023.SPF.1.0_xx.xx_Lanai.LA.1.0.D.user.20250829.1303\\ufs\\dtbo.img",
+       "FlatBuild_Snapdragon_Premium_High_2023.SPF.1.0_xx.xx_Lanai.LA.1.0.D.user.20250829.1303\\ufs\\vm-bootsys_2.img",
+       "FlatBuild_Snapdragon_Premium_High_2023.SPF.1.0_xx.xx_Lanai.LA.1.0.D.user.20250829.1303\\ufs\\abl.elf",
+       "FlatBuild_Snapdragon_Premium_High_2023.SPF.1.0_xx.xx_Lanai.LA.1.0.D.user.20250829.1303\\ufs\\gpt_backup5.bin",
+       "FlatBuild_Snapdragon_Premium_High_2023.SPF.1.0_xx.xx_Lanai.LA.1.0.D.user.20250829.1303\\ufs\\super_5.img",
+       "FlatBuild_Snapdragon_Premium_High_2023.SPF.1.0_xx.xx_Lanai.LA.1.0.D.user.20250829.1303\\ufs\\vm-bootsys_4.img",
+       "FlatBuild_Snapdragon_Premium_High_2023.SPF.1.0_xx.xx_Lanai.LA.1.0.D.user.20250829.1303\\ufs\\XblRamdump.elf",
+       "FlatBuild_Snapdragon_Premium_High_2023.SPF.1.0_xx.xx_Lanai.LA.1.0.D.user.20250829.1303\\ufs\\pvmfw.img",
+       "FlatBuild_Snapdragon_Premium_High_2023.SPF.1.0_xx.xx_Lanai.LA.1.0.D.user.20250829.1303\\ufs\\vm-bootsys_3.img",
+       "FlatBuild_Snapdragon_Premium_High_2023.SPF.1.0_xx.xx_Lanai.LA.1.0.D.user.20250829.1303\\ufs\\tz.mbn",
+       "FlatBuild_Snapdragon_Premium_High_2023.SPF.1.0_xx.xx_Lanai.LA.1.0.D.user.20250829.1303\\ufs\\gpt_main5.bin",
+       "FlatBuild_Snapdragon_Premium_High_2023.SPF.1.0_xx.xx_Lanai.LA.1.0.D.user.20250829.1303\\ufs\\vm-bootsys_6.img"
+      ]
+     },
+     "split_parts": [
+      {
+       "name": "FlatBuild_Snapdragon_Premium_High_2023.SPF.1.0_xx.xx_Lanai.LA.1.0.D.user.20250829.1303.zip.part001",
+       "size": 1992294400,
+       "sha256": "0abc867f011d563b96ba995d663d8c3afe5b173762a43981aff46853584ac4a2"
+      },
+      {
+       "name": "FlatBuild_Snapdragon_Premium_High_2023.SPF.1.0_xx.xx_Lanai.LA.1.0.D.user.20250829.1303.zip.part002",
+       "size": 1992294400,
+       "sha256": "a32e4426035e8cc3eb6ebf73e41c24330e98cf2229ba105f5cec2d49598d7f08"
+      },
+      {
+       "name": "FlatBuild_Snapdragon_Premium_High_2023.SPF.1.0_xx.xx_Lanai.LA.1.0.D.user.20250829.1303.zip.part003",
+       "size": 207010460,
+       "sha256": "214d91ac162fa91a40c7fe5392b03c063839d9ac1884d75496c85cce1a25f02e"
+      }
+     ]
+    }
+   ],
+   "excluded_source_assets": [],
+   "split": {
+    "part_size_bytes": 1992294400,
+    "method": "plain concatenation in part order"
+   },
+   "notes": "AYANEO Pocket S2 / S2 Pro, same 20250829.1303 build in two install forms: (1) complete local-update OTA package (do not unzip); (2) Qualcomm QFIL rescue/flashing package - flashing WIPES the device. Prefer the OTA form unless rescuing a device that cannot update. Older 20250612.0115 package excluded as superseded.",
+   "release_url": "https://github.com/KristopherTadlock/thimsy-firmware/releases/tag/ayaneo-pocket-s2/android-20250829-1303",
+   "release_id": 504805430,
+   "release_assets": [
+    {
+     "browser_download_url": "https://github.com/KristopherTadlock/thimsy-firmware/releases/download/ayaneo-pocket-s2/android-20250829-1303/01.00_20250829_private_user-user.zip.part001",
+     "digest": "sha256:a34d55852ef8e959f8b75412844862eae5c4c13d32eabe1a98d0b884b8d6043c",
+     "name": "01.00_20250829_private_user-user.zip.part001",
+     "size": 1992294400
+    },
+    {
+     "browser_download_url": "https://github.com/KristopherTadlock/thimsy-firmware/releases/download/ayaneo-pocket-s2/android-20250829-1303/01.00_20250829_private_user-user.zip.part002",
+     "digest": "sha256:7eb9298e538260f7da7f3221a67cae46a54970c2b55ce3629b8b6a1175190e4b",
+     "name": "01.00_20250829_private_user-user.zip.part002",
+     "size": 1598768434
+    },
+    {
+     "browser_download_url": "https://github.com/KristopherTadlock/thimsy-firmware/releases/download/ayaneo-pocket-s2/android-20250829-1303/FlatBuild_Snapdragon_Premium_High_2023.SPF.1.0_xx.xx_Lanai.LA.1.0.D.user.20250829.1303.zip.part001",
+     "digest": "sha256:0abc867f011d563b96ba995d663d8c3afe5b173762a43981aff46853584ac4a2",
+     "name": "FlatBuild_Snapdragon_Premium_High_2023.SPF.1.0_xx.xx_Lanai.LA.1.0.D.user.20250829.1303.zip.part001",
+     "size": 1992294400
+    },
+    {
+     "browser_download_url": "https://github.com/KristopherTadlock/thimsy-firmware/releases/download/ayaneo-pocket-s2/android-20250829-1303/FlatBuild_Snapdragon_Premium_High_2023.SPF.1.0_xx.xx_Lanai.LA.1.0.D.user.20250829.1303.zip.part002",
+     "digest": "sha256:a32e4426035e8cc3eb6ebf73e41c24330e98cf2229ba105f5cec2d49598d7f08",
+     "name": "FlatBuild_Snapdragon_Premium_High_2023.SPF.1.0_xx.xx_Lanai.LA.1.0.D.user.20250829.1303.zip.part002",
+     "size": 1992294400
+    },
+    {
+     "browser_download_url": "https://github.com/KristopherTadlock/thimsy-firmware/releases/download/ayaneo-pocket-s2/android-20250829-1303/FlatBuild_Snapdragon_Premium_High_2023.SPF.1.0_xx.xx_Lanai.LA.1.0.D.user.20250829.1303.zip.part003",
+     "digest": "sha256:214d91ac162fa91a40c7fe5392b03c063839d9ac1884d75496c85cce1a25f02e",
+     "name": "FlatBuild_Snapdragon_Premium_High_2023.SPF.1.0_xx.xx_Lanai.LA.1.0.D.user.20250829.1303.zip.part003",
+     "size": 207010460
+    },
+    {
+     "browser_download_url": "https://github.com/KristopherTadlock/thimsy-firmware/releases/download/ayaneo-pocket-s2/android-20250829-1303/provenance.json",
+     "digest": "sha256:c615a817756da5dd62a2c7f391305d8c3acf40593c535960c1f12a0f80b5f785",
+     "name": "provenance.json",
+     "size": 9393
+    },
+    {
+     "browser_download_url": "https://github.com/KristopherTadlock/thimsy-firmware/releases/download/ayaneo-pocket-s2/android-20250829-1303/SHA256SUMS.txt",
+     "digest": "sha256:4e24ed9f9ddd7752043507d9eae5fa62f42552d207ac083780e885b0cde4126f",
+     "name": "SHA256SUMS.txt",
+     "size": 1026
+    }
+   ],
+   "primary_sha256": "c1dd20f45643ddc405533b9bd81fdd2941b75f7ac256b09103622aa786e3fb92"
   }
  ]
 }
