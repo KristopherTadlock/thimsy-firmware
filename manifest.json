@@ -21306,6 +21306,5176 @@
     }
    ],
    "primary_sha256": "031cd21a1ff12884c73e431e603af958676434827b932c5985bd0ebbe0c47448"
+  },
+  {
+   "device": "anbernic-rg-ds-plus",
+   "device_name": "Anbernic RG DS Plus",
+   "devices": [
+    "anbernic-rg-ds-plus"
+   ],
+   "os": "linux",
+   "version": "Linux 1.2",
+   "version_slug": "linux-1-2",
+   "release_tag": "anbernic-rg-ds-plus/linux-linux-1-2",
+   "release_title": "Anbernic RG DS Plus \u2014 Linux Linux 1.2",
+   "source_url": "https://drive.google.com/drive/folders/1ch6kJqzcLvhQVmefcDhgvGdYU_5mpOKe",
+   "source_page": "https://anbernic.com/pages/system-update",
+   "publisher": "maker",
+   "retrieved_date": "2026-12-31",
+   "timezone": "America/Los_Angeles",
+   "latest_verification": {
+    "date": "2026-12-31",
+    "evidence": "Re-checked 2026-12-30: maker page RG DS Plus section still contains exactly two downloads: 'RG DS Plus-1.0.2' (Drive file 1SLohVk1_qsgemN2RyFyg26cgUUpwgln3) and 'RG-DS-PLUS-EN16GB-20260915' (Drive folder 1ch6kJqzcLvhQVmefcDhgvGdYU_5mpOKe), whose only file is RGDSPLUS-V1.2-EN20261109.IMG.7z. No newer version or variant listed. Batch 4 download was blocked by Google Drive per-file quota; partial preserved on laptop and resumed. Publish gates: main file exactly 1,300,893,566 bytes, companion exactly 1,556,152 bytes. Batch 11 re-check 2026-12-30: maker page RG DS Plus section still exactly the 1.0.2 file + RG-DS-PLUS-EN16GB-20260915 folder, same Drive IDs. Batch 13 re-check 2026-12-31: maker listing re-checked (Anbernic system-update page fetched 2026-12-31; GPD/AYANEO listings unchanged from batch 11/12 verification); newest still Linux 1.2, same Drive file IDs; quota retry only.",
+    "listing_url": "https://anbernic.com/pages/system-update",
+    "method": "Maker listing re-checked 2026-12-31 (Anbernic system-update page where applicable); quota retry batch 15. Maker system-update page RG DS Plus section re-extracted in full (batch 4 verification 2026-12-29 re-confirmed); maker Drive folder listing from batch 4 stands",
+    "newest_seen": "Linux 1.2 (RGDSPLUS-V1.2-EN20261109.IMG.7z)",
+    "timezone": "America/Los_Angeles"
+   },
+   "package_type": "full",
+   "source_metadata_recheck_at_download": {
+    "method": "Google Drive download endpoint range request (filename/size from Content-Disposition/Content-Range)",
+    "files": {
+     "1uu7Mjh27o7Ar8ldetILNk7C8VhEQAJkh": {
+      "drive_id": "1uu7Mjh27o7Ar8ldetILNk7C8VhEQAJkh",
+      "filename": null,
+      "size": 2040,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "http_status": 200,
+      "content_disposition": "",
+      "content_range": "",
+      "quota_at_resolve": true
+     },
+     "1SLohVk1_qsgemN2RyFyg26cgUUpwgln3": {
+      "drive_id": "1SLohVk1_qsgemN2RyFyg26cgUUpwgln3",
+      "optional_quota_excluded": true
+     }
+    }
+   },
+   "published_checksum": null,
+   "integrity": "sha256 + byte size computed on laptop after download; size compared with source metadata; maker-published checksum compared where one exists (see published_checksum); archive contents listed (names only) for device/version and ROM-contents identity; nothing executed",
+   "manifest_check": null,
+   "contents_gate": {
+    "method": "7z extract to staging (listing only, nothing executed, extracted copy deleted), 7z list partitions/files, ROM extension scan",
+    "extracted": [
+     {
+      "from": "RGDSPLUS-V1.2-EN20261109.IMG.7z",
+      "files": [
+       {
+        "name": "RGDSPLUS-V1.2-EN20261109.IMG",
+        "size": 15476981760
+       }
+      ]
+     }
+    ],
+    "images": [
+     {
+      "name": "RGDSPLUS-V1.2-EN20261109.IMG",
+      "size": 15476981760,
+      "7z_rc": 0,
+      "entry_count": 11,
+      "file_count": 11,
+      "sample_paths": [
+       "0.uboot.img",
+       "1.misc.img",
+       "2.boot.img",
+       "3.recovery.img",
+       "4.backup.img",
+       "5.rootfs.img",
+       "6.ports.img",
+       "7.vendor.img",
+       "8.oem.img",
+       "9.userdata.img",
+       "10.ROMS.img"
+      ]
+     }
+    ],
+    "partition_scans": [
+     {
+      "image": "RGDSPLUS-V1.2-EN20261109.IMG",
+      "partitions": [
+       {
+        "index": 1,
+        "type": "gpt",
+        "name": "uboot",
+        "start_lba": 16384,
+        "sectors": 8192,
+        "size": 4194304,
+        "fs_magic": "unknown",
+        "nonzero_scan": {
+         "scanned_bytes": 4194304,
+         "nonzero_bytes": 1875808
+        }
+       },
+       {
+        "index": 2,
+        "type": "gpt",
+        "name": "misc",
+        "start_lba": 24576,
+        "sectors": 8192,
+        "size": 4194304,
+        "fs_magic": "unknown",
+        "nonzero_scan": {
+         "scanned_bytes": 4194304,
+         "nonzero_bytes": 112
+        }
+       },
+       {
+        "index": 3,
+        "type": "gpt",
+        "name": "boot",
+        "start_lba": 32768,
+        "sectors": 131072,
+        "size": 67108864,
+        "fs_magic": "unknown",
+        "nonzero_scan": {
+         "scanned_bytes": 67108864,
+         "nonzero_bytes": 28910467
+        }
+       },
+       {
+        "index": 4,
+        "type": "gpt",
+        "name": "recovery",
+        "start_lba": 163840,
+        "sectors": 262144,
+        "size": 134217728,
+        "fs_magic": "unknown",
+        "nonzero_scan": {
+         "scanned_bytes": 134217728,
+         "nonzero_bytes": 34125204
+        }
+       },
+       {
+        "index": 5,
+        "type": "gpt",
+        "name": "backup",
+        "start_lba": 425984,
+        "sectors": 65536,
+        "size": 33554432,
+        "fs_magic": "unknown",
+        "nonzero_scan": {
+         "scanned_bytes": 33554432,
+         "nonzero_bytes": 0
+        }
+       },
+       {
+        "index": 6,
+        "type": "gpt",
+        "name": "rootfs",
+        "start_lba": 491520,
+        "sectors": 10485760,
+        "size": 5368709120,
+        "fs_magic": "ext",
+        "summary": {
+         "file_count": 8136,
+         "dir_count": 1007,
+         "top_dirs": [
+          ".cache",
+          ".config",
+          "ANBERNIC",
+          "dev",
+          "etc",
+          "info",
+          "lost+found",
+          "media",
+          "mnt",
+          "oem",
+          "opt",
+          "proc",
+          "rockchip-test",
+          "roms",
+          "root",
+          "run",
+          "sys",
+          "system",
+          "tmp",
+          "userdata",
+          "usr",
+          "var"
+         ],
+         "root_files": [
+          "bin",
+          "busybox.fragment",
+          "lib",
+          "lib64",
+          "linuxrc",
+          "sbin",
+          "vendor",
+          ".resized",
+          "crond.reboot"
+         ],
+         "ext_histogram_top": [
+          [
+           "(none)",
+           3023
+          ],
+          [
+           ".pyc",
+           960
+          ],
+          [
+           ".so",
+           662
+          ],
+          [
+           ".conf",
+           591
+          ],
+          [
+           ".pm",
+           532
+          ],
+          [
+           ".0",
+           422
+          ],
+          [
+           ".crt",
+           141
+          ],
+          [
+           ".pem",
+           140
+          ],
+          [
+           ".sh",
+           99
+          ],
+          [
+           ".1",
+           96
+          ],
+          [
+           ".png",
+           91
+          ],
+          [
+           ".py",
+           90
+          ],
+          [
+           ".xml",
+           73
+          ],
+          [
+           ".pak",
+           58
+          ],
+          [
+           ".2",
+           56
+          ],
+          [
+           ".pl",
+           52
+          ],
+          [
+           ".rules",
+           41
+          ],
+          [
+           ".quirks",
+           40
+          ],
+          [
+           ".txt",
+           38
+          ],
+          [
+           ".frag",
+           38
+          ],
+          [
+           ".ttf",
+           35
+          ],
+          [
+           ".vert",
+           33
+          ],
+          [
+           ".3",
+           23
+          ],
+          [
+           ".pod",
+           23
+          ],
+          [
+           ".5",
+           16
+          ]
+         ],
+         "suspected_rom_count": 0,
+         "suspected_rom_sample": [],
+         "suspected_rom_bytes": 0,
+         "total_file_bytes": 884552784
+        },
+        "all_files_sample": [
+         {
+          "path": "bin",
+          "size": 7
+         },
+         {
+          "path": "busybox.fragment",
+          "size": 489
+         },
+         {
+          "path": "dev/fd",
+          "size": 15
+         },
+         {
+          "path": "dev/log",
+          "size": 10
+         },
+         {
+          "path": "dev/stderr",
+          "size": 17
+         },
+         {
+          "path": "dev/stdin",
+          "size": 17
+         },
+         {
+          "path": "dev/stdout",
+          "size": 17
+         },
+         {
+          "path": "etc/NetworkManager/NetworkManager.conf",
+          "size": 873
+         },
+         {
+          "path": "etc/NetworkManager/conf.d/unmanaged-p2p0.conf",
+          "size": 105
+         },
+         {
+          "path": "etc/alsa/conf.d/10-rate-lav.conf",
+          "size": 44
+         },
+         {
+          "path": "etc/alsa/conf.d/10-samplerate.conf",
+          "size": 46
+         },
+         {
+          "path": "etc/alsa/conf.d/10-speexrate.conf",
+          "size": 45
+         },
+         {
+          "path": "etc/alsa/conf.d/20-bluealsa.conf",
+          "size": 3123
+         },
+         {
+          "path": "etc/alsa/conf.d/50-arcam-av-ctl.conf",
+          "size": 48
+         },
+         {
+          "path": "etc/alsa/conf.d/50-oss.conf",
+          "size": 39
+         },
+         {
+          "path": "etc/alsa/conf.d/50-pulseaudio.conf",
+          "size": 46
+         },
+         {
+          "path": "etc/alsa/conf.d/60-a52-encoder.conf",
+          "size": 47
+         },
+         {
+          "path": "etc/alsa/conf.d/60-speex.conf",
+          "size": 41
+         },
+         {
+          "path": "etc/alsa/conf.d/60-upmix.conf",
+          "size": 41
+         },
+         {
+          "path": "etc/alsa/conf.d/60-vdownmix.conf",
+          "size": 44
+         },
+         {
+          "path": "etc/alsa/conf.d/99-pulseaudio-default.conf",
+          "size": 201
+         },
+         {
+          "path": "etc/asound.conf",
+          "size": 254
+         },
+         {
+          "path": "etc/asound.conf2",
+          "size": 721
+         },
+         {
+          "path": "etc/avahi/avahi-autoipd.action",
+          "size": 2561
+         },
+         {
+          "path": "etc/avahi/avahi-daemon.conf",
+          "size": 1807
+         },
+         {
+          "path": "etc/avahi/avahi-dnsconfd.action",
+          "size": 2743
+         },
+         {
+          "path": "etc/avahi/hosts",
+          "size": 1121
+         },
+         {
+          "path": "etc/bash.bashrc",
+          "size": 2319
+         },
+         {
+          "path": "etc/bindresvport.blacklist",
+          "size": 535
+         },
+         {
+          "path": "etc/bluetooth/input.conf",
+          "size": 918
+         },
+         {
+          "path": "etc/bluetooth/main.conf",
+          "size": 12515
+         },
+         {
+          "path": "etc/bluetooth/network.conf",
+          "size": 132
+         },
+         {
+          "path": "etc/cexpert",
+          "size": 13648
+         },
+         {
+          "path": "etc/chromium/policies/managed/managed_policies.json",
+          "size": 49
+         },
+         {
+          "path": "etc/chrony.conf",
+          "size": 1316
+         },
+         {
+          "path": "etc/dbus-1/session.conf",
+          "size": 838
+         },
+         {
+          "path": "etc/dbus-1/system.conf",
+          "size": 833
+         },
+         {
+          "path": "etc/dbus-1/system.d/bluealsa.conf",
+          "size": 567
+         },
+         {
+          "path": "etc/dbus-1/system.d/bluetooth.conf",
+          "size": 1182
+         },
+         {
+          "path": "etc/dbus-1/system.d/dnsmasq.conf",
+          "size": 475
+         },
+         {
+          "path": "etc/dbus-1/system.d/pulseaudio-system.conf",
+          "size": 431
+         },
+         {
+          "path": "etc/dbus-1/system.d/wpa_supplicant.conf",
+          "size": 743
+         },
+         {
+          "path": "etc/dnsmasq.conf",
+          "size": 308
+         },
+         {
+          "path": "etc/fonts/conf.d/10-hinting-slight.conf",
+          "size": 55
+         },
+         {
+          "path": "etc/fonts/conf.d/10-scale-bitmap-fonts.conf",
+          "size": 59
+         },
+         {
+          "path": "etc/fonts/conf.d/10-sub-pixel-none.conf",
+          "size": 55
+         },
+         {
+          "path": "etc/fonts/conf.d/10-yes-antialias.conf",
+          "size": 54
+         },
+         {
+          "path": "etc/fonts/conf.d/11-lcdfilter-default.conf",
+          "size": 58
+         },
+         {
+          "path": "etc/fonts/conf.d/20-unhint-small-vera.conf",
+          "size": 58
+         },
+         {
+          "path": "etc/fonts/conf.d/30-metric-aliases.conf",
+          "size": 55
+         },
+         {
+          "path": "etc/fonts/conf.d/40-nonlatin.conf",
+          "size": 49
+         },
+         {
+          "path": "etc/fonts/conf.d/45-generic.conf",
+          "size": 48
+         },
+         {
+          "path": "etc/fonts/conf.d/45-latin.conf",
+          "size": 46
+         },
+         {
+          "path": "etc/fonts/conf.d/48-spacing.conf",
+          "size": 48
+         },
+         {
+          "path": "etc/fonts/conf.d/49-sansserif.conf",
+          "size": 50
+         },
+         {
+          "path": "etc/fonts/conf.d/50-user.conf",
+          "size": 45
+         },
+         {
+          "path": "etc/fonts/conf.d/51-local.conf",
+          "size": 46
+         },
+         {
+          "path": "etc/fonts/conf.d/60-generic.conf",
+          "size": 48
+         },
+         {
+          "path": "etc/fonts/conf.d/60-latin.conf",
+          "size": 46
+         },
+         {
+          "path": "etc/fonts/conf.d/65-fonts-persian.conf",
+          "size": 54
+         },
+         {
+          "path": "etc/fonts/conf.d/65-nonlatin.conf",
+          "size": 49
+         },
+         {
+          "path": "etc/fonts/conf.d/69-unifont.conf",
+          "size": 48
+         },
+         {
+          "path": "etc/fonts/conf.d/80-delicious.conf",
+          "size": 50
+         },
+         {
+          "path": "etc/fonts/conf.d/90-synthetic.conf",
+          "size": 50
+         },
+         {
+          "path": "etc/fonts/conf.d/README",
+          "size": 979
+         },
+         {
+          "path": "etc/fonts/fonts.conf",
+          "size": 2664
+         },
+         {
+          "path": "etc/fstab",
+          "size": 788
+         },
+         {
+          "path": "etc/fuse.conf",
+          "size": 725
+         },
+         {
+          "path": "etc/generate_logs.d/10-info.sh",
+          "size": 47
+         },
+         {
+          "path": "etc/generate_logs.d/20-drm.sh",
+          "size": 347
+         },
+         {
+          "path": "etc/generate_logs.d/80-wifibt.sh",
+          "size": 51
+         },
+         {
+          "path": "etc/group",
+          "size": 439
+         },
+         {
+          "path": "etc/hostapd.conf",
+          "size": 392
+         },
+         {
+          "path": "etc/hostname",
+          "size": 9
+         },
+         {
+          "path": "etc/hosts",
+          "size": 39
+         },
+         {
+          "path": "etc/init.d/S00mountall.sh",
+          "size": 427
+         },
+         {
+          "path": "etc/init.d/S01log-guardian.sh",
+          "size": 410
+         },
+         {
+          "path": "etc/init.d/S01seedrng",
+          "size": 1243
+         },
+         {
+          "path": "etc/init.d/S01syslogd",
+          "size": 1220
+         },
+         {
+          "path": "etc/init.d/S02klogd",
+          "size": 1004
+         }
+        ]
+       },
+       {
+        "index": 7,
+        "type": "gpt",
+        "name": "ports",
+        "start_lba": 10977280,
+        "sectors": 1048576,
+        "size": 536870912,
+        "fs_magic": "ext",
+        "summary": {
+         "file_count": 81,
+         "dir_count": 9,
+         "top_dirs": [
+          "PortMaster",
+          "libs",
+          "lost+found"
+         ],
+         "root_files": [
+          ".resized"
+         ],
+         "ext_histogram_top": [
+          [
+           ".so",
+           15
+          ],
+          [
+           ".0",
+           13
+          ],
+          [
+           ".pc",
+           8
+          ],
+          [
+           "(none)",
+           7
+          ],
+          [
+           ".txt",
+           6
+          ],
+          [
+           ".la",
+           6
+          ],
+          [
+           ".dialogrc",
+           5
+          ],
+          [
+           ".2",
+           5
+          ],
+          [
+           ".5",
+           3
+          ],
+          [
+           ".1",
+           3
+          ],
+          [
+           ".4",
+           3
+          ],
+          [
+           ".a",
+           2
+          ],
+          [
+           ".sh",
+           1
+          ],
+          [
+           ".3",
+           1
+          ],
+          [
+           ".squashfs",
+           1
+          ],
+          [
+           ".74",
+           1
+          ],
+          [
+           ".15",
+           1
+          ]
+         ],
+         "suspected_rom_count": 0,
+         "suspected_rom_sample": [],
+         "suspected_rom_bytes": 0,
+         "total_file_bytes": 268880295
+        },
+        "all_files_sample": [
+         {
+          "path": "PortMaster/.Backup/donottouch.txt",
+          "size": 2184
+         },
+         {
+          "path": "PortMaster/PortMaster.sh",
+          "size": 17745
+         },
+         {
+          "path": "PortMaster/colorscheme/All_Black.dialogrc",
+          "size": 2954
+         },
+         {
+          "path": "PortMaster/colorscheme/All_White.dialogrc",
+          "size": 2954
+         },
+         {
+          "path": "PortMaster/colorscheme/Black_on_White.dialogrc",
+          "size": 2954
+         },
+         {
+          "path": "PortMaster/colorscheme/Default.dialogrc",
+          "size": 2852
+         },
+         {
+          "path": "PortMaster/colorscheme/White_on_Black.dialogrc",
+          "size": 2954
+         },
+         {
+          "path": "PortMaster/control.txt",
+          "size": 6690
+         },
+         {
+          "path": "PortMaster/gamecontrollerdb.txt",
+          "size": 2184
+         },
+         {
+          "path": "PortMaster/gptokeyb",
+          "size": 71688
+         },
+         {
+          "path": "PortMaster/grep",
+          "size": 833992
+         },
+         {
+          "path": "PortMaster/libgl_Ubuntu.txt",
+          "size": 869
+         },
+         {
+          "path": "PortMaster/libgl_default.txt",
+          "size": 873
+         },
+         {
+          "path": "PortMaster/libs/libpcre.so.3",
+          "size": 403336
+         },
+         {
+          "path": "PortMaster/libs/libpcre2-8.so.0",
+          "size": 469440
+         },
+         {
+          "path": "PortMaster/libs/libpsl.so.5",
+          "size": 67352
+         },
+         {
+          "path": "PortMaster/libs/libunistring.so.2",
+          "size": 1542072
+         },
+         {
+          "path": "PortMaster/libs/mono-6.12.0.122-aarch64.squashfs",
+          "size": 255258624
+         },
+         {
+          "path": "PortMaster/oga_controls",
+          "size": 63832
+         },
+         {
+          "path": "PortMaster/oga_controls_settings.txt",
+          "size": 295
+         },
+         {
+          "path": "PortMaster/tasksetter",
+          "size": 1633
+         },
+         {
+          "path": "PortMaster/version",
+          "size": 4
+         },
+         {
+          "path": "PortMaster/wget",
+          "size": 833992
+         },
+         {
+          "path": "libs/SDL64/libSDL-1.2.so",
+          "size": 15
+         },
+         {
+          "path": "libs/SDL64/libSDL-1.2.so.0",
+          "size": 20
+         },
+         {
+          "path": "libs/SDL64/libSDL-1.2.so.1.2.74",
+          "size": 231600
+         },
+         {
+          "path": "libs/SDL64/libSDL.so",
+          "size": 13
+         },
+         {
+          "path": "libs/SDL64/libSDL_gfx.la",
+          "size": 1060
+         },
+         {
+          "path": "libs/SDL64/libSDL_gfx.so",
+          "size": 20
+         },
+         {
+          "path": "libs/SDL64/libSDL_gfx.so.15",
+          "size": 20
+         },
+         {
+          "path": "libs/SDL64/libSDL_gfx.so.15.9.1",
+          "size": 139400
+         },
+         {
+          "path": "libs/SDL64/libSDL_image-1.2.so.0",
+          "size": 25
+         },
+         {
+          "path": "libs/SDL64/libSDL_image-1.2.so.0.8.5",
+          "size": 50304
+         },
+         {
+          "path": "libs/SDL64/libSDL_image.la",
+          "size": 1181
+         },
+         {
+          "path": "libs/SDL64/libSDL_image.so",
+          "size": 25
+         },
+         {
+          "path": "libs/SDL64/libSDL_ttf-2.0.so.0",
+          "size": 24
+         },
+         {
+          "path": "libs/SDL64/libSDL_ttf-2.0.so.0.10.2",
+          "size": 45224
+         },
+         {
+          "path": "libs/SDL64/libSDL_ttf.la",
+          "size": 1859
+         },
+         {
+          "path": "libs/SDL64/libSDL_ttf.so",
+          "size": 24
+         },
+         {
+          "path": "libs/SDL64/libSDLmain.a",
+          "size": 1164
+         },
+         {
+          "path": "libs/SDL64/libWildMidi.so",
+          "size": 16
+         },
+         {
+          "path": "libs/SDL64/libWildMidi.so.2",
+          "size": 20
+         },
+         {
+          "path": "libs/SDL64/libWildMidi.so.2.1.0",
+          "size": 132128
+         },
+         {
+          "path": "libs/SDL64/libcharset.la",
+          "size": 969
+         },
+         {
+          "path": "libs/SDL64/libcharset.so",
+          "size": 19
+         },
+         {
+          "path": "libs/SDL64/libcharset.so.1",
+          "size": 19
+         },
+         {
+          "path": "libs/SDL64/libcharset.so.1.0.0",
+          "size": 20312
+         },
+         {
+          "path": "libs/SDL64/libgamestream.so",
+          "size": 18
+         },
+         {
+          "path": "libs/SDL64/libgamestream.so.2.7.0",
+          "size": 95896
+         },
+         {
+          "path": "libs/SDL64/libgamestream.so.4",
+          "size": 22
+         },
+         {
+          "path": "libs/SDL64/libiconv.la",
+          "size": 957
+         },
+         {
+          "path": "libs/SDL64/libiconv.so",
+          "size": 17
+         },
+         {
+          "path": "libs/SDL64/libiconv.so.2",
+          "size": 17
+         },
+         {
+          "path": "libs/SDL64/libiconv.so.2.7.0",
+          "size": 1376600
+         },
+         {
+          "path": "libs/SDL64/liblcf.so",
+          "size": 11
+         },
+         {
+          "path": "libs/SDL64/liblcf.so.0",
+          "size": 3647848
+         },
+         {
+          "path": "libs/SDL64/liblhasa.la",
+          "size": 971
+         },
+         {
+          "path": "libs/SDL64/liblhasa.so",
+          "size": 17
+         },
+         {
+          "path": "libs/SDL64/liblhasa.so.0",
+          "size": 17
+         },
+         {
+          "path": "libs/SDL64/liblhasa.so.0.1.0",
+          "size": 267640
+         },
+         {
+          "path": "libs/SDL64/libminizip.so",
+          "size": 15
+         },
+         {
+          "path": "libs/SDL64/libminizip.so.1",
+          "size": 19
+         },
+         {
+          "path": "libs/SDL64/libminizip.so.4.2.2",
+          "size": 189992
+         },
+         {
+          "path": "libs/SDL64/libmoonlight-common.so",
+          "size": 24
+         },
+         {
+          "path": "libs/SDL64/libmoonlight-common.so.2.7.0",
+          "size": 284992
+         },
+         {
+          "path": "libs/SDL64/libmoonlight-common.so.4",
+          "size": 28
+         },
+         {
+          "path": "libs/SDL64/libmoonlight-rk.so",
+          "size": 38496
+         },
+         {
+          "path": "libs/SDL64/libxmp-lite.a",
+          "size": 253238
+         },
+         {
+          "path": "libs/SDL64/libxmp-lite.so",
+          "size": 16
+         },
+         {
+          "path": "libs/SDL64/libxmp-lite.so.4",
+          "size": 20
+         },
+         {
+          "path": "libs/SDL64/libxmp-lite.so.4.7.0",
+          "size": 177232
+         },
+         {
+          "path": "libs/SDL64/pkgconfig/SDL_gfx.pc",
+          "size": 310
+         },
+         {
+          "path": "libs/SDL64/pkgconfig/SDL_image.pc",
+          "size": 352
+         },
+         {
+          "path": "libs/SDL64/pkgconfig/SDL_ttf.pc",
+          "size": 372
+         },
+         {
+          "path": "libs/SDL64/pkgconfig/liblcf.pc",
+          "size": 339
+         },
+         {
+          "path": "libs/SDL64/pkgconfig/liblhasa.pc",
+          "size": 275
+         },
+         {
+          "path": "libs/SDL64/pkgconfig/libxmp-lite.pc",
+          "size": 393
+         },
+         {
+          "path": "libs/SDL64/pkgconfig/sdl12_compat.pc",
+          "size": 516
+         },
+         {
+          "path": "libs/SDL64/pkgconfig/wildmidi.pc",
+          "size": 437
+         },
+         {
+          "path": "libs/portlib/libSDL2-2.0.so.0.2800.5",
+          "size": 2326264
+         }
+        ]
+       },
+       {
+        "index": 8,
+        "type": "gpt",
+        "name": "vendor",
+        "start_lba": 12025856,
+        "sectors": 2097152,
+        "size": 1073741824,
+        "fs_magic": "ext",
+        "summary": {
+         "file_count": 1711,
+         "dir_count": 188,
+         "top_dirs": [
+          "bin",
+          "ctrl",
+          "deep",
+          "lost+found",
+          "oem",
+          "resource",
+          "sbin",
+          "subscreen"
+         ],
+         "root_files": [
+          ".resized"
+         ],
+         "ext_histogram_top": [
+          [
+           ".png",
+           687
+          ],
+          [
+           ".dfx",
+           156
+          ],
+          [
+           ".dsd",
+           148
+          ],
+          [
+           ".svg",
+           140
+          ],
+          [
+           ".xml",
+           105
+          ],
+          [
+           ".ini",
+           94
+          ],
+          [
+           ".sh",
+           50
+          ],
+          [
+           "(none)",
+           30
+          ],
+          [
+           ".bin",
+           30
+          ],
+          [
+           ".ttf",
+           29
+          ],
+          [
+           ".fsh",
+           27
+          ],
+          [
+           ".dat",
+           24
+          ],
+          [
+           ".txt",
+           21
+          ],
+          [
+           ".json",
+           21
+          ],
+          [
+           ".wav",
+           19
+          ],
+          [
+           ".pgf",
+           18
+          ],
+          [
+           ".csh",
+           13
+          ],
+          [
+           ".dge",
+           12
+          ],
+          [
+           ".raw",
+           12
+          ],
+          [
+           ".so",
+           10
+          ],
+          [
+           ".vsh",
+           10
+          ],
+          [
+           ".cfg",
+           9
+          ],
+          [
+           ".zip",
+           7
+          ],
+          [
+           ".jpg",
+           5
+          ],
+          [
+           ".ocd2",
+           4
+          ]
+         ],
+         "suspected_rom_count": 0,
+         "suspected_rom_sample": [],
+         "suspected_rom_bytes": 0,
+         "total_file_bytes": 723291310
+        },
+        "all_files_sample": [
+         {
+          "path": "bin/arcade-plus.csv",
+          "size": 1572659
+         },
+         {
+          "path": "bin/bright.dge",
+          "size": 10120
+         },
+         {
+          "path": "bin/commander/commander_en",
+          "size": 941768
+         },
+         {
+          "path": "bin/commander/commander_zh",
+          "size": 945864
+         },
+         {
+          "path": "bin/commander/launch.sh",
+          "size": 362
+         },
+         {
+          "path": "bin/commander/res/README.md",
+          "size": 309
+         },
+         {
+          "path": "bin/commander/res/arrow-big-up.svg",
+          "size": 468
+         },
+         {
+          "path": "bin/commander/res/chevrons-left.svg",
+          "size": 364
+         },
+         {
+          "path": "bin/commander/res/file-symlink.svg",
+          "size": 477
+         },
+         {
+          "path": "bin/commander/res/file-text.svg",
+          "size": 489
+         },
+         {
+          "path": "bin/commander/res/folder-open.svg",
+          "size": 490
+         },
+         {
+          "path": "bin/commander/res/folder-symlink.svg",
+          "size": 456
+         },
+         {
+          "path": "bin/commander/res/movie.svg",
+          "size": 551
+         },
+         {
+          "path": "bin/commander/res/photo.svg",
+          "size": 524
+         },
+         {
+          "path": "bin/default.ttf",
+          "size": 9668256
+         },
+         {
+          "path": "bin/dmenu.bin",
+          "size": 437184
+         },
+         {
+          "path": "bin/ebook/launch.sh",
+          "size": 192
+         },
+         {
+          "path": "bin/ebook/reader_mmc.dge",
+          "size": 527480
+         },
+         {
+          "path": "bin/ebook/reader_sdcard.dge",
+          "size": 527480
+         },
+         {
+          "path": "bin/ebook/resources/demo.gif",
+          "size": 873491
+         },
+         {
+          "path": "bin/ebook/resources/fonts/DejaVuSans.ttf",
+          "size": 757076
+         },
+         {
+          "path": "bin/ebook/resources/fonts/DejaVuSansMono.ttf",
+          "size": 340712
+         },
+         {
+          "path": "bin/ebook/resources/fonts/DejaVuSerif.ttf",
+          "size": 380132
+         },
+         {
+          "path": "bin/ebook/resources/fonts/DejaVu_License.txt",
+          "size": 4842
+         },
+         {
+          "path": "bin/ebook/resources/fonts/default.ttf",
+          "size": 9668256
+         },
+         {
+          "path": "bin/ebook/resources/icon/dalle-logo.png",
+          "size": 1161757
+         },
+         {
+          "path": "bin/ebook/resources/icon/icon.png",
+          "size": 4242
+         },
+         {
+          "path": "bin/ebook/resources/icon/icon.xcf",
+          "size": 526017
+         },
+         {
+          "path": "bin/fileM/dinguxCommand_en.dge",
+          "size": 215768
+         },
+         {
+          "path": "bin/fileM/dinguxCommand_zh.dge",
+          "size": 215768
+         },
+         {
+          "path": "bin/fileM/launch.sh",
+          "size": 242
+         },
+         {
+          "path": "bin/fileM/res/FreeSans.ttf",
+          "size": 10241516
+         },
+         {
+          "path": "bin/fileM/res/README.md",
+          "size": 63
+         },
+         {
+          "path": "bin/fileM/res/file-image.png",
+          "size": 520
+         },
+         {
+          "path": "bin/fileM/res/file-ipk.png",
+          "size": 1166
+         },
+         {
+          "path": "bin/fileM/res/file-is-symlink.png",
+          "size": 770
+         },
+         {
+          "path": "bin/fileM/res/file-opk.png",
+          "size": 816
+         },
+         {
+          "path": "bin/fileM/res/file-text.png",
+          "size": 864
+         },
+         {
+          "path": "bin/fileM/res/folder.png",
+          "size": 1073
+         },
+         {
+          "path": "bin/fileM/res/up.png",
+          "size": 1126
+         },
+         {
+          "path": "bin/muos2.bin",
+          "size": 437184
+         },
+         {
+          "path": "bin/music/ap.dge",
+          "size": 113528
+         },
+         {
+          "path": "bin/music/mplayer",
+          "size": 16073072
+         },
+         {
+          "path": "bin/ndsCtrl.dge",
+          "size": 34840
+         },
+         {
+          "path": "bin/pdf/green",
+          "size": 63560
+         },
+         {
+          "path": "bin/pdf/launch.sh",
+          "size": 260
+         },
+         {
+          "path": "bin/portsCtrl.dge",
+          "size": 30744
+         },
+         {
+          "path": "bin/timer.ttf",
+          "size": 37188
+         },
+         {
+          "path": "bin/title.ttf",
+          "size": 126088
+         },
+         {
+          "path": "bin/video/FFplay.sh",
+          "size": 509
+         },
+         {
+          "path": "bin/video/ffplay",
+          "size": 26316320
+         },
+         {
+          "path": "bin/video/ffplay2",
+          "size": 22022256
+         },
+         {
+          "path": "bin/video/font.ttf",
+          "size": 680264
+         },
+         {
+          "path": "bin/video/vp.dge",
+          "size": 80128
+         },
+         {
+          "path": "bin/wiliwili/launch.sh",
+          "size": 1235
+         },
+         {
+          "path": "bin/wiliwili/resources/.gitignore",
+          "size": 8
+         },
+         {
+          "path": "bin/wiliwili/resources/font/FREEWARE.txt",
+          "size": 178
+         },
+         {
+          "path": "bin/wiliwili/resources/font/LICENSE.txt",
+          "size": 4462
+         },
+         {
+          "path": "bin/wiliwili/resources/font/emoji.ttf",
+          "size": 877472
+         },
+         {
+          "path": "bin/wiliwili/resources/font/keymap_keyboard.ttf",
+          "size": 3488
+         },
+         {
+          "path": "bin/wiliwili/resources/font/keymap_keyboard_swap.ttf",
+          "size": 3488
+         },
+         {
+          "path": "bin/wiliwili/resources/font/keymap_ps.ttf",
+          "size": 9468
+         },
+         {
+          "path": "bin/wiliwili/resources/font/keymap_xbox.ttf",
+          "size": 10664
+         },
+         {
+          "path": "bin/wiliwili/resources/font/switch_font.ttf",
+          "size": 8364840
+         },
+         {
+          "path": "bin/wiliwili/resources/font/switch_icons.ttf",
+          "size": 0
+         },
+         {
+          "path": "bin/wiliwili/resources/i18n/en-US/hints.json",
+          "size": 393
+         },
+         {
+          "path": "bin/wiliwili/resources/i18n/en-US/wiliwili.json",
+          "size": 16405
+         },
+         {
+          "path": "bin/wiliwili/resources/i18n/it/hints.json",
+          "size": 401
+         },
+         {
+          "path": "bin/wiliwili/resources/i18n/it/wiliwili.json",
+          "size": 17914
+         },
+         {
+          "path": "bin/wiliwili/resources/i18n/ja/hints.json",
+          "size": 467
+         },
+         {
+          "path": "bin/wiliwili/resources/i18n/ja/wiliwili.json",
+          "size": 20009
+         },
+         {
+          "path": "bin/wiliwili/resources/i18n/ja-RYU/hints.json",
+          "size": 479
+         },
+         {
+          "path": "bin/wiliwili/resources/i18n/ja-RYU/wiliwili.json",
+          "size": 20597
+         },
+         {
+          "path": "bin/wiliwili/resources/i18n/ko/hints.json",
+          "size": 434
+         },
+         {
+          "path": "bin/wiliwili/resources/i18n/ko/wiliwili.json",
+          "size": 17796
+         },
+         {
+          "path": "bin/wiliwili/resources/i18n/zh-Hans/hints.json",
+          "size": 379
+         },
+         {
+          "path": "bin/wiliwili/resources/i18n/zh-Hans/wiliwili.json",
+          "size": 16493
+         },
+         {
+          "path": "bin/wiliwili/resources/i18n/zh-Hant/hints.json",
+          "size": 379
+         },
+         {
+          "path": "bin/wiliwili/resources/i18n/zh-Hant/wiliwili.json",
+          "size": 16520
+         },
+         {
+          "path": "bin/wiliwili/resources/icon/bilibili_video.png",
+          "size": 17164
+         }
+        ]
+       },
+       {
+        "index": 9,
+        "type": "gpt",
+        "name": "oem",
+        "start_lba": 14123008,
+        "sectors": 6291456,
+        "size": 3221225472,
+        "fs_magic": "ext",
+        "summary": {
+         "file_count": 32222,
+         "dir_count": 896,
+         "top_dirs": [
+          "emuJava",
+          "lost+found",
+          "retro"
+         ],
+         "root_files": [
+          ".resized"
+         ],
+         "ext_histogram_top": [
+          [
+           ".cht",
+           19850
+          ],
+          [
+           ".ini",
+           4382
+          ],
+          [
+           ".png",
+           2058
+          ],
+          [
+           ".cfg",
+           1048
+          ],
+          [
+           ".glsl",
+           809
+          ],
+          [
+           ".glslp",
+           707
+          ],
+          [
+           ".wav",
+           468
+          ],
+          [
+           ".rsr",
+           458
+          ],
+          [
+           ".mid",
+           309
+          ],
+          [
+           ".rom",
+           292
+          ],
+          [
+           ".info",
+           287
+          ],
+          [
+           ".pat",
+           192
+          ],
+          [
+           "(none)",
+           186
+          ],
+          [
+           ".so",
+           162
+          ],
+          [
+           ".rdb",
+           145
+          ],
+          [
+           ".bin",
+           143
+          ],
+          [
+           ".zip",
+           99
+          ],
+          [
+           ".rsh",
+           86
+          ],
+          [
+           ".dat",
+           59
+          ],
+          [
+           ".txt",
+           51
+          ],
+          [
+           ".filt",
+           48
+          ],
+          [
+           ".md",
+           44
+          ],
+          [
+           ".fsh",
+           29
+          ],
+          [
+           ".conf",
+           22
+          ],
+          [
+           ".ttf",
+           21
+          ]
+         ],
+         "suspected_rom_count": 0,
+         "suspected_rom_sample": [],
+         "suspected_rom_bytes": 0,
+         "total_file_bytes": 2306579549
+        },
+        "all_files_sample": [
+         {
+          "path": "emuJava/config/edge240320/game.conf",
+          "size": 44
+         },
+         {
+          "path": "emuJava/edge.jar",
+          "size": 325584
+         },
+         {
+          "path": "emuJava/font.ttf",
+          "size": 10844920
+         },
+         {
+          "path": "emuJava/jdk/DISCLAIMER",
+          "size": 2765
+         },
+         {
+          "path": "emuJava/jdk/Welcome.html",
+          "size": 1213
+         },
+         {
+          "path": "emuJava/jdk/bin/config/anyview320240/game.conf",
+          "size": 46
+         },
+         {
+          "path": "emuJava/jdk/bin/config/edge240320/game.conf",
+          "size": 45
+         },
+         {
+          "path": "emuJava/jdk/bin/config/jbenchmark240320/game.conf",
+          "size": 46
+         },
+         {
+          "path": "emuJava/jdk/bin/config/\u51e1\u4eba\u4fee\u4ed9\u4f20320240/game.conf",
+          "size": 45
+         },
+         {
+          "path": "emuJava/jdk/bin/config/\u5ba0\u7269\u738b\u56fd4240320/game.conf",
+          "size": 45
+         },
+         {
+          "path": "emuJava/jdk/bin/config/\u6597\u7834\u82cd\u7a792-\u53cc\u5e1d\u4e4b\u6218320240/game.conf",
+          "size": 45
+         },
+         {
+          "path": "emuJava/jdk/bin/config/\u690d\u7269\u5927\u6218\u50f5\u5c38\u89e6\u5c4f\u7248640360/game.conf",
+          "size": 45
+         },
+         {
+          "path": "emuJava/jdk/bin/config/\u6d74\u706b\u94f6\u6cb32240320/game.conf",
+          "size": 45
+         },
+         {
+          "path": "emuJava/jdk/bin/config/\u6f06\u9ed1\u60ca\u68171320240/game.conf",
+          "size": 46
+         },
+         {
+          "path": "emuJava/jdk/bin/config/\u6f06\u9ed1\u60ca\u68172320240/game.conf",
+          "size": 46
+         },
+         {
+          "path": "emuJava/jdk/bin/config/\u6f06\u9ed1\u60ca\u68173320240/game.conf",
+          "size": 46
+         },
+         {
+          "path": "emuJava/jdk/bin/config/\u72c2\u91ce\u98d9\u8f664128128/game.conf",
+          "size": 46
+         },
+         {
+          "path": "emuJava/jdk/bin/config/\u72c2\u91ce\u98d9\u8f666320240/game.conf",
+          "size": 46
+         },
+         {
+          "path": "emuJava/jdk/bin/config/\u73cd\u5b9d\u5854240320/game.conf",
+          "size": 45
+         },
+         {
+          "path": "emuJava/jdk/bin/config/\u79d1\u6797\u9ea6\u514b\u96f7\u62c9\u529b-\u5c18\u57c3320240/game.conf",
+          "size": 45
+         },
+         {
+          "path": "emuJava/jdk/bin/config/\u82cd\u795e\u5f551-1240320/game.conf",
+          "size": 45
+         },
+         {
+          "path": "emuJava/jdk/bin/config/\u90fd\u5e02\u6469\u5929\u697c240320/game.conf",
+          "size": 45
+         },
+         {
+          "path": "emuJava/jdk/bin/config/\u94bb\u77f3\u72c2\u6f6e320240/game.conf",
+          "size": 44
+         },
+         {
+          "path": "emuJava/jdk/bin/config/\u9ad8\u901f3D320240/game.conf",
+          "size": 45
+         },
+         {
+          "path": "emuJava/jdk/bin/config/\u9b3c\u6ce33D\u4e2d\u6587240320/game.conf",
+          "size": 46
+         },
+         {
+          "path": "emuJava/jdk/bin/font.ttf",
+          "size": 10844920
+         },
+         {
+          "path": "emuJava/jdk/bin/freej2me-sdl.jar",
+          "size": 1473670
+         },
+         {
+          "path": "emuJava/jdk/bin/java",
+          "size": 8152
+         },
+         {
+          "path": "emuJava/jdk/bin/jfr",
+          "size": 8160
+         },
+         {
+          "path": "emuJava/jdk/bin/jrunscript",
+          "size": 8176
+         },
+         {
+          "path": "emuJava/jdk/bin/keymap.cfg",
+          "size": 141
+         },
+         {
+          "path": "emuJava/jdk/bin/keytool",
+          "size": 8164
+         },
+         {
+          "path": "emuJava/jdk/bin/rmiregistry",
+          "size": 8168
+         },
+         {
+          "path": "emuJava/jdk/bin/rms/anyview320240/avbookmark.1.rsr",
+          "size": 62
+         },
+         {
+          "path": "emuJava/jdk/bin/rms/anyview320240/avbookmark.rsh",
+          "size": 46
+         },
+         {
+          "path": "emuJava/jdk/bin/rms/anyview320240/avconfig.1.rsr",
+          "size": 504
+         },
+         {
+          "path": "emuJava/jdk/bin/rms/anyview320240/avconfig.rsh",
+          "size": 44
+         },
+         {
+          "path": "emuJava/jdk/bin/rms/anyview320240/dictum.1.rsr",
+          "size": 2420
+         },
+         {
+          "path": "emuJava/jdk/bin/rms/anyview320240/dictum.rsh",
+          "size": 42
+         },
+         {
+          "path": "emuJava/jdk/bin/rms/anyview320240/novel.1.rsr",
+          "size": 1640
+         },
+         {
+          "path": "emuJava/jdk/bin/rms/anyview320240/novel.rsh",
+          "size": 41
+         },
+         {
+          "path": "emuJava/jdk/bin/rms/anyview320240/readme.1.rsr",
+          "size": 4802
+         },
+         {
+          "path": "emuJava/jdk/bin/rms/anyview320240/readme.rsh",
+          "size": 42
+         },
+         {
+          "path": "emuJava/jdk/bin/rms/anyview320240/readme_en.1.rsr",
+          "size": 9292
+         },
+         {
+          "path": "emuJava/jdk/bin/rms/anyview320240/readme_en.rsh",
+          "size": 45
+         },
+         {
+          "path": "emuJava/jdk/bin/rms/anyview320240/zh.rc.1.rsr",
+          "size": 7713
+         },
+         {
+          "path": "emuJava/jdk/bin/rms/anyview320240/zh.rc.rsh",
+          "size": 41
+         },
+         {
+          "path": "emuJava/jdk/bin/rms/edge240320/259c462890f3853f4c7c7a30fcd98a25.mid",
+          "size": 118953
+         },
+         {
+          "path": "emuJava/jdk/bin/rms/edge240320/35810a844c0b3eba66a8eb971d712601.mid",
+          "size": 99616
+         },
+         {
+          "path": "emuJava/jdk/bin/rms/edge240320/55302a8c2712510e203cb6d75231246f.mid",
+          "size": 6003
+         },
+         {
+          "path": "emuJava/jdk/bin/rms/edge240320/5e88164ce05e91a520fa689cb776ea62.mid",
+          "size": 21157
+         },
+         {
+          "path": "emuJava/jdk/bin/rms/edge240320/de162ffc7248bd115ea6a76b2ed659ad.mid",
+          "size": 111387
+         },
+         {
+          "path": "emuJava/jdk/bin/rms/edge240320/edge.1.rsr",
+          "size": 562
+         },
+         {
+          "path": "emuJava/jdk/bin/rms/edge240320/edge.rsh",
+          "size": 40
+         },
+         {
+          "path": "emuJava/jdk/bin/rms/\u51e1\u4eba\u4fee\u4ed9\u4f20320240/1c8ce9ee332656c99e7a84a044afcfce.mid",
+          "size": 1817
+         },
+         {
+          "path": "emuJava/jdk/bin/rms/\u51e1\u4eba\u4fee\u4ed9\u4f20320240/5e1a2f9e004c3877d9cf422b21f34dff.mid",
+          "size": 5898
+         },
+         {
+          "path": "emuJava/jdk/bin/rms/\u51e1\u4eba\u4fee\u4ed9\u4f20320240/bd0058ff0d1346548a31a1bcafb28956.mid",
+          "size": 5330
+         },
+         {
+          "path": "emuJava/jdk/bin/rms/\u51e1\u4eba\u4fee\u4ed9\u4f20320240/d63f1b9603f29a31129b660c25bdecb3.mid",
+          "size": 3471
+         },
+         {
+          "path": "emuJava/jdk/bin/rms/\u51e1\u4eba\u4fee\u4ed9\u4f20320240/xiuxian_l0.1.rsr",
+          "size": 44
+         },
+         {
+          "path": "emuJava/jdk/bin/rms/\u51e1\u4eba\u4fee\u4ed9\u4f20320240/xiuxian_l0.rsh",
+          "size": 46
+         },
+         {
+          "path": "emuJava/jdk/bin/rms/\u51e1\u4eba\u4fee\u4ed9\u4f20320240/xiuxian_l1.1.rsr",
+          "size": 6387
+         },
+         {
+          "path": "emuJava/jdk/bin/rms/\u51e1\u4eba\u4fee\u4ed9\u4f20320240/xiuxian_l1.rsh",
+          "size": 46
+         },
+         {
+          "path": "emuJava/jdk/bin/rms/\u51e1\u4eba\u4fee\u4ed9\u4f20320240/xiuxian_l3.1.rsr",
+          "size": 29
+         },
+         {
+          "path": "emuJava/jdk/bin/rms/\u51e1\u4eba\u4fee\u4ed9\u4f20320240/xiuxian_l3.rsh",
+          "size": 46
+         },
+         {
+          "path": "emuJava/jdk/bin/rms/\u5ba0\u7269\u738b\u56fd4240320/331082904085cb091e7f234cb81e330d.mid",
+          "size": 5065
+         },
+         {
+          "path": "emuJava/jdk/bin/rms/\u5ba0\u7269\u738b\u56fd4240320/4ccaef85f7701e0260739e0532d0997b.mid",
+          "size": 7588
+         },
+         {
+          "path": "emuJava/jdk/bin/rms/\u5ba0\u7269\u738b\u56fd4240320/530cda1c6e6f1ca45c5da651f85345e6.mid",
+          "size": 5238
+         },
+         {
+          "path": "emuJava/jdk/bin/rms/\u5ba0\u7269\u738b\u56fd4240320/baijinSMS.1.rsr",
+          "size": 16
+         },
+         {
+          "path": "emuJava/jdk/bin/rms/\u5ba0\u7269\u738b\u56fd4240320/baijinSMS.rsh",
+          "size": 45
+         },
+         {
+          "path": "emuJava/jdk/bin/rms/\u5ba0\u7269\u738b\u56fd4240320/pk4_baijin.1.rsr",
+          "size": 212
+         },
+         {
+          "path": "emuJava/jdk/bin/rms/\u5ba0\u7269\u738b\u56fd4240320/pk4_baijin.10.rsr",
+          "size": 24
+         },
+         {
+          "path": "emuJava/jdk/bin/rms/\u5ba0\u7269\u738b\u56fd4240320/pk4_baijin.100.rsr",
+          "size": 212
+         },
+         {
+          "path": "emuJava/jdk/bin/rms/\u5ba0\u7269\u738b\u56fd4240320/pk4_baijin.101.rsr",
+          "size": 212
+         },
+         {
+          "path": "emuJava/jdk/bin/rms/\u5ba0\u7269\u738b\u56fd4240320/pk4_baijin.102.rsr",
+          "size": 212
+         },
+         {
+          "path": "emuJava/jdk/bin/rms/\u5ba0\u7269\u738b\u56fd4240320/pk4_baijin.103.rsr",
+          "size": 212
+         },
+         {
+          "path": "emuJava/jdk/bin/rms/\u5ba0\u7269\u738b\u56fd4240320/pk4_baijin.104.rsr",
+          "size": 212
+         },
+         {
+          "path": "emuJava/jdk/bin/rms/\u5ba0\u7269\u738b\u56fd4240320/pk4_baijin.105.rsr",
+          "size": 212
+         },
+         {
+          "path": "emuJava/jdk/bin/rms/\u5ba0\u7269\u738b\u56fd4240320/pk4_baijin.106.rsr",
+          "size": 212
+         },
+         {
+          "path": "emuJava/jdk/bin/rms/\u5ba0\u7269\u738b\u56fd4240320/pk4_baijin.107.rsr",
+          "size": 212
+         },
+         {
+          "path": "emuJava/jdk/bin/rms/\u5ba0\u7269\u738b\u56fd4240320/pk4_baijin.108.rsr",
+          "size": 212
+         }
+        ]
+       },
+       {
+        "index": 10,
+        "type": "gpt",
+        "name": "userdata",
+        "start_lba": 20414464,
+        "sectors": 2097152,
+        "size": 1073741824,
+        "fs_magic": "ext",
+        "summary": {
+         "file_count": 5,
+         "dir_count": 6,
+         "top_dirs": [
+          "dmenu",
+          "lost+found",
+          "misc",
+          "music",
+          "save"
+         ],
+         "root_files": [
+          "belle-nuit-testchart-1080p.png",
+          ".resized",
+          "hidden.allen"
+         ],
+         "ext_histogram_top": [
+          [
+           ".ini",
+           2
+          ],
+          [
+           ".png",
+           1
+          ],
+          [
+           "(none)",
+           1
+          ],
+          [
+           ".allen",
+           1
+          ]
+         ],
+         "suspected_rom_count": 0,
+         "suspected_rom_sample": [],
+         "suspected_rom_bytes": 0,
+         "total_file_bytes": 81818
+        },
+        "all_files_sample": [
+         {
+          "path": "belle-nuit-testchart-1080p.png",
+          "size": 81582
+         },
+         {
+          "path": ".resized",
+          "size": 0
+         },
+         {
+          "path": "hidden.allen",
+          "size": 0
+         },
+         {
+          "path": "dmenu/dmenu_attr.ini",
+          "size": 184
+         },
+         {
+          "path": "music/ap_attr.ini",
+          "size": 52
+         }
+        ]
+       },
+       {
+        "index": 11,
+        "type": "gpt",
+        "name": "ROMS",
+        "start_lba": 22511616,
+        "sectors": 6692831,
+        "size": 3426729472,
+        "fs_magic": "FAT32",
+        "summary": {
+         "file_count": 964,
+         "dir_count": 147,
+         "top_dirs": [
+          ".config",
+          "EXE",
+          "Ebook",
+          "Emu",
+          "Music",
+          "PDF",
+          "Ports",
+          "Roms",
+          "System Volume Information",
+          "Video",
+          "anbernic",
+          "save"
+         ],
+         "root_files": [],
+         "ext_histogram_top": [
+          [
+           ".ini",
+           515
+          ],
+          [
+           ".png",
+           149
+          ],
+          [
+           ".cfg",
+           142
+          ],
+          [
+           ".json",
+           62
+          ],
+          [
+           ".py",
+           46
+          ],
+          [
+           ".pyc",
+           12
+          ],
+          [
+           ".dep",
+           8
+          ],
+          [
+           ".sh",
+           7
+          ],
+          [
+           ".zip",
+           6
+          ],
+          [
+           ".wav",
+           6
+          ],
+          [
+           ".ttf",
+           2
+          ],
+          [
+           ".txt",
+           2
+          ],
+          [
+           "(none)",
+           2
+          ],
+          [
+           ".mp4",
+           1
+          ],
+          [
+           ".log",
+           1
+          ],
+          [
+           ".dat",
+           1
+          ],
+          [
+           ".db",
+           1
+          ],
+          [
+           ".bak",
+           1
+          ]
+         ],
+         "suspected_rom_count": 0,
+         "suspected_rom_sample": [],
+         "suspected_rom_bytes": 0,
+         "total_file_bytes": 106408798
+        },
+        "all_files_sample": [
+         {
+          "path": "save/java/keymap.cfg",
+          "size": 0
+         },
+         {
+          "path": "Roms/APPS/bezels_m/anbernic.py",
+          "size": 916
+         },
+         {
+          "path": "Roms/APPS/bezels_m/app.py",
+          "size": 11853
+         },
+         {
+          "path": "Roms/APPS/bezels_m/bezels.py",
+          "size": 1506
+         },
+         {
+          "path": "Roms/APPS/bezels_m/config.py",
+          "size": 2150
+         },
+         {
+          "path": "Roms/APPS/bezels_m/graphic.py",
+          "size": 13138
+         },
+         {
+          "path": "Roms/APPS/bezels_m/input.py",
+          "size": 1782
+         },
+         {
+          "path": "Roms/APPS/bezels_m/lang/de_DE.json",
+          "size": 1440
+         },
+         {
+          "path": "Roms/APPS/bezels_m/lang/en_US.json",
+          "size": 1270
+         },
+         {
+          "path": "Roms/APPS/bezels_m/lang/es_LA.json",
+          "size": 1470
+         },
+         {
+          "path": "Roms/APPS/bezels_m/lang/fr_FR.json",
+          "size": 1522
+         },
+         {
+          "path": "Roms/APPS/bezels_m/lang/ja_JP.json",
+          "size": 1518
+         },
+         {
+          "path": "Roms/APPS/bezels_m/lang/ko_KR.json",
+          "size": 1425
+         },
+         {
+          "path": "Roms/APPS/bezels_m/lang/pt_BR.json",
+          "size": 1446
+         },
+         {
+          "path": "Roms/APPS/bezels_m/lang/ru_RU.json",
+          "size": 1890
+         },
+         {
+          "path": "Roms/APPS/bezels_m/lang/zh_CN.json",
+          "size": 1312
+         },
+         {
+          "path": "Roms/APPS/bezels_m/lang/zh_TW.json",
+          "size": 1312
+         },
+         {
+          "path": "Roms/APPS/bezels_m/language.py",
+          "size": 843
+         },
+         {
+          "path": "Roms/APPS/bezels_m/main.py",
+          "size": 1444
+         },
+         {
+          "path": "Roms/APPS/bezels_m/sdl2.zip",
+          "size": 328163
+         },
+         {
+          "path": "Roms/APPS/bezels_m/systems.py",
+          "size": 3031
+         },
+         {
+          "path": "Roms/APPS/clock/app.py",
+          "size": 20975
+         },
+         {
+          "path": "Roms/APPS/clock/font/font.ttf",
+          "size": 84296
+         },
+         {
+          "path": "Roms/APPS/clock/graphic.py",
+          "size": 12556
+         },
+         {
+          "path": "Roms/APPS/clock/input.py",
+          "size": 1857
+         },
+         {
+          "path": "Roms/APPS/clock/lang/de_DE.json",
+          "size": 1532
+         },
+         {
+          "path": "Roms/APPS/clock/lang/en_US.json",
+          "size": 1430
+         },
+         {
+          "path": "Roms/APPS/clock/lang/es_LA.json",
+          "size": 1547
+         },
+         {
+          "path": "Roms/APPS/clock/lang/fr_FR.json",
+          "size": 1557
+         },
+         {
+          "path": "Roms/APPS/clock/lang/ja_JP.json",
+          "size": 1542
+         },
+         {
+          "path": "Roms/APPS/clock/lang/ko_KR.json",
+          "size": 1542
+         },
+         {
+          "path": "Roms/APPS/clock/lang/pt_BR.json",
+          "size": 1532
+         },
+         {
+          "path": "Roms/APPS/clock/lang/ru_RU.json",
+          "size": 1891
+         },
+         {
+          "path": "Roms/APPS/clock/lang/zh_CN.json",
+          "size": 1440
+         },
+         {
+          "path": "Roms/APPS/clock/lang/zh_TW.json",
+          "size": 1476
+         },
+         {
+          "path": "Roms/APPS/clock/language.py",
+          "size": 843
+         },
+         {
+          "path": "Roms/APPS/clock/main.py",
+          "size": 1556
+         },
+         {
+          "path": "Roms/APPS/clock/sdl2.zip",
+          "size": 328163
+         },
+         {
+          "path": "Roms/APPS/clock/sound/sound.wav",
+          "size": 377934
+         },
+         {
+          "path": "Roms/APPS/clock/weather.py",
+          "size": 3248
+         },
+         {
+          "path": "Roms/APPS/Imgs/Clock.png",
+          "size": 17690
+         },
+         {
+          "path": "Roms/APPS/Imgs/\u5728\u7ebf\u5347\u7ea7\u4e0e\u5e94\u7528\u5546\u5e97.png",
+          "size": 14103
+         },
+         {
+          "path": "Roms/APPS/Imgs/\u6e38\u620f\u7ba1\u7406\u5668.png",
+          "size": 12788
+         },
+         {
+          "path": "Roms/APPS/Imgs/System_Settings.png",
+          "size": 17654
+         },
+         {
+          "path": "Roms/APPS/Imgs/Image_Browser.png",
+          "size": 40051
+         },
+         {
+          "path": "Roms/APPS/Imgs/Bezel_Custom_Manager.png",
+          "size": 31589
+         },
+         {
+          "path": "Roms/APPS/Imgs/System_Tools.png",
+          "size": 22592
+         },
+         {
+          "path": "Roms/APPS/img_browser/anbernic.py",
+          "size": 1749
+         },
+         {
+          "path": "Roms/APPS/img_browser/app.py",
+          "size": 8838
+         },
+         {
+          "path": "Roms/APPS/img_browser/graphic.py",
+          "size": 14326
+         },
+         {
+          "path": "Roms/APPS/img_browser/input.py",
+          "size": 1857
+         },
+         {
+          "path": "Roms/APPS/img_browser/lang/de_DE.json",
+          "size": 280
+         },
+         {
+          "path": "Roms/APPS/img_browser/lang/en_US.json",
+          "size": 258
+         },
+         {
+          "path": "Roms/APPS/img_browser/lang/es_LA.json",
+          "size": 311
+         },
+         {
+          "path": "Roms/APPS/img_browser/lang/fr_FR.json",
+          "size": 296
+         },
+         {
+          "path": "Roms/APPS/img_browser/lang/ja_JP.json",
+          "size": 325
+         },
+         {
+          "path": "Roms/APPS/img_browser/lang/ko_KR.json",
+          "size": 309
+         },
+         {
+          "path": "Roms/APPS/img_browser/lang/pt_BR.json",
+          "size": 301
+         },
+         {
+          "path": "Roms/APPS/img_browser/lang/ru_RU.json",
+          "size": 377
+         },
+         {
+          "path": "Roms/APPS/img_browser/lang/zh_CN.json",
+          "size": 285
+         },
+         {
+          "path": "Roms/APPS/img_browser/lang/zh_TW.json",
+          "size": 281
+         },
+         {
+          "path": "Roms/APPS/img_browser/language.py",
+          "size": 843
+         },
+         {
+          "path": "Roms/APPS/img_browser/main.py",
+          "size": 1445
+         },
+         {
+          "path": "Roms/APPS/img_browser/sdl2.zip",
+          "size": 328163
+         },
+         {
+          "path": "Roms/APPS/mod_set/app.py",
+          "size": 19134
+         },
+         {
+          "path": "Roms/APPS/mod_set/app2.py",
+          "size": 18085
+         },
+         {
+          "path": "Roms/APPS/mod_set/graphic.py",
+          "size": 15704
+         },
+         {
+          "path": "Roms/APPS/mod_set/graphic2.py",
+          "size": 13779
+         },
+         {
+          "path": "Roms/APPS/mod_set/input.py",
+          "size": 1782
+         },
+         {
+          "path": "Roms/APPS/mod_set/lang/de_DE.json",
+          "size": 14961
+         },
+         {
+          "path": "Roms/APPS/mod_set/lang/en_US.json",
+          "size": 12360
+         },
+         {
+          "path": "Roms/APPS/mod_set/lang/es_LA.json",
+          "size": 14587
+         },
+         {
+          "path": "Roms/APPS/mod_set/lang/fr_FR.json",
+          "size": 14807
+         },
+         {
+          "path": "Roms/APPS/mod_set/lang/ja_JP.json",
+          "size": 16507
+         },
+         {
+          "path": "Roms/APPS/mod_set/lang/ko_KR.json",
+          "size": 18331
+         },
+         {
+          "path": "Roms/APPS/mod_set/lang/pt_BR.json",
+          "size": 15334
+         },
+         {
+          "path": "Roms/APPS/mod_set/lang/ru_RU.json",
+          "size": 27249
+         },
+         {
+          "path": "Roms/APPS/mod_set/lang/zh_CN.json",
+          "size": 14847
+         },
+         {
+          "path": "Roms/APPS/mod_set/lang/zh_TW.json",
+          "size": 14630
+         },
+         {
+          "path": "Roms/APPS/mod_set/language.py",
+          "size": 921
+         }
+        ],
+        "system_squashfs": null
+       }
+      ],
+      "files_listed": 43119,
+      "suspected_roms": [],
+      "suspected_rom_count": 0
+     }
+    ],
+    "total_files_listed": 43131,
+    "suspected_roms": [],
+    "suspected_rom_count": 0
+   },
+   "files": [
+    {
+     "original_filename": "RGDSPLUS-V1.2-EN20261109.IMG.7z",
+     "local_filename": "RGDSPLUS-V1.2-EN20261109.IMG.7z",
+     "ota_metadata": {},
+     "release_asset_name": "RGDSPLUS-V1.2-EN20261109.IMG.7z",
+     "source_url": "https://drive.google.com/file/d/1uu7Mjh27o7Ar8ldetILNk7C8VhEQAJkh/view",
+     "drive_id": "1uu7Mjh27o7Ar8ldetILNk7C8VhEQAJkh",
+     "size": 1300893566,
+     "sha256": "aefcc0ea3286f03564e2ccbd586eab5db144b2bdca4012937a93e1e22774bcc7",
+     "github_digest": null,
+     "digest_result": "no maker-published checksum; size matches source metadata, own sha256 recorded",
+     "download": "downloaded-range",
+     "variant": "full card image, English 16GB (Linux identity inferred from form; see archive listing)",
+     "archive_listing": {
+      "entry_count": 1,
+      "top_level_names": [
+       "RGDSPLUS-V1.2-EN20261109.IMG"
+      ],
+      "first_entries": [
+       "RGDSPLUS-V1.2-EN20261109.IMG"
+      ]
+     },
+     "transfer_zip": null
+    }
+   ],
+   "excluded_source_assets": [
+    {
+     "filename": "nnddss-update-1-0-2.tar.xz",
+     "size": 1556152,
+     "url": "https://drive.usercontent.google.com/download?id=1SLohVk1_qsgemN2RyFyg26cgUUpwgln3&export=download&confirm=t",
+     "note": " Optional companion quota-blocked at retrieval; excluded and documented."
+    }
+   ],
+   "split": null,
+   "notes": "RGDSPLUS-V1.2-EN20261109.IMG.7z is a full card image (English, 16GB per maker page label RG-DS-PLUS-EN16GB-20260915); that it is the Linux system is inferred from its form, as in device-list research - archive listing in provenance is the identity evidence. The 1.0.2 small update (nnddss-update-1-0-2.tar.xz) is listed by the maker under RG DS Plus beside the full image; its relationship to V1.2 is not stated by the maker, so it is included labelled as a companion, not asserted as part of the V1.2 line. Contents gate: extracted image listed 43131 files across partitions (names/sizes only, nothing executed, extracted copy deleted); suspected game ROM count 0.",
+   "release_url": "https://github.com/KristopherTadlock/thimsy-firmware/releases/tag/anbernic-rg-ds-plus/linux-linux-1-2",
+   "release_id": 505464531,
+   "release_assets": [
+    {
+     "name": "provenance.json",
+     "size": 58436,
+     "sha256": "e4baad63042cd55858636269d530fd1c7589cde6a04e60cd3af3a2e40497fa6b"
+    },
+    {
+     "name": "RGDSPLUS-V1.2-EN20261109.IMG.7z",
+     "size": 1300893566,
+     "sha256": "aefcc0ea3286f03564e2ccbd586eab5db144b2bdca4012937a93e1e22774bcc7"
+    },
+    {
+     "name": "SHA256SUMS.txt",
+     "size": 99,
+     "sha256": "074b8272214e2d91f4923ad013ba699c2fdc21496326c7d4c6fde53ce1c2fc61"
+    }
+   ],
+   "primary_sha256": "aefcc0ea3286f03564e2ccbd586eab5db144b2bdca4012937a93e1e22774bcc7",
+   "correction_note": "Release-notes intro says the 1.0.2 companion is included; it was in fact quota-excluded at retrieval (see excluded_source_assets and the release Excluded source assets section). Only the V1.2 full image is in the release."
+  },
+  {
+   "device": "anbernic-rg353-linux",
+   "device_name": "Anbernic RG353PS / RG353M / RG353P / RG353V / RG353VS",
+   "devices": [
+    "anbernic-rg353m",
+    "anbernic-rg353p",
+    "anbernic-rg353ps",
+    "anbernic-rg353v",
+    "anbernic-rg353vs"
+   ],
+   "os": "linux",
+   "version": "20230403",
+   "version_slug": "20230403",
+   "release_tag": "anbernic-rg353/linux-20230403",
+   "release_title": "Anbernic RG353PS / RG353M / RG353P / RG353V / RG353VS \u2014 Linux 20230403",
+   "source_url": "https://drive.google.com/drive/folders/1qVCN_xsQGrvtZzhClBltbslQ86f8Yrji",
+   "source_page": "https://anbernic.com/pages/system-update",
+   "publisher": "maker",
+   "retrieved_date": "2026-12-31",
+   "timezone": "America/Los_Angeles",
+   "latest_verification": {
+    "date": "2026-12-31",
+    "evidence": "The maker page's RG353 Series section contains exactly two downloads (see Android entry); the Linux one is 'RG353PS/RG353M/RG353P/RG353V/RG353VS (universal) - 64-bit Linux system EN-20230403' linking Drive folder 1qVCN_xsQGrvtZzhClBltbslQ86f8Yrji. The folder (titled RG353-Linux-31-20230403) contains exactly one file: anbernic-rg353-31-20230403.img.gz (Drive 1iRVoioHp5y1OO098IG8Q5s1zi2SV83SI, modified 2023-04-03). No newer Linux version, variant, or companion file is listed. Batch 11 re-check 2026-12-30: maker page RG353 Series section still exactly Linux EN-20230403 folder + Android 11 v1.20 file, same Drive IDs. Batch 13 re-check 2026-12-31: maker listing re-checked (Anbernic system-update page fetched 2026-12-31; GPD/AYANEO listings unchanged from batch 11/12 verification); newest still 20230403, same Drive file IDs; quota retry only.",
+    "listing_url": "https://anbernic.com/pages/system-update",
+    "method": "Maker listing re-checked 2026-12-31 (Anbernic system-update page where applicable); quota retry batch 15. Maker system-update page RG353 Series section extracted in full; maker Drive folder listed in full",
+    "newest_seen": "64-bit Linux system EN-20230403 (universal)",
+    "timezone": "America/Los_Angeles"
+   },
+   "package_type": "full",
+   "source_metadata_recheck_at_download": {
+    "method": "Google Drive download endpoint range request (filename/size from Content-Disposition/Content-Range)",
+    "files": {
+     "1iRVoioHp5y1OO098IG8Q5s1zi2SV83SI": {
+      "drive_id": "1iRVoioHp5y1OO098IG8Q5s1zi2SV83SI",
+      "filename": null,
+      "size": 2040,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": null,
+      "http_status": 200,
+      "content_disposition": "",
+      "content_range": "",
+      "quota_at_resolve": true
+     }
+    }
+   },
+   "published_checksum": null,
+   "integrity": "sha256 + byte size computed on laptop after download; size compared with source metadata; maker-published checksum compared where one exists (see published_checksum); archive contents listed (names only) for device/version and ROM-contents identity; nothing executed",
+   "manifest_check": null,
+   "contents_gate": {
+    "method": "7z extract to staging (listing only, nothing executed, extracted copy deleted), 7z list partitions/files, ROM extension scan",
+    "extracted": [
+     {
+      "from": "anbernic-rg353-31-20230403.img.gz",
+      "files": [
+       {
+        "name": "anbernic-rg353-31-20230403.img",
+        "size": 4311744512
+       }
+      ]
+     }
+    ],
+    "images": [
+     {
+      "name": "anbernic-rg353-31-20230403.img",
+      "size": 4311744512,
+      "7z_rc": 2,
+      "entry_count": 3,
+      "file_count": 3,
+      "sample_paths": [
+       "0.uboot.img",
+       "1.resource.img",
+       "2.ANBERNIC.img"
+      ]
+     }
+    ],
+    "partition_scans": [
+     {
+      "image": "anbernic-rg353-31-20230403.img",
+      "partitions": [
+       {
+        "index": 1,
+        "type": "0xc",
+        "start_lba": 32768,
+        "sectors": 6291456,
+        "size": 3221225472,
+        "fs_magic": "FAT32",
+        "summary": {
+         "file_count": 24,
+         "dir_count": 7,
+         "top_dirs": [
+          "BOOT",
+          "EXTLINUX",
+          "TOOLS"
+         ],
+         "root_files": [
+          "ASOUNDRC",
+          "asound.state",
+          "UBOOT.IMG",
+          "anbernic-boot.conf",
+          "BOOTB"
+         ],
+         "ext_histogram_top": [
+          [
+           ".dll",
+           4
+          ],
+          [
+           "(none)",
+           4
+          ],
+          [
+           ".dtb",
+           4
+          ],
+          [
+           ".exe",
+           2
+          ],
+          [
+           ".sys",
+           2
+          ],
+          [
+           ".conf",
+           2
+          ],
+          [
+           ".cat",
+           1
+          ],
+          [
+           ".txt",
+           1
+          ],
+          [
+           ".inf",
+           1
+          ],
+          [
+           ".state",
+           1
+          ],
+          [
+           ".img",
+           1
+          ],
+          [
+           ".gz",
+           1
+          ]
+         ],
+         "suspected_rom_count": 0,
+         "suspected_rom_sample": [],
+         "suspected_rom_bytes": 0,
+         "total_file_bytes": 2479352226
+        },
+        "all_files_sample": [
+         {
+          "path": "TOOLS/btrfs_on_windows/X64/shellbtrfs.dll",
+          "size": 1677368
+         },
+         {
+          "path": "TOOLS/btrfs_on_windows/X64/MKBTRFS.EXE",
+          "size": 582960
+         },
+         {
+          "path": "TOOLS/btrfs_on_windows/X64/BTRFS.SYS",
+          "size": 1136040
+         },
+         {
+          "path": "TOOLS/btrfs_on_windows/X64/UBTRFS.DLL",
+          "size": 612336
+         },
+         {
+          "path": "TOOLS/btrfs_on_windows/BTRFS.CAT",
+          "size": 15226
+         },
+         {
+          "path": "TOOLS/btrfs_on_windows/README.TXT",
+          "size": 1117
+         },
+         {
+          "path": "TOOLS/btrfs_on_windows/X86/shellbtrfs.dll",
+          "size": 1337432
+         },
+         {
+          "path": "TOOLS/btrfs_on_windows/X86/MKBTRFS.EXE",
+          "size": 447464
+         },
+         {
+          "path": "TOOLS/btrfs_on_windows/X86/BTRFS.SYS",
+          "size": 1051080
+         },
+         {
+          "path": "TOOLS/btrfs_on_windows/X86/UBTRFS.DLL",
+          "size": 495880
+         },
+         {
+          "path": "TOOLS/btrfs_on_windows/BTRFS.INF",
+          "size": 2830
+         },
+         {
+          "path": "EXTLINUX/extlinux.conf",
+          "size": 199
+         },
+         {
+          "path": "ASOUNDRC",
+          "size": 636
+         },
+         {
+          "path": "asound.state",
+          "size": 1889
+         },
+         {
+          "path": "UBOOT.IMG",
+          "size": 16777216
+         },
+         {
+          "path": "anbernic-boot.conf",
+          "size": 512
+         },
+         {
+          "path": "BOOT/ANBERNIC",
+          "size": 2429120512
+         },
+         {
+          "path": "BOOT/RK3566.DTB",
+          "size": 125175
+         },
+         {
+          "path": "BOOT/LINUX",
+          "size": 25171976
+         },
+         {
+          "path": "BOOT/DTB/rk3566-rg353v.dtb",
+          "size": 125223
+         },
+         {
+          "path": "BOOT/DTB/rk3566-rg353m.dtb",
+          "size": 125187
+         },
+         {
+          "path": "BOOT/DTB/rk3566-rg353p.dtb",
+          "size": 125187
+         },
+         {
+          "path": "BOOT/INITRD.GZ",
+          "size": 418781
+         },
+         {
+          "path": "BOOTB",
+          "size": 0
+         }
+        ],
+        "system_squashfs": null
+       },
+       {
+        "index": 2,
+        "type": "0x83",
+        "start_lba": 6324224,
+        "sectors": 2097152,
+        "size": 1073741824,
+        "fs_magic": "ext",
+        "summary": {
+         "file_count": 0,
+         "dir_count": 1,
+         "top_dirs": [
+          "lost+found"
+         ],
+         "root_files": [],
+         "ext_histogram_top": [],
+         "suspected_rom_count": 0,
+         "suspected_rom_sample": [],
+         "suspected_rom_bytes": 0,
+         "total_file_bytes": 0
+        },
+        "all_files_sample": []
+       }
+      ],
+      "files_listed": 24,
+      "suspected_roms": [],
+      "suspected_rom_count": 0
+     }
+    ],
+    "total_files_listed": 28,
+    "suspected_roms": [],
+    "suspected_rom_count": 0
+   },
+   "files": [
+    {
+     "original_filename": "anbernic-rg353-31-20230403.img.gz",
+     "local_filename": "anbernic-rg353-31-20230403.img.gz",
+     "ota_metadata": {},
+     "release_asset_name": "anbernic-rg353-31-20230403.img.gz",
+     "source_url": "https://drive.google.com/file/d/1iRVoioHp5y1OO098IG8Q5s1zi2SV83SI/view",
+     "drive_id": "1iRVoioHp5y1OO098IG8Q5s1zi2SV83SI",
+     "size": 2432989882,
+     "sha256": "821063f63e92d5af865a27da94bd7bcbf7370cf0983aa91203767e5e99122b4e",
+     "github_digest": null,
+     "digest_result": "no maker-published checksum; size matches source metadata, own sha256 recorded",
+     "download": "downloaded-range",
+     "variant": "universal 64-bit Linux image for RG353PS / RG353M / RG353P / RG353V / RG353VS (English, 20230403)",
+     "archive_listing": {
+      "entry_count": 1,
+      "top_level_names": [
+       "anbernic-rg353-31-20230403.img"
+      ],
+      "first_entries": [
+       "anbernic-rg353-31-20230403.img"
+      ]
+     },
+     "transfer_zip": null,
+     "split_parts": [
+      {
+       "name": "anbernic-rg353-31-20230403.img.gz.part001",
+       "size": 1992294400,
+       "sha256": "6d0c2c883e28c4d46570b063411cdb0ddc5076f6aeb909e8014794b111ebd393"
+      },
+      {
+       "name": "anbernic-rg353-31-20230403.img.gz.part002",
+       "size": 440695482,
+       "sha256": "8bb5cbd77d84c9ce96d7401d9c82e9909eb845d46964eb31a58c8bbb15fd6251"
+      }
+     ]
+    }
+   ],
+   "excluded_source_assets": [],
+   "split": {
+    "part_size_bytes": 1992294400,
+    "method": "plain concatenation in part order"
+   },
+   "notes": "SHARED PACKAGE: one universal 64-bit Linux image (EN-20230403) for RG353PS, RG353M, RG353P, RG353V and RG353VS. The maker folder contains only the single .img.gz file; no companions. Contents gate: extracted image listed 28 files across partitions (names/sizes only, nothing executed, extracted copy deleted); suspected game ROM count 0.",
+   "release_url": "https://github.com/KristopherTadlock/thimsy-firmware/releases/tag/anbernic-rg353/linux-20230403",
+   "release_id": 505466239,
+   "release_assets": [
+    {
+     "name": "anbernic-rg353-31-20230403.img.gz.part001",
+     "size": 1992294400,
+     "sha256": "6d0c2c883e28c4d46570b063411cdb0ddc5076f6aeb909e8014794b111ebd393"
+    },
+    {
+     "name": "anbernic-rg353-31-20230403.img.gz.part002",
+     "size": 440695482,
+     "sha256": "8bb5cbd77d84c9ce96d7401d9c82e9909eb845d46964eb31a58c8bbb15fd6251"
+    },
+    {
+     "name": "provenance.json",
+     "size": 9848,
+     "sha256": "1591cba9ad95312a7662aa8c8fb1c51ada96c10514bab9128577095632d50d8b"
+    },
+    {
+     "name": "SHA256SUMS.txt",
+     "size": 340,
+     "sha256": "80cbb1e476bc1c5f56bb6ef13f896a75c5c90e19c54c4b88594dd7989b2b7d0b"
+    }
+   ],
+   "primary_sha256": "821063f63e92d5af865a27da94bd7bcbf7370cf0983aa91203767e5e99122b4e"
+  },
+  {
+   "device": "anbernic-rg353-android",
+   "device_name": "Anbernic RG353M / RG353P / RG353V",
+   "devices": [
+    "anbernic-rg353m",
+    "anbernic-rg353p",
+    "anbernic-rg353v"
+   ],
+   "os": "android",
+   "version": "1.20",
+   "version_slug": "1-20",
+   "release_tag": "anbernic-rg353/android-1-20",
+   "release_title": "Anbernic RG353M / RG353P / RG353V \u2014 Android 1.20",
+   "source_url": "https://drive.google.com/file/d/1EH5bzLU1qnMRoVGyhQTGxCUbCOfbyINN/view",
+   "source_page": "https://anbernic.com/pages/system-update",
+   "publisher": "maker",
+   "retrieved_date": "2026-12-31",
+   "timezone": "America/Los_Angeles",
+   "latest_verification": {
+    "date": "2026-12-31",
+    "evidence": "The maker page's RG353 Series section contains exactly two downloads: 'RG353PS/RG353M/RG353P/RG353V/RG353VS (universal) - 64-bit Linux system EN-20230403' (Drive folder 1qVCN_xsQGrvtZzhClBltbslQ86f8Yrji) and 'RG353M/RG353P/RG353V (General) - Android 11 - v1.20 - (English version)' (Drive file 1EH5bzLU1qnMRoVGyhQTGxCUbCOfbyINN). No date is shown for the Android package and no other RG353 Android version or variant is listed, so v1.20 is the newest (only) Android package the maker publishes for RG353M/P/V. It does not cover RG353PS/VS (Linux-only models in the listing). Batch 11 re-check 2026-12-30: maker page RG353 Series section still exactly Linux EN-20230403 folder + Android 11 v1.20 file, same Drive IDs. Batch 13 re-check 2026-12-31: maker listing re-checked (Anbernic system-update page fetched 2026-12-31; GPD/AYANEO listings unchanged from batch 11/12 verification); newest still 1.20, same Drive file IDs; quota retry only.",
+    "listing_url": "https://anbernic.com/pages/system-update",
+    "method": "Maker listing re-checked 2026-12-31 (Anbernic system-update page where applicable); quota retry batch 15. Maker system-update page RG353 Series section extracted in full",
+    "newest_seen": "Android 11 v1.20 (English version), no date shown",
+    "timezone": "America/Los_Angeles"
+   },
+   "package_type": "full",
+   "source_metadata_recheck_at_download": {
+    "method": "Google Drive download endpoint range request (filename/size from Content-Disposition/Content-Range)",
+    "files": {
+     "1EH5bzLU1qnMRoVGyhQTGxCUbCOfbyINN": {
+      "drive_id": "1EH5bzLU1qnMRoVGyhQTGxCUbCOfbyINN",
+      "filename": "RG353-Android-V1.20.rar",
+      "size": 1205811940,
+      "content_type": "application/octet-stream",
+      "last_modified": "Fri, 10 Mar 2023 12:15:40 GMT",
+      "http_status": 206,
+      "content_disposition": "attachment; filename=\"RG353-Android-V1.20.rar\"",
+      "content_range": "bytes 0-0/1205811940"
+     }
+    }
+   },
+   "published_checksum": null,
+   "integrity": "sha256 + byte size computed on laptop after download; size compared with source metadata; maker-published checksum compared where one exists (see published_checksum); archive contents listed (names only) for device/version and ROM-contents identity; nothing executed",
+   "manifest_check": null,
+   "contents_gate": null,
+   "files": [
+    {
+     "original_filename": "RG353-Android-V1.20.rar",
+     "local_filename": "RG353-Android-V1.20.rar",
+     "ota_metadata": {},
+     "release_asset_name": "RG353-Android-V1.20.rar",
+     "source_url": "https://drive.google.com/file/d/1EH5bzLU1qnMRoVGyhQTGxCUbCOfbyINN/view",
+     "drive_id": "1EH5bzLU1qnMRoVGyhQTGxCUbCOfbyINN",
+     "size": 1205811940,
+     "sha256": "c8b3a2639e6ef3bc50e92a98c0c033a67954e1753ae486a3a42dda235fb8dcec",
+     "github_digest": null,
+     "digest_result": "no maker-published checksum; size matches source metadata, own sha256 recorded",
+     "download": "downloaded",
+     "variant": "shared Android 11 v1.20 package for RG353M / RG353P / RG353V (English version)",
+     "archive_listing": {
+      "entry_count": 1,
+      "top_level_names": [
+       "update.img"
+      ],
+      "first_entries": [
+       "update.img"
+      ]
+     },
+     "transfer_zip": null
+    }
+   ],
+   "excluded_source_assets": [],
+   "split": null,
+   "notes": "SHARED PACKAGE: one Android 11 v1.20 package for RG353M, RG353P and RG353V (maker label 'General', English version). Not listed for RG353PS/RG353VS. No release date is shown by the maker.",
+   "release_url": "https://github.com/KristopherTadlock/thimsy-firmware/releases/tag/anbernic-rg353/android-1-20",
+   "release_id": 505474326,
+   "release_assets": [
+    {
+     "name": "provenance.json",
+     "size": 4208,
+     "sha256": "2cc033e66f5a61982bb3cd1fdbed41664b400bbba8431a1530a224278072f04b"
+    },
+    {
+     "name": "RG353-Android-V1.20.rar",
+     "size": 1205811940,
+     "sha256": "c8b3a2639e6ef3bc50e92a98c0c033a67954e1753ae486a3a42dda235fb8dcec"
+    },
+    {
+     "name": "SHA256SUMS.txt",
+     "size": 91,
+     "sha256": "3c8a47d51b5b4d246690b3d7e9eac9e5f128f6c765410598eae458a0ca7dea39"
+    }
+   ],
+   "primary_sha256": "c8b3a2639e6ef3bc50e92a98c0c033a67954e1753ae486a3a42dda235fb8dcec"
+  },
+  {
+   "device": "anbernic-rg-rotate",
+   "device_name": "Anbernic RG Rotate",
+   "devices": [
+    "anbernic-rg-rotate"
+   ],
+   "os": "android",
+   "version": "1.44",
+   "version_slug": "1-44",
+   "release_tag": "anbernic-rg-rotate/android-1-44",
+   "release_title": "Anbernic RG Rotate \u2014 Android 1.44",
+   "source_url": "https://drive.google.com/drive/folders/1ycpwWTvehxPnAQ5VKle7MBrny9yS3fNC",
+   "source_page": "https://anbernic.com/pages/system-update",
+   "publisher": "maker",
+   "retrieved_date": "2026-12-31",
+   "timezone": "America/Los_Angeles",
+   "latest_verification": {
+    "date": "2026-12-31",
+    "timezone": "America/Los_Angeles",
+    "method": "Anbernic system-update page re-fetched 2026-12-31 and prior folder listing re-checked; quota retry batch 15. Anbernic system-update page re-fetched in full 2026-12-30; device section label and Drive folder link compared with PR #1; Drive folder and step subfolders listed in full via embedded folder view",
+    "listing_url": "https://anbernic.com/pages/system-update",
+    "newest_seen": "1.44",
+    "evidence": "Maker page section lists 'RG ROTATE -V1.44' linking Drive folder 1ycpwWTvehxPnAQ5VKle7MBrny9yS3fNC; folder contains exactly: subfolder ota_V1.43_to_V1.44 (update.zip) plus GradeUp.txt at folder root. No newer version listed for this device. UPDATE-ONLY: no maker full package for the newest version; third-party full packages exist for some T820 devices (TheGammaSqueeze-linked, maker origin unproven) and are NOT included. Batch 13 re-check 2026-12-31: maker listing re-checked (Anbernic system-update page fetched 2026-12-31; GPD/AYANEO listings unchanged from batch 11/12 verification); newest still 1.44, same Drive file IDs; quota retry only."
+   },
+   "package_type": "update-only",
+   "source_metadata_recheck_at_download": {
+    "method": "Google Drive download endpoint range request (filename/size from Content-Disposition/Content-Range)",
+    "files": {
+     "1-kpRTPpfVNQFZlsKVlQv09wa7B8wvss4": {
+      "drive_id": "1-kpRTPpfVNQFZlsKVlQv09wa7B8wvss4",
+      "filename": "update.zip",
+      "size": 24639584,
+      "content_type": "application/octet-stream",
+      "last_modified": "Tue, 23 Jun 2026 06:12:01 GMT",
+      "http_status": 206,
+      "content_disposition": "attachment; filename=\"update.zip\"",
+      "content_range": "bytes 0-0/24639584"
+     },
+     "12qOH2-jmGvOlXddFB9VHn1OkmYAfUtFN": {
+      "drive_id": "12qOH2-jmGvOlXddFB9VHn1OkmYAfUtFN",
+      "filename": "GradeUp.txt",
+      "size": 168,
+      "content_type": "application/octet-stream",
+      "last_modified": "Tue, 23 Jun 2026 06:11:52 GMT",
+      "http_status": 206,
+      "content_disposition": "attachment; filename=\"GradeUp.txt\"",
+      "content_range": "bytes 0-0/168"
+     }
+    }
+   },
+   "published_checksum": null,
+   "integrity": "sha256 + byte size computed on laptop after download; size compared with source metadata; maker-published checksum compared where one exists (see published_checksum); archive contents listed (names only) for device/version and ROM-contents identity; nothing executed",
+   "manifest_check": null,
+   "contents_gate": null,
+   "files": [
+    {
+     "original_filename": "update.zip",
+     "local_filename": "anbernic-rg-rotate-v1-43-to-v1-44-update.zip",
+     "ota_metadata": {
+      "META-INF/com/android/metadata": "ota-property-files=payload_metadata.bin:3451:261182,payload.bin:3451:24633029,payload_properties.txt:24636538:154,care_map.pb:2727:677,metadata:69:728,metadata.pb:865:1767                \nota-required-cache=0\nota-streaming-property-files=payload.bin:3451:24633029,payload_properties.txt:24636538:154,care_map.pb:2727:677,metadata:69:728,metadata.pb:865:1767                  \nota-type=AB\npost-build=UNISOC/ums512_1h10_Natv/ums512_1h10:12/SP1A.210812.016/24010:user/release-keys\npost-build-incremental=24010\npost-sdk-level=31\npost-security-patch-level=2022-07-05\npost-timestamp=1782008963\npre-build=UNISOC/ums512_1h10_Natv/ums512_1h10:12/SP1A.210812.016/19514:user/release-keys\npre-build-incremental=19514\npre-device=ums512_1h10\n",
+      "payload_properties.txt": "FILE_HASH=8A+3QiSZZyF/naqOGOldK8eo6w5zToVt4frLs6IiO2M=\nFILE_SIZE=24633029\nMETADATA_HASH=f4iOJh/BZvPfKSjaRMPs67HYA4C8H0ZISEFk0rJ3qno=\nMETADATA_SIZE=260915\n",
+      "has_payload_bin": true,
+      "entry_names_sample": [
+       "META-INF/com/android/metadata",
+       "META-INF/com/android/metadata.pb",
+       "apex_info.pb",
+       "care_map.pb",
+       "payload.bin",
+       "payload_properties.txt",
+       "META-INF/com/android/otacert"
+      ]
+     },
+     "release_asset_name": "anbernic-rg-rotate-v1-43-to-v1-44-update.zip",
+     "source_url": "https://drive.google.com/file/d/1-kpRTPpfVNQFZlsKVlQv09wa7B8wvss4/view",
+     "drive_id": "1-kpRTPpfVNQFZlsKVlQv09wa7B8wvss4",
+     "size": 24639584,
+     "sha256": "dd71385ca77d39eef16ceaa0412e7f247f47be5f85f94138dcfccb6e15faa6ec",
+     "github_digest": null,
+     "digest_result": "no maker-published checksum; size matches source metadata, own sha256 recorded",
+     "download": "downloaded",
+     "variant": "UPDATE step V1.43 -> V1.44 (requires V1.43)",
+     "archive_listing": {
+      "entry_count": 7,
+      "top_level_names": [
+       "META-INF",
+       "apex_info.pb",
+       "care_map.pb",
+       "payload.bin",
+       "payload_properties.txt"
+      ],
+      "first_entries": [
+       "META-INF\\com\\android\\metadata",
+       "META-INF\\com\\android\\metadata.pb",
+       "apex_info.pb",
+       "care_map.pb",
+       "payload.bin",
+       "payload_properties.txt",
+       "META-INF\\com\\android\\otacert"
+      ]
+     },
+     "transfer_zip": null
+    },
+    {
+     "original_filename": "GradeUp.txt",
+     "local_filename": "anbernic-rg-rotate-v1-43-to-v1-44-GradeUp.txt",
+     "ota_metadata": {},
+     "release_asset_name": "anbernic-rg-rotate-v1-43-to-v1-44-GradeUp.txt",
+     "source_url": "https://drive.google.com/file/d/12qOH2-jmGvOlXddFB9VHn1OkmYAfUtFN/view",
+     "drive_id": "12qOH2-jmGvOlXddFB9VHn1OkmYAfUtFN",
+     "size": 168,
+     "sha256": "340481c65f9c773644bb83d0da864a92a1303f2b71d53cc6c21e3fae10356f01",
+     "github_digest": null,
+     "digest_result": "no maker-published checksum; size matches source metadata, own sha256 recorded",
+     "download": "downloaded",
+     "variant": "maker upgrade instructions",
+     "archive_listing": null,
+     "transfer_zip": null
+    }
+   ],
+   "excluded_source_assets": [],
+   "split": null,
+   "notes": "UPDATE-ONLY. Single step ota_V1.43_to_V1.44; no earlier maker chain in folder.",
+   "release_url": "https://github.com/KristopherTadlock/thimsy-firmware/releases/tag/anbernic-rg-rotate/android-1-44",
+   "release_id": 505534582,
+   "release_assets": [
+    {
+     "name": "anbernic-rg-rotate-v1-43-to-v1-44-GradeUp.txt",
+     "size": 168,
+     "sha256": "340481c65f9c773644bb83d0da864a92a1303f2b71d53cc6c21e3fae10356f01"
+    },
+    {
+     "name": "anbernic-rg-rotate-v1-43-to-v1-44-update.zip",
+     "size": 24639584,
+     "sha256": "dd71385ca77d39eef16ceaa0412e7f247f47be5f85f94138dcfccb6e15faa6ec"
+    },
+    {
+     "name": "provenance.json",
+     "size": 6471,
+     "sha256": "ddab4f3378880722c8d93dcdc0b8ae7ce66ac41d3d3b99315294fdccab6b087c"
+    },
+    {
+     "name": "SHA256SUMS.txt",
+     "size": 225,
+     "sha256": "6368d04cb90dfa843a060abc630ca6c6332a589ec3e916ed496463651e253842"
+    }
+   ],
+   "primary_sha256": "dd71385ca77d39eef16ceaa0412e7f247f47be5f85f94138dcfccb6e15faa6ec"
+  },
+  {
+   "device": "anbernic-rg351",
+   "device_name": "Anbernic RG351P / RG351M",
+   "devices": [
+    "anbernic-rg351m",
+    "anbernic-rg351p"
+   ],
+   "os": "linux",
+   "version": "3.8.2",
+   "version_slug": "3-8-2",
+   "release_tag": "anbernic-rg351/linux-3-8-2",
+   "release_title": "Anbernic RG351P / RG351M \u2014 Linux 3.8.2",
+   "source_url": "https://drive.google.com/file/d/10rKW18APD-tiW25t_netMum6Srp69ynU/view",
+   "source_page": "https://anbernic.com/pages/system-update",
+   "publisher": "maker",
+   "retrieved_date": "2026-12-31",
+   "timezone": "America/Los_Angeles",
+   "latest_verification": {
+    "date": "2026-12-31",
+    "timezone": "America/Los_Angeles",
+    "method": "Maker listing re-checked 2026-12-31 (Anbernic system-update page where applicable); quota retry batch 15. Anbernic system-update page re-fetched 2026-12-31; Drive folder/file resolved via embedded folder view / range probe",
+    "listing_url": "https://anbernic.com/pages/system-update",
+    "newest_seen": "3.8.2EN-4GB-231014 (no game data)",
+    "evidence": "Maker page section 'RG351P/RG351M System image -3.8.2EN-4GB-231014 (no game data)' links Drive file 10rKW18APD-tiW25t_netMum6Srp69ynU, resolved 2026-12-31 'RG351P3.8.2-EN4GB-231014.rar' 775,150,034 B. One image for RG351P and RG351M; maker states no game data, contents gate still applied."
+   },
+   "package_type": "full",
+   "source_metadata_recheck_at_download": {
+    "method": "Google Drive download endpoint range request (filename/size from Content-Disposition/Content-Range)",
+    "files": {
+     "10rKW18APD-tiW25t_netMum6Srp69ynU": {
+      "drive_id": "10rKW18APD-tiW25t_netMum6Srp69ynU",
+      "filename": "RG351P3.8.2-EN4GB-231014.rar",
+      "size": 775150034,
+      "content_type": "application/octet-stream",
+      "last_modified": "Tue, 09 Jan 2024 08:33:15 GMT",
+      "http_status": 206,
+      "content_disposition": "attachment; filename=\"RG351P3.8.2-EN4GB-231014.rar\"",
+      "content_range": "bytes 0-0/775150034"
+     }
+    }
+   },
+   "published_checksum": null,
+   "integrity": "sha256 + byte size computed on laptop after download; size compared with source metadata; maker-published checksum compared where one exists (see published_checksum); archive contents listed (names only) for device/version and ROM-contents identity; nothing executed",
+   "manifest_check": null,
+   "contents_gate": {
+    "method": "7z extract to staging (listing only, nothing executed, extracted copy deleted), 7z list partitions/files, ROM extension scan",
+    "extracted": [
+     {
+      "from": "RG351P3.8.2-EN4GB-231014.rar",
+      "files": [
+       {
+        "name": "RG351P3.8.2-EN4GB-231014.IMG",
+        "size": 3965190144
+       }
+      ]
+     }
+    ],
+    "images": [
+     {
+      "name": "RG351P3.8.2-EN4GB-231014.IMG",
+      "size": 3965190144,
+      "7z_rc": 0,
+      "entry_count": 3,
+      "file_count": 3,
+      "sample_paths": [
+       "0.fat",
+       "1.img",
+       "2.fat"
+      ]
+     }
+    ],
+    "partition_scans": [
+     {
+      "image": "RG351P3.8.2-EN4GB-231014.IMG",
+      "partitions": [
+       {
+        "index": 1,
+        "type": "0xc",
+        "start_lba": 32768,
+        "sectors": 1048576,
+        "size": 536870912,
+        "fs_magic": "FAT16",
+        "summary": {
+         "file_count": 12,
+         "dir_count": 4,
+         "top_dirs": [
+          "EXTLINUX",
+          "System Volume Information"
+         ],
+         "root_files": [
+          "rk3326-odroidgo2-linux-v11.dtb",
+          "BOOT.INI",
+          "rk3326-odroidgo2-linux.dtb",
+          "KERNEL",
+          "SYSTEM",
+          "KERNEL.MD5",
+          "SYSTEM.MD5"
+         ],
+         "ext_histogram_top": [
+          [
+           ".conf",
+           3
+          ],
+          [
+           "(none)",
+           3
+          ],
+          [
+           ".dtb",
+           2
+          ],
+          [
+           ".md5",
+           2
+          ],
+          [
+           ".ini",
+           1
+          ],
+          [
+           ".dat",
+           1
+          ]
+         ],
+         "suspected_rom_count": 0,
+         "suspected_rom_sample": [],
+         "suspected_rom_bytes": 0,
+         "total_file_bytes": 508524194
+        },
+        "all_files_sample": [
+         {
+          "path": "rk3326-odroidgo2-linux-v11.dtb",
+          "size": 87450
+         },
+         {
+          "path": "EXTLINUX/extlinux.conf",
+          "size": 227
+         },
+         {
+          "path": "EXTLINUX/rk3326-odroidgo2-linux.dtb.conf",
+          "size": 223
+         },
+         {
+          "path": "EXTLINUX/rk3326-odroidgo2-linux-v11.dtb.conf",
+          "size": 227
+         },
+         {
+          "path": "BOOT.INI",
+          "size": 389
+         },
+         {
+          "path": "rk3326-odroidgo2-linux.dtb",
+          "size": 87070
+         },
+         {
+          "path": "KERNEL",
+          "size": 18745352
+         },
+         {
+          "path": "SYSTEM",
+          "size": 489603072
+         },
+         {
+          "path": "KERNEL.MD5",
+          "size": 48
+         },
+         {
+          "path": "SYSTEM.MD5",
+          "size": 48
+         },
+         {
+          "path": "System Volume Information/WPSettings.dat",
+          "size": 12
+         },
+         {
+          "path": "System Volume Information/IndexerVolumeGuid",
+          "size": 76
+         }
+        ],
+        "system_squashfs": {
+         "system_size": 489603072,
+         "magic": "hsqs",
+         "entry_count": 12764,
+         "top_level": [
+          "bin",
+          "dev",
+          "ee_arch",
+          "emuelec",
+          "etc",
+          "etc\\avahi",
+          "etc\\avahi\\avahi-daemon.conf",
+          "etc\\avahi\\hosts",
+          "etc\\avahi\\services",
+          "etc\\avahi\\services\\sftp-ssh.service",
+          "etc\\bindresvport.blacklist",
+          "etc\\connman",
+          "etc\\connman\\main.conf",
+          "etc\\dbus-1",
+          "etc\\dbus-1\\session.conf",
+          "etc\\dbus-1\\system.conf",
+          "etc\\dbus-1\\system.d",
+          "etc\\dbus-1\\system.d\\avahi-dbus.conf",
+          "etc\\dbus-1\\system.d\\connman-vpn-dbus.conf",
+          "etc\\dbus-1\\system.d\\connman.conf",
+          "etc\\dbus-1\\system.d\\dbus-wpa_supplicant.conf",
+          "etc\\dbus-1\\system.d\\pulseaudio-system.conf",
+          "etc\\e2scrub.conf",
+          "etc\\emulationstation",
+          "etc\\emulationstation\\themes",
+          "etc\\ethertypes",
+          "etc\\fluidsynth",
+          "etc\\fluidsynth\\fluidsynth.conf",
+          "etc\\fonts",
+          "etc\\fonts\\conf.d",
+          "etc\\fonts\\conf.d\\05-kodi-fonts.conf",
+          "etc\\fonts\\conf.d\\10-hinting-slight.conf",
+          "etc\\fonts\\conf.d\\10-scale-bitmap-fonts.conf",
+          "etc\\fonts\\conf.d\\20-unhint-small-vera.conf",
+          "etc\\fonts\\conf.d\\30-metric-aliases.conf",
+          "etc\\fonts\\conf.d\\40-nonlatin.conf",
+          "etc\\fonts\\conf.d\\45-generic.conf",
+          "etc\\fonts\\conf.d\\45-latin.conf",
+          "etc\\fonts\\conf.d\\49-sansserif.conf",
+          "etc\\fonts\\conf.d\\50-user.conf"
+         ],
+         "roms_entries": [],
+         "roms_entry_count": 0,
+         "sample": [
+          "bin",
+          "dev",
+          "ee_arch",
+          "emuelec",
+          "etc",
+          "flash",
+          "lib",
+          "media",
+          "proc",
+          "run",
+          "sbin",
+          "storage",
+          "sys",
+          "tmp",
+          "usr",
+          "var",
+          "etc\\avahi",
+          "etc\\bindresvport.blacklist",
+          "etc\\connman",
+          "etc\\dbus-1",
+          "etc\\e2scrub.conf",
+          "etc\\emulationstation",
+          "etc\\ethertypes",
+          "etc\\fluidsynth",
+          "etc\\fonts",
+          "etc\\fstab",
+          "etc\\gai.conf",
+          "etc\\group",
+          "etc\\host.conf",
+          "etc\\hostname"
+         ]
+        }
+       },
+       {
+        "index": 2,
+        "type": "0x83",
+        "start_lba": 1081344,
+        "sectors": 3112961,
+        "size": 1593836032,
+        "fs_magic": "ext",
+        "summary": {
+         "file_count": 3627,
+         "dir_count": 570,
+         "top_dirs": [
+          ".cache",
+          ".config",
+          ".ssh",
+          ".tmp",
+          ".update",
+          "assets",
+          "backup",
+          "cores",
+          "database",
+          "joypads",
+          "lost+found",
+          "overlays",
+          "playlists",
+          "remappings",
+          "roms",
+          "savefiles",
+          "savestates",
+          "screenshots",
+          "shaders",
+          "system",
+          "thumbnails"
+         ],
+         "root_files": [
+          ".emulationstation",
+          "newcfg"
+         ],
+         "ext_histogram_top": [
+          [
+           ".png",
+           1836
+          ],
+          [
+           ".svg",
+           384
+          ],
+          [
+           ".xml",
+           323
+          ],
+          [
+           ".so",
+           278
+          ],
+          [
+           ".jpg",
+           143
+          ],
+          [
+           ".ini",
+           101
+          ],
+          [
+           ".bin",
+           93
+          ],
+          [
+           "(none)",
+           82
+          ],
+          [
+           ".sh",
+           59
+          ],
+          [
+           ".mo",
+           25
+          ],
+          [
+           ".po",
+           25
+          ],
+          [
+           ".po~",
+           25
+          ],
+          [
+           ".txt",
+           21
+          ],
+          [
+           ".pal",
+           21
+          ],
+          [
+           ".cfg",
+           20
+          ],
+          [
+           ".fsh",
+           20
+          ],
+          [
+           ".conf",
+           19
+          ],
+          [
+           ".pgf",
+           18
+          ],
+          [
+           ".ttf",
+           14
+          ],
+          [
+           ".ico",
+           13
+          ],
+          [
+           ".bmp",
+           10
+          ],
+          [
+           ".wav",
+           9
+          ],
+          [
+           ".dat",
+           9
+          ],
+          [
+           ".vsh",
+           9
+          ],
+          [
+           ".sample",
+           7
+          ]
+         ],
+         "suspected_rom_count": 0,
+         "suspected_rom_sample": [],
+         "suspected_rom_bytes": 0,
+         "total_file_bytes": 331665907
+        },
+        "all_files_sample": [
+         {
+          "path": ".cache/systemd-machine-id",
+          "size": 33
+         },
+         {
+          "path": ".cache/swapfile",
+          "size": 134217728
+         },
+         {
+          "path": ".cache/services/avahi.conf",
+          "size": 0
+         },
+         {
+          "path": ".cache/services/samba.conf",
+          "size": 174
+         },
+         {
+          "path": ".cache/services/sshd.conf",
+          "size": 0
+         },
+         {
+          "path": ".cache/connman/settings",
+          "size": 68
+         },
+         {
+          "path": ".cache/ssh/ssh_host_ecdsa_key.pub",
+          "size": 172
+         },
+         {
+          "path": ".cache/ssh/ssh_host_rsa_key",
+          "size": 2590
+         },
+         {
+          "path": ".cache/ssh/ssh_host_rsa_key.pub",
+          "size": 564
+         },
+         {
+          "path": ".cache/ssh/ssh_host_dsa_key",
+          "size": 1369
+         },
+         {
+          "path": ".cache/ssh/ssh_host_dsa_key.pub",
+          "size": 600
+         },
+         {
+          "path": ".cache/ssh/ssh_host_ecdsa_key",
+          "size": 505
+         },
+         {
+          "path": ".cache/ssh/ssh_host_ed25519_key",
+          "size": 399
+         },
+         {
+          "path": ".cache/ssh/ssh_host_ed25519_key.pub",
+          "size": 92
+         },
+         {
+          "path": ".cache/shadow",
+          "size": 231
+         },
+         {
+          "path": ".cache/random.data",
+          "size": 2048
+         },
+         {
+          "path": ".cache/timezone",
+          "size": 23
+         },
+         {
+          "path": ".config/EE_VERSION",
+          "size": 13
+         },
+         {
+          "path": ".config/SDL-GameControllerDB/gamecontrollerdb.txt",
+          "size": 171090
+         },
+         {
+          "path": ".config/amiberry/capsimg.so",
+          "size": 28
+         },
+         {
+          "path": ".config/amiberry/conf/AmigaA1200-default.uae",
+          "size": 3409
+         },
+         {
+          "path": ".config/amiberry/conf/AmigaA500-default.uae",
+          "size": 3371
+         },
+         {
+          "path": ".config/amiberry/conf/adfdir.conf",
+          "size": 1322
+         },
+         {
+          "path": ".config/amiberry/controller",
+          "size": 12
+         },
+         {
+          "path": ".config/amiberry/data/35floppy.ico",
+          "size": 1406
+         },
+         {
+          "path": ".config/amiberry/data/AmigaTopaz.ttf",
+          "size": 31724
+         },
+         {
+          "path": ".config/amiberry/data/amiberry-logo.png",
+          "size": 102430
+         },
+         {
+          "path": ".config/amiberry/data/amiberry.png",
+          "size": 47270
+         },
+         {
+          "path": ".config/amiberry/data/amigainfo.ico",
+          "size": 1406
+         },
+         {
+          "path": ".config/amiberry/data/chip.ico",
+          "size": 318
+         },
+         {
+          "path": ".config/amiberry/data/controller.png",
+          "size": 665
+         },
+         {
+          "path": ".config/amiberry/data/cpu.ico",
+          "size": 318
+         },
+         {
+          "path": ".config/amiberry/data/cursor-x2.bmp",
+          "size": 7882
+         },
+         {
+          "path": ".config/amiberry/data/cursor.bmp",
+          "size": 2006
+         },
+         {
+          "path": ".config/amiberry/data/delete.png",
+          "size": 597
+         },
+         {
+          "path": ".config/amiberry/data/drive.ico",
+          "size": 1406
+         },
+         {
+          "path": ".config/amiberry/data/expansion.ico",
+          "size": 1406
+         },
+         {
+          "path": ".config/amiberry/data/file.ico",
+          "size": 318
+         },
+         {
+          "path": ".config/amiberry/data/joystick.ico",
+          "size": 1406
+         },
+         {
+          "path": ".config/amiberry/data/misc.ico",
+          "size": 1406
+         },
+         {
+          "path": ".config/amiberry/data/paths.ico",
+          "size": 318
+         },
+         {
+          "path": ".config/amiberry/data/quickstart.ico",
+          "size": 1406
+         },
+         {
+          "path": ".config/amiberry/data/savestate.png",
+          "size": 528
+         },
+         {
+          "path": ".config/amiberry/data/screen.ico",
+          "size": 1406
+         },
+         {
+          "path": ".config/amiberry/data/sound.ico",
+          "size": 1406
+         },
+         {
+          "path": ".config/amiberry/kickstarts",
+          "size": 18
+         },
+         {
+          "path": ".config/amiberry/savestates/dir.txt",
+          "size": 37
+         },
+         {
+          "path": ".config/amiberry/screenshots/dir.txt",
+          "size": 49
+         },
+         {
+          "path": ".config/amiberry/whdboot/WHDLoad",
+          "size": 144902
+         },
+         {
+          "path": ".config/amiberry/whdboot/boot-data.zip",
+          "size": 692922
+         },
+         {
+          "path": ".config/amiberry/whdboot/game-data/whdload_db.xml",
+          "size": 4769497
+         },
+         {
+          "path": ".config/amiberry/whdboot/save-data/Autoboots/foo.txt",
+          "size": 1
+         },
+         {
+          "path": ".config/amiberry/whdboot/save-data/Debugs/foo.txt",
+          "size": 1
+         },
+         {
+          "path": ".config/amiberry/whdboot/save-data/Kickstarts/foo.txt",
+          "size": 1
+         },
+         {
+          "path": ".config/amiberry/whdboot/save-data/Kickstarts/kick33180.A500.RTB",
+          "size": 3882
+         },
+         {
+          "path": ".config/amiberry/whdboot/save-data/Kickstarts/kick33192.A500.RTB",
+          "size": 3882
+         },
+         {
+          "path": ".config/amiberry/whdboot/save-data/Kickstarts/kick34005.A500.RTB",
+          "size": 4020
+         },
+         {
+          "path": ".config/amiberry/whdboot/save-data/Kickstarts/kick40063.A600.RTB",
+          "size": 5000
+         },
+         {
+          "path": ".config/amiberry/whdboot/save-data/Kickstarts/kick40068.A1200.RTB",
+          "size": 5008
+         },
+         {
+          "path": ".config/amiberry/whdboot/save-data/Kickstarts/kick40068.A4000.RTB",
+          "size": 4976
+         },
+         {
+          "path": ".config/amiberry/whdboot/save-data/Savegames/foo.txt",
+          "size": 1
+         },
+         {
+          "path": ".config/asound.conf",
+          "size": 232
+         },
+         {
+          "path": ".config/autostart.sh",
+          "size": 2922
+         },
+         {
+          "path": ".config/custom_start.sh",
+          "size": 1137
+         },
+         {
+          "path": ".config/dosbox/dosbox-SDL2-MT32.conf",
+          "size": 17226
+         },
+         {
+          "path": ".config/dosbox/dosbox-SDL2.conf",
+          "size": 17251
+         },
+         {
+          "path": ".config/dosbox/dosbox-SVN.conf",
+          "size": 19817
+         },
+         {
+          "path": ".config/emuelec/bezels/arcademap.cfg",
+          "size": 426314
+         },
+         {
+          "path": ".config/emuelec/bezels/settings.ini",
+          "size": 282
+         },
+         {
+          "path": ".config/emuelec/bin/CGeniusExe",
+          "size": 2927192
+         },
+         {
+          "path": ".config/emuelec/bin/CharisSILB.ttf",
+          "size": 1602332
+         },
+         {
+          "path": ".config/emuelec/bin/VVVVVV",
+          "size": 1950832
+         },
+         {
+          "path": ".config/emuelec/bin/bs",
+          "size": 125112
+         },
+         {
+          "path": ".config/emuelec/bin/devilutionx",
+          "size": 1460900
+         },
+         {
+          "path": ".config/emuelec/bin/hode",
+          "size": 306532
+         },
+         {
+          "path": ".config/emuelec/bin/hode.ini",
+          "size": 759
+         },
+         {
+          "path": ".config/emuelec/bin/input-test-sdl-2",
+          "size": 14460
+         },
+         {
+          "path": ".config/emuelec/bin/joy2key.py",
+          "size": 8722
+         },
+         {
+          "path": ".config/emuelec/bin/jslisten",
+          "size": 26556
+         },
+         {
+          "path": ".config/emuelec/bin/opentyrian",
+          "size": 523900
+         }
+        ]
+       },
+       {
+        "index": 3,
+        "type": "0xc",
+        "start_lba": 4194305,
+        "sectors": 3550207,
+        "size": 1817705984,
+        "fs_magic": "FAT32",
+        "summary": {
+         "file_count": 4,
+         "dir_count": 4,
+         "top_dirs": [
+          "System Volume Information",
+          "bezels"
+         ],
+         "root_files": [],
+         "ext_histogram_top": [
+          [
+           ".png",
+           3
+          ],
+          [
+           ".cfg",
+           1
+          ]
+         ],
+         "suspected_rom_count": 0,
+         "suspected_rom_sample": [],
+         "suspected_rom_bytes": 0,
+         "total_file_bytes": 622856
+        },
+        "all_files_sample": [
+         {
+          "path": "bezels/EmuELEC-1080.png",
+          "size": 199673
+         },
+         {
+          "path": "bezels/EmuELEC-1080_sl.png",
+          "size": 223839
+         },
+         {
+          "path": "bezels/EmuELEC-1080_sl_1px.png",
+          "size": 199248
+         },
+         {
+          "path": "bezels/default.cfg",
+          "size": 96
+         }
+        ],
+        "system_squashfs": null
+       }
+      ],
+      "files_listed": 3643,
+      "suspected_roms": [],
+      "suspected_rom_count": 0
+     }
+    ],
+    "total_files_listed": 3647,
+    "suspected_roms": [],
+    "suspected_rom_count": 0
+   },
+   "files": [
+    {
+     "original_filename": "RG351P3.8.2-EN4GB-231014.rar",
+     "local_filename": "RG351P3.8.2-EN4GB-231014.rar",
+     "ota_metadata": {},
+     "release_asset_name": "RG351P3.8.2-EN4GB-231014.rar",
+     "source_url": "https://drive.google.com/file/d/10rKW18APD-tiW25t_netMum6Srp69ynU/view",
+     "drive_id": "10rKW18APD-tiW25t_netMum6Srp69ynU",
+     "size": 775150034,
+     "sha256": "307f4b1861d9f6acef55f33e0dad9287479a01ced5d7bbc85c893d2053f48cb1",
+     "github_digest": null,
+     "digest_result": "no maker-published checksum; size matches source metadata, own sha256 recorded",
+     "download": "downloaded-range",
+     "variant": "shared RG351P/RG351M Linux image 3.8.2EN-4GB (no game data per maker)",
+     "archive_listing": {
+      "entry_count": 1,
+      "top_level_names": [
+       "RG351P3.8.2-EN4GB-231014.IMG"
+      ],
+      "first_entries": [
+       "RG351P3.8.2-EN4GB-231014.IMG"
+      ]
+     },
+     "transfer_zip": null
+    }
+   ],
+   "excluded_source_assets": [],
+   "split": null,
+   "notes": "Shared RG351P/RG351M Linux system image 3.8.2EN 4GB, maker states no game data; contents ROM gate applied before publish. Contents gate: extracted image listed 3647 files across partitions (names/sizes only, nothing executed, extracted copy deleted); suspected game ROM count 0.",
+   "release_url": "https://github.com/KristopherTadlock/thimsy-firmware/releases/tag/anbernic-rg351/linux-3-8-2",
+   "release_id": 505540482,
+   "release_assets": [
+    {
+     "name": "provenance.json",
+     "size": 20432,
+     "sha256": "ceb16704310b89e559c3fe937f75ff1a3ddcdc0c0f32b9f50792e6515480096b"
+    },
+    {
+     "name": "RG351P3.8.2-EN4GB-231014.rar",
+     "size": 775150034,
+     "sha256": "307f4b1861d9f6acef55f33e0dad9287479a01ced5d7bbc85c893d2053f48cb1"
+    },
+    {
+     "name": "SHA256SUMS.txt",
+     "size": 96,
+     "sha256": "2af63a775b546a5f40c089c885c8ac0c5fec6a2fd814199e230f77ffeb53a2d0"
+    }
+   ],
+   "primary_sha256": "307f4b1861d9f6acef55f33e0dad9287479a01ced5d7bbc85c893d2053f48cb1"
+  },
+  {
+   "device": "anbernic-rg351v",
+   "device_name": "Anbernic RG351V",
+   "devices": [
+    "anbernic-rg351v"
+   ],
+   "os": "linux",
+   "version": "3.8.2",
+   "version_slug": "3-8-2",
+   "release_tag": "anbernic-rg351v/linux-3-8-2",
+   "release_title": "Anbernic RG351V \u2014 Linux 3.8.2",
+   "source_url": "https://drive.google.com/drive/folders/1p_a635SBafhq08jCU7JFS9JZ3jSTW0xy",
+   "source_page": "https://anbernic.com/pages/system-update",
+   "publisher": "maker",
+   "retrieved_date": "2026-12-31",
+   "timezone": "America/Los_Angeles",
+   "latest_verification": {
+    "date": "2026-12-31",
+    "timezone": "America/Los_Angeles",
+    "method": "Maker listing re-checked 2026-12-31 (Anbernic system-update page where applicable); quota retry batch 15. Anbernic system-update page re-fetched 2026-12-31; Drive folder/file resolved via embedded folder view / range probe",
+    "listing_url": "https://anbernic.com/pages/system-update",
+    "newest_seen": "RG351-EN_3.8.2-4GB-230304",
+    "evidence": "Maker page 'RG 351V System image' links Drive folder 1p_a635SBafhq08jCU7JFS9JZ3jSTW0xy; folder listed 2026-12-31 contains exactly RG351-EN_3.8.2-4GB-230304.rar 1,773,861,392 B."
+   },
+   "package_type": "full",
+   "source_metadata_recheck_at_download": {
+    "method": "Google Drive download endpoint range request (filename/size from Content-Disposition/Content-Range)",
+    "files": {
+     "1zBNbp5Q0FJ-oLGl1YdiWNI0gOZDDBkwk": {
+      "drive_id": "1zBNbp5Q0FJ-oLGl1YdiWNI0gOZDDBkwk",
+      "filename": "RG351-EN_3.8.2-4GB-230304.rar",
+      "size": 1773861392,
+      "content_type": "application/octet-stream",
+      "last_modified": "Fri, 10 Mar 2023 11:22:01 GMT",
+      "http_status": 206,
+      "content_disposition": "attachment; filename=\"RG351-EN_3.8.2-4GB-230304.rar\"",
+      "content_range": "bytes 0-0/1773861392"
+     }
+    }
+   },
+   "published_checksum": null,
+   "integrity": "sha256 + byte size computed on laptop after download; size compared with source metadata; maker-published checksum compared where one exists (see published_checksum); archive contents listed (names only) for device/version and ROM-contents identity; nothing executed",
+   "manifest_check": null,
+   "contents_gate": {
+    "method": "7z extract to staging (listing only, nothing executed, extracted copy deleted), 7z list partitions/files, ROM extension scan",
+    "extracted": [
+     {
+      "from": "RG351-EN_3.8.2-4GB-230304.rar",
+      "files": [
+       {
+        "name": "RG351-EN_3.8.2-4GB-230304.img",
+        "size": 3904897024
+       }
+      ]
+     }
+    ],
+    "images": [
+     {
+      "name": "RG351-EN_3.8.2-4GB-230304.img",
+      "size": 3904897024,
+      "7z_rc": 0,
+      "entry_count": 3,
+      "file_count": 3,
+      "sample_paths": [
+       "0.fat",
+       "1.img",
+       "2.fat"
+      ]
+     }
+    ],
+    "partition_scans": [
+     {
+      "image": "RG351-EN_3.8.2-4GB-230304.img",
+      "partitions": [
+       {
+        "index": 1,
+        "type": "0xc",
+        "start_lba": 32768,
+        "sectors": 1048576,
+        "size": 536870912,
+        "fs_magic": "FAT16",
+        "summary": {
+         "file_count": 14,
+         "dir_count": 4,
+         "top_dirs": [
+          "EXTLINUX",
+          "System Volume Information"
+         ],
+         "root_files": [
+          "rk3326-odroidgo2-linux-v11.dtb",
+          "BOOT.INI",
+          "rk3326-anbernic-st7703.dtb",
+          "rk3326-odroidgo2-linux.dtb",
+          "KERNEL",
+          "SYSTEM",
+          "KERNEL.MD5",
+          "SYSTEM.MD5"
+         ],
+         "ext_histogram_top": [
+          [
+           ".conf",
+           4
+          ],
+          [
+           ".dtb",
+           3
+          ],
+          [
+           "(none)",
+           3
+          ],
+          [
+           ".md5",
+           2
+          ],
+          [
+           ".ini",
+           1
+          ],
+          [
+           ".dat",
+           1
+          ]
+         ],
+         "suspected_rom_count": 0,
+         "suspected_rom_sample": [],
+         "suspected_rom_bytes": 0,
+         "total_file_bytes": 501786769
+        },
+        "all_files_sample": [
+         {
+          "path": "rk3326-odroidgo2-linux-v11.dtb",
+          "size": 87927
+         },
+         {
+          "path": "EXTLINUX/extlinux.conf",
+          "size": 227
+         },
+         {
+          "path": "EXTLINUX/rk3326-odroidgo2-linux.dtb.conf",
+          "size": 223
+         },
+         {
+          "path": "EXTLINUX/rk3326-odroidgo2-linux-v11.dtb.conf",
+          "size": 227
+         },
+         {
+          "path": "EXTLINUX/rk3326-anbernic-st7703.dtb.conf",
+          "size": 223
+         },
+         {
+          "path": "BOOT.INI",
+          "size": 498
+         },
+         {
+          "path": "rk3326-anbernic-st7703.dtb",
+          "size": 87134
+         },
+         {
+          "path": "rk3326-odroidgo2-linux.dtb",
+          "size": 87686
+         },
+         {
+          "path": "KERNEL",
+          "size": 18747400
+         },
+         {
+          "path": "SYSTEM",
+          "size": 482775040
+         },
+         {
+          "path": "KERNEL.MD5",
+          "size": 48
+         },
+         {
+          "path": "SYSTEM.MD5",
+          "size": 48
+         },
+         {
+          "path": "System Volume Information/WPSettings.dat",
+          "size": 12
+         },
+         {
+          "path": "System Volume Information/IndexerVolumeGuid",
+          "size": 76
+         }
+        ],
+        "system_squashfs": {
+         "system_size": 482775040,
+         "magic": "hsqs",
+         "entry_count": 12769,
+         "top_level": [
+          "bin",
+          "dev",
+          "ee_arch",
+          "emuelec",
+          "etc",
+          "etc\\avahi",
+          "etc\\avahi\\avahi-daemon.conf",
+          "etc\\avahi\\hosts",
+          "etc\\avahi\\services",
+          "etc\\avahi\\services\\sftp-ssh.service",
+          "etc\\bindresvport.blacklist",
+          "etc\\connman",
+          "etc\\connman\\main.conf",
+          "etc\\dbus-1",
+          "etc\\dbus-1\\session.conf",
+          "etc\\dbus-1\\system.conf",
+          "etc\\dbus-1\\system.d",
+          "etc\\dbus-1\\system.d\\avahi-dbus.conf",
+          "etc\\dbus-1\\system.d\\connman-vpn-dbus.conf",
+          "etc\\dbus-1\\system.d\\connman.conf",
+          "etc\\dbus-1\\system.d\\dbus-wpa_supplicant.conf",
+          "etc\\dbus-1\\system.d\\pulseaudio-system.conf",
+          "etc\\e2scrub.conf",
+          "etc\\emulationstation",
+          "etc\\emulationstation\\themes",
+          "etc\\ethertypes",
+          "etc\\fluidsynth",
+          "etc\\fluidsynth\\fluidsynth.conf",
+          "etc\\fonts",
+          "etc\\fonts\\conf.d",
+          "etc\\fonts\\conf.d\\05-kodi-fonts.conf",
+          "etc\\fonts\\conf.d\\10-hinting-slight.conf",
+          "etc\\fonts\\conf.d\\10-scale-bitmap-fonts.conf",
+          "etc\\fonts\\conf.d\\20-unhint-small-vera.conf",
+          "etc\\fonts\\conf.d\\30-metric-aliases.conf",
+          "etc\\fonts\\conf.d\\40-nonlatin.conf",
+          "etc\\fonts\\conf.d\\45-generic.conf",
+          "etc\\fonts\\conf.d\\45-latin.conf",
+          "etc\\fonts\\conf.d\\49-sansserif.conf",
+          "etc\\fonts\\conf.d\\50-user.conf"
+         ],
+         "roms_entries": [],
+         "roms_entry_count": 0,
+         "sample": [
+          "bin",
+          "dev",
+          "ee_arch",
+          "emuelec",
+          "etc",
+          "flash",
+          "lib",
+          "media",
+          "proc",
+          "run",
+          "sbin",
+          "storage",
+          "sys",
+          "tmp",
+          "usr",
+          "var",
+          "etc\\avahi",
+          "etc\\bindresvport.blacklist",
+          "etc\\connman",
+          "etc\\dbus-1",
+          "etc\\e2scrub.conf",
+          "etc\\emulationstation",
+          "etc\\ethertypes",
+          "etc\\fluidsynth",
+          "etc\\fonts",
+          "etc\\fstab",
+          "etc\\gai.conf",
+          "etc\\group",
+          "etc\\host.conf",
+          "etc\\hostname"
+         ]
+        }
+       },
+       {
+        "index": 2,
+        "type": "0x83",
+        "start_lba": 1081344,
+        "sectors": 3112961,
+        "size": 1593836032,
+        "fs_magic": "ext",
+        "summary": {
+         "file_count": 5134,
+         "dir_count": 606,
+         "top_dirs": [
+          ".cache",
+          ".config",
+          ".ssh",
+          ".tmp",
+          ".update",
+          "assets",
+          "backup",
+          "cores",
+          "database",
+          "joypads",
+          "lost+found",
+          "overlays",
+          "playlists",
+          "remappings",
+          "roms",
+          "savefiles",
+          "savestates",
+          "screenshots",
+          "shaders",
+          "system",
+          "thumbnails"
+         ],
+         "root_files": [
+          ".emulationstation",
+          "newcfg"
+         ],
+         "ext_histogram_top": [
+          [
+           ".png",
+           1568
+          ],
+          [
+           ".cht",
+           1497
+          ],
+          [
+           ".jpg",
+           411
+          ],
+          [
+           ".svg",
+           384
+          ],
+          [
+           ".xml",
+           323
+          ],
+          [
+           ".so",
+           278
+          ],
+          [
+           ".ini",
+           101
+          ],
+          [
+           ".bin",
+           93
+          ],
+          [
+           "(none)",
+           82
+          ],
+          [
+           ".sh",
+           60
+          ],
+          [
+           ".mo",
+           25
+          ],
+          [
+           ".po",
+           25
+          ],
+          [
+           ".po~",
+           25
+          ],
+          [
+           ".txt",
+           21
+          ],
+          [
+           ".pal",
+           21
+          ],
+          [
+           ".cfg",
+           20
+          ],
+          [
+           ".fsh",
+           20
+          ],
+          [
+           ".conf",
+           19
+          ],
+          [
+           ".pgf",
+           18
+          ],
+          [
+           ".ttf",
+           14
+          ],
+          [
+           ".ico",
+           13
+          ],
+          [
+           ".bmp",
+           10
+          ],
+          [
+           ".wav",
+           9
+          ],
+          [
+           ".dat",
+           9
+          ],
+          [
+           ".vsh",
+           9
+          ]
+         ],
+         "suspected_rom_count": 0,
+         "suspected_rom_sample": [],
+         "suspected_rom_bytes": 0,
+         "total_file_bytes": 342348902
+        },
+        "all_files_sample": [
+         {
+          "path": ".cache/systemd-machine-id",
+          "size": 33
+         },
+         {
+          "path": ".cache/swapfile",
+          "size": 134217728
+         },
+         {
+          "path": ".cache/services/avahi.conf",
+          "size": 0
+         },
+         {
+          "path": ".cache/services/samba.conf",
+          "size": 0
+         },
+         {
+          "path": ".cache/services/sshd.conf",
+          "size": 0
+         },
+         {
+          "path": ".cache/connman/settings",
+          "size": 68
+         },
+         {
+          "path": ".cache/ssh/ssh_host_ecdsa_key.pub",
+          "size": 172
+         },
+         {
+          "path": ".cache/ssh/ssh_host_rsa_key",
+          "size": 2590
+         },
+         {
+          "path": ".cache/ssh/ssh_host_rsa_key.pub",
+          "size": 564
+         },
+         {
+          "path": ".cache/ssh/ssh_host_dsa_key",
+          "size": 1373
+         },
+         {
+          "path": ".cache/ssh/ssh_host_dsa_key.pub",
+          "size": 600
+         },
+         {
+          "path": ".cache/ssh/ssh_host_ecdsa_key",
+          "size": 505
+         },
+         {
+          "path": ".cache/ssh/ssh_host_ed25519_key",
+          "size": 399
+         },
+         {
+          "path": ".cache/ssh/ssh_host_ed25519_key.pub",
+          "size": 92
+         },
+         {
+          "path": ".cache/shadow",
+          "size": 231
+         },
+         {
+          "path": ".cache/random.data",
+          "size": 2048
+         },
+         {
+          "path": ".cache/timezone",
+          "size": 23
+         },
+         {
+          "path": "playlists/logs/mGBA/014 C \u9f99\u73e0\u5927\u5192\u9669.lrtl",
+          "size": 87
+         },
+         {
+          "path": "database/cht/SFC/003.Q\u7248\u6c99\u7f57\u66fc\u86c7parodius_ra.cht",
+          "size": 290
+         },
+         {
+          "path": "database/cht/SFC/008.SD\u82f1\u96c4\u4e4b\u6311\u6218\u2162_ra.cht",
+          "size": 1417
+         },
+         {
+          "path": "database/cht/SFC/012.\u963f\u62c9\u4e01\u795e\u706f_ra.cht",
+          "size": 260
+         },
+         {
+          "path": "database/cht/SFC/020.\u8759\u8760\u4fa0\u4e0e\u7f57\u5bbe\u6c49_ra.cht",
+          "size": 626
+         },
+         {
+          "path": "database/cht/SFC/026.\u8d85\u7ea7\u739b\u4e3d\u5965\u5927\u5168_ra.cht",
+          "size": 524
+         },
+         {
+          "path": "database/cht/SFC/030.\u8d85\u7ea7\u5b9e\u51b5\u8db3\u74032_ra.cht",
+          "size": 191
+         },
+         {
+          "path": "database/cht/SFC/053.\u591a\u62c9\u57fa\u4e9a776_ra.cht",
+          "size": 493086
+         },
+         {
+          "path": "database/cht/SFC/062.\u683c\u6597\u5c11\u5e74\u7ec4_ra.cht",
+          "size": 2507
+         },
+         {
+          "path": "database/cht/SFC/065.\u53e4\u5927\u9646\u7269\u8bed2_ra.cht",
+          "size": 11978
+         },
+         {
+          "path": "database/cht/SFC/070.\u8352\u91ce\u4e4b\u67aa_ra.cht",
+          "size": 1931
+         },
+         {
+          "path": "database/cht/SFC/074.\u9ec4\u9f99\u4e4b\u8033_ra.cht",
+          "size": 260
+         },
+         {
+          "path": "database/cht/SFC/087.\u91d1\u5c5e\u6218\u58eb_ra.cht",
+          "size": 517
+         },
+         {
+          "path": "database/cht/SFC/106.\u9b54\u88c5\u673a\u795e_ra.cht",
+          "size": 61459
+         },
+         {
+          "path": "database/cht/SFC/107.\u7267\u573a\u7269\u8bed_ra.cht",
+          "size": 716
+         },
+         {
+          "path": "database/cht/SFC/113.\u524d\u7ebf\u4efb\u52a1\u4e4b\u67aa\u4e4b\u5371\u673a_ra.cht",
+          "size": 1283
+         },
+         {
+          "path": "database/cht/SFC/114.\u70ed\u8840\u786c\u6d3e_ra.cht",
+          "size": 574
+         },
+         {
+          "path": "database/cht/SFC/126.\u6740\u624b\u5b66\u5802_ra.cht",
+          "size": 374
+         },
+         {
+          "path": "database/cht/SFC/137.\u5b9e\u51b5Q\u7248\u6c99\u7f57\u66fc\u86c7PARODIUS_ra.cht",
+          "size": 1191
+         },
+         {
+          "path": "database/cht/SFC/152.\u5c0f\u4e38\u5b50\u4e4b\u5357\u56fd\u5192\u9669_ra.cht",
+          "size": 615
+         },
+         {
+          "path": "database/cht/SFC/153.\u65b0SD\u6218\u56fd\u4f20\u4e4b\u5927\u5c06\u519b\u5217\u4f20_ra.cht",
+          "size": 1138
+         },
+         {
+          "path": "database/cht/SFC/172.\u70b8\u5f39\u4eba5_ra.cht",
+          "size": 741
+         },
+         {
+          "path": "database/cht/SFC/178.\u6b63\u4e49\u6218\u58eb_ra.cht",
+          "size": 397
+         },
+         {
+          "path": "database/cht/SFC/184.\u4f8f\u7f57\u7eaa\u516c\u56ed2_ra.cht",
+          "size": 314
+         },
+         {
+          "path": "database/cht/SFC/013.\u963f\u857e\u838e2_ra.cht",
+          "size": 2249
+         },
+         {
+          "path": "database/cht/SFC/011.SD\u82f1\u96c4\u4e4b\u6311\u6218-\u8fce\u795e\u796d_ra.cht",
+          "size": 2719
+         },
+         {
+          "path": "database/cht/SFC/025.\u8d85\u7ea7\u9a6c\u91cc\u59653_ra.cht",
+          "size": 463
+         },
+         {
+          "path": "database/cht/SFC/033.\u8d85\u9b54\u754c\u6751_ra.cht",
+          "size": 2184
+         },
+         {
+          "path": "database/cht/SFC/035.\u4f20\u8bf4\u6218\u58eb_ra.cht",
+          "size": 1006
+         },
+         {
+          "path": "database/cht/SFC/051.\u4e01\u4e01\u5728\u897f\u85cf_ra.cht",
+          "size": 324
+         },
+         {
+          "path": "database/cht/SFC/056.\u6076\u9b54\u5c11\u5e74III_ra.cht",
+          "size": 367
+         },
+         {
+          "path": "database/cht/SFC/064.\u53e4\u57ce\u6551\u7f8e_ra.cht",
+          "size": 440
+         },
+         {
+          "path": "database/cht/SFC/067.\u9ed1\u6c34\u6d77\u76d7_ra.cht",
+          "size": 416
+         },
+         {
+          "path": "database/cht/SFC/088.\u7cbe\u7075\u6218\u58eb_ra.cht",
+          "size": 296
+         },
+         {
+          "path": "database/cht/SFC/102.\u7c73\u8001\u9f20&\u5510\u8001\u9e2dIII_ra.cht",
+          "size": 1676
+         },
+         {
+          "path": "database/cht/SFC/104.\u9b54\u754c\u6751 \u7eb9\u7ae0\u7bc7_ra.cht",
+          "size": 803
+         },
+         {
+          "path": "database/cht/SFC/105.\u9b54\u795e\u8f6c\u751f2_ra.cht",
+          "size": 152303
+         },
+         {
+          "path": "database/cht/SFC/115.\u70ed\u8840\u4e4b\u633d\u6b4c_ra.cht",
+          "size": 232
+         },
+         {
+          "path": "database/cht/SFC/149.\u94c1\u94a9\u8239\u957f_ra.cht",
+          "size": 905
+         },
+         {
+          "path": "database/cht/SFC/151.\u897f\u90e8\u725b\u4ed4_ra.cht",
+          "size": 99
+         },
+         {
+          "path": "database/cht/SFC/038.\u5927\u8d1d\u517d\u7269\u8bed2_ra.cht",
+          "size": 96
+         },
+         {
+          "path": "database/cht/SFC/027.\u8d85\u7ea7\u5192\u9669\u5c9b\u4e8c\u4ee3(J)_ra.cht",
+          "size": 401
+         },
+         {
+          "path": "database/cht/SFC/018.\u7206\u71c3\u6218\u673a-\u6b27_ra.cht",
+          "size": 328
+         },
+         {
+          "path": "database/cht/SFC/045.\u5927\u91d1\u521a\u2162_ra.cht",
+          "size": 352
+         },
+         {
+          "path": "database/cht/SFC/023.\u8d85\u7ea7\u9b42\u6597\u7f57IV_ra.cht",
+          "size": 2271
+         },
+         {
+          "path": "database/cht/SFC/029.\u8d85\u7ea7\u4e09\u56fd\u5fd72_ra.cht",
+          "size": 18597
+         },
+         {
+          "path": "database/cht/SFC/046.\u5730\u5e95\u9b54\u795e_ra.cht",
+          "size": 810
+         },
+         {
+          "path": "database/cht/SFC/048.\u7b2c4\u6b21\u8d85\u7ea7\u673a\u5668\u4eba\u5927\u6218_ra.cht",
+          "size": 14177
+         },
+         {
+          "path": "database/cht/SFC/049.\u7535\u7cbe_ra.cht",
+          "size": 1314
+         },
+         {
+          "path": "database/cht/SFC/058.\u98de\u9f99\u5728\u5929_ra.cht",
+          "size": 166
+         },
+         {
+          "path": "database/cht/SFC/071.\u7687\u5bb6\u9a91\u58eb\u56e22_ra.cht",
+          "size": 38161
+         },
+         {
+          "path": "database/cht/SFC/078.\u706b\u7130\u4e4b\u7eb9\u7ae0-\u5723\u6218\u7cfb\u8c311-5\u7ae0_ra.cht",
+          "size": 315676
+         },
+         {
+          "path": "database/cht/SFC/080.\u673a\u52a8\u8b66\u5bdf_ra.cht",
+          "size": 774
+         },
+         {
+          "path": "database/cht/SFC/081.\u673a\u5668\u4eba\u5927\u6218EX_ra.cht",
+          "size": 289
+         },
+         {
+          "path": "database/cht/SFC/097.\u6d1b\u514b\u4eba X3_ra.cht",
+          "size": 744
+         },
+         {
+          "path": "database/cht/SFC/103.\u68c9\u82b1\u5c0f\u9b54\u5973_ra.cht",
+          "size": 3232
+         },
+         {
+          "path": "database/cht/SFC/146.\u5929\u5730\u53cc\u96c4_ra.cht",
+          "size": 1024
+         },
+         {
+          "path": "database/cht/SFC/148.\u5929\u5916\u9b54\u5883_ra.cht",
+          "size": 326
+         },
+         {
+          "path": "database/cht/SFC/157.\u8000\u5947\u5927\u5192\u9669_ra.cht",
+          "size": 347
+         },
+         {
+          "path": "database/cht/SFC/158.\u4f0a\u82cf3_ra.cht",
+          "size": 436
+         },
+         {
+          "path": "database/cht/SFC/166.\u5e7d\u6e38\u767d\u4e661_ra.cht",
+          "size": 983
+         },
+         {
+          "path": "database/cht/SFC/173.\u6218\u6597\u8eb2\u907f\u74032_ra.cht",
+          "size": 16209
+         },
+         {
+          "path": "database/cht/SFC/175.\u6218\u533a88 AREA88_ra.cht",
+          "size": 890
+         }
+        ]
+       },
+       {
+        "index": 3,
+        "type": "0xc",
+        "start_lba": 4194305,
+        "sectors": 3432447,
+        "size": 1757412864,
+        "fs_magic": "FAT32",
+        "summary": {
+         "file_count": 7,
+         "dir_count": 5,
+         "top_dirs": [
+          "System Volume Information",
+          "bezels",
+          "gba"
+         ],
+         "root_files": [],
+         "ext_histogram_top": [
+          [
+           ".png",
+           3
+          ],
+          [
+           ".cfg",
+           1
+          ],
+          [
+           ".dat",
+           1
+          ],
+          [
+           "(none)",
+           1
+          ],
+          [
+           ".xml",
+           1
+          ]
+         ],
+         "suspected_rom_count": 0,
+         "suspected_rom_sample": [],
+         "suspected_rom_bytes": 0,
+         "total_file_bytes": 623237
+        },
+        "all_files_sample": [
+         {
+          "path": "bezels/EmuELEC-1080.png",
+          "size": 199673
+         },
+         {
+          "path": "bezels/EmuELEC-1080_sl.png",
+          "size": 223839
+         },
+         {
+          "path": "bezels/EmuELEC-1080_sl_1px.png",
+          "size": 199248
+         },
+         {
+          "path": "bezels/default.cfg",
+          "size": 96
+         },
+         {
+          "path": "System Volume Information/WPSettings.dat",
+          "size": 12
+         },
+         {
+          "path": "System Volume Information/IndexerVolumeGuid",
+          "size": 76
+         },
+         {
+          "path": "gba/gamelist.xml",
+          "size": 293
+         }
+        ],
+        "system_squashfs": null
+       }
+      ],
+      "files_listed": 5155,
+      "suspected_roms": [],
+      "suspected_rom_count": 0
+     }
+    ],
+    "total_files_listed": 5159,
+    "suspected_roms": [],
+    "suspected_rom_count": 0
+   },
+   "files": [
+    {
+     "original_filename": "RG351-EN_3.8.2-4GB-230304.rar",
+     "local_filename": "RG351-EN_3.8.2-4GB-230304.rar",
+     "ota_metadata": {},
+     "release_asset_name": "RG351-EN_3.8.2-4GB-230304.rar",
+     "source_url": "https://drive.google.com/file/d/1zBNbp5Q0FJ-oLGl1YdiWNI0gOZDDBkwk/view",
+     "drive_id": "1zBNbp5Q0FJ-oLGl1YdiWNI0gOZDDBkwk",
+     "size": 1773861392,
+     "sha256": "343064bc76ab70693a7833c1f6bbdfc8b615988fdc54e15ecc632dc2c0f92d30",
+     "github_digest": null,
+     "digest_result": "no maker-published checksum; size matches source metadata, own sha256 recorded",
+     "download": "downloaded",
+     "variant": "RG351V Linux image 3.8.2-4GB",
+     "archive_listing": {
+      "entry_count": 1,
+      "top_level_names": [
+       "RG351-EN_3.8.2-4GB-230304.img"
+      ],
+      "first_entries": [
+       "RG351-EN_3.8.2-4GB-230304.img"
+      ]
+     },
+     "transfer_zip": null
+    }
+   ],
+   "excluded_source_assets": [],
+   "split": null,
+   "notes": "RG351V Linux system image 3.8.2 EN 4GB; contents ROM gate applied. Contents gate: extracted image listed 5159 files across partitions (names/sizes only, nothing executed, extracted copy deleted); suspected game ROM count 0.",
+   "release_url": "https://github.com/KristopherTadlock/thimsy-firmware/releases/tag/anbernic-rg351v/linux-3-8-2",
+   "release_id": 505538171,
+   "release_assets": [
+    {
+     "name": "provenance.json",
+     "size": 22259,
+     "sha256": "f40a64e7cde57255f251a4c7ce02251e8c22f8692d869505079d63d9fb3c25f1"
+    },
+    {
+     "name": "RG351-EN_3.8.2-4GB-230304.rar",
+     "size": 1773861392,
+     "sha256": "343064bc76ab70693a7833c1f6bbdfc8b615988fdc54e15ecc632dc2c0f92d30"
+    },
+    {
+     "name": "SHA256SUMS.txt",
+     "size": 97,
+     "sha256": "6609cc9c6f2f98ae9129ed29e03cddaa8bed4bc9a40696a519fe784255175510"
+    }
+   ],
+   "primary_sha256": "343064bc76ab70693a7833c1f6bbdfc8b615988fdc54e15ecc632dc2c0f92d30"
+  },
+  {
+   "device": "anbernic-rg503",
+   "device_name": "Anbernic RG503",
+   "devices": [
+    "anbernic-rg503"
+   ],
+   "os": "linux",
+   "version": "20221102",
+   "version_slug": "20221102",
+   "release_tag": "anbernic-rg503/linux-20221102",
+   "release_title": "Anbernic RG503 \u2014 Linux 20221102",
+   "source_url": "https://drive.google.com/drive/folders/1YC-sQ43j3Y55vP8H_mQz3RrWOwHtmw_H",
+   "source_page": "https://anbernic.com/pages/system-update",
+   "publisher": "maker",
+   "retrieved_date": "2026-12-31",
+   "timezone": "America/Los_Angeles",
+   "latest_verification": {
+    "date": "2026-12-31",
+    "timezone": "America/Los_Angeles",
+    "method": "Maker listing re-checked 2026-12-31 (Anbernic system-update page where applicable); quota retry batch 15. Anbernic system-update page re-fetched 2026-12-31; Drive folder/file resolved via embedded folder view / range probe",
+    "listing_url": "https://anbernic.com/pages/system-update",
+    "newest_seen": "RG503-64 Bit System B EN-20221102",
+    "evidence": "Maker page section 'RG503-64 Bit System B EN-20221102 (English)' links folder 1YC-sQ43j3Y55vP8H_mQz3RrWOwHtmw_H; listed 2026-12-31 exactly anbernic-rg503-31-20221102.img.gz 2,422,215,769 B."
+   },
+   "package_type": "full",
+   "source_metadata_recheck_at_download": {
+    "method": "Google Drive download endpoint range request (filename/size from Content-Disposition/Content-Range)",
+    "files": {
+     "1tD2u8gGQMwTVQilaAiCND_lZU9fQEaKw": {
+      "drive_id": "1tD2u8gGQMwTVQilaAiCND_lZU9fQEaKw",
+      "filename": "anbernic-rg503-31-20221102.img.gz",
+      "size": 2422215769,
+      "content_type": "application/octet-stream",
+      "last_modified": "Sat, 05 Nov 2022 06:46:50 GMT",
+      "http_status": 206,
+      "content_disposition": "attachment; filename=\"anbernic-rg503-31-20221102.img.gz\"",
+      "content_range": "bytes 0-0/2422215769"
+     }
+    }
+   },
+   "published_checksum": null,
+   "integrity": "sha256 + byte size computed on laptop after download; size compared with source metadata; maker-published checksum compared where one exists (see published_checksum); archive contents listed (names only) for device/version and ROM-contents identity; nothing executed",
+   "manifest_check": null,
+   "contents_gate": {
+    "method": "7z extract to staging (listing only, nothing executed, extracted copy deleted), 7z list partitions/files, ROM extension scan",
+    "extracted": [
+     {
+      "from": "anbernic-rg503-31-20221102.img.gz",
+      "files": [
+       {
+        "name": "anbernic-rg503-31-20221102.img",
+        "size": 4311744512
+       }
+      ]
+     }
+    ],
+    "images": [
+     {
+      "name": "anbernic-rg503-31-20221102.img",
+      "size": 4311744512,
+      "7z_rc": 2,
+      "entry_count": 3,
+      "file_count": 3,
+      "sample_paths": [
+       "0.uboot.img",
+       "1.resource.img",
+       "2.ANBERNIC.img"
+      ]
+     }
+    ],
+    "partition_scans": [
+     {
+      "image": "anbernic-rg503-31-20221102.img",
+      "partitions": [
+       {
+        "index": 1,
+        "type": "0xc",
+        "start_lba": 32768,
+        "sectors": 6291456,
+        "size": 3221225472,
+        "fs_magic": "FAT32",
+        "summary": {
+         "file_count": 22,
+         "dir_count": 7,
+         "top_dirs": [
+          "BOOT",
+          "EXTLINUX",
+          "TOOLS"
+         ],
+         "root_files": [
+          "UBOOT.IMG",
+          "asound.state",
+          "BOOTB",
+          "anbernic-boot.conf",
+          "ASOUNDRC"
+         ],
+         "ext_histogram_top": [
+          [
+           "(none)",
+           4
+          ],
+          [
+           ".dll",
+           4
+          ],
+          [
+           ".dtb",
+           2
+          ],
+          [
+           ".sys",
+           2
+          ],
+          [
+           ".exe",
+           2
+          ],
+          [
+           ".conf",
+           2
+          ],
+          [
+           ".img",
+           1
+          ],
+          [
+           ".state",
+           1
+          ],
+          [
+           ".gz",
+           1
+          ],
+          [
+           ".txt",
+           1
+          ],
+          [
+           ".cat",
+           1
+          ],
+          [
+           ".inf",
+           1
+          ]
+         ],
+         "suspected_rom_count": 0,
+         "suspected_rom_sample": [],
+         "suspected_rom_bytes": 0,
+         "total_file_bytes": 2468949080
+        },
+        "all_files_sample": [
+         {
+          "path": "UBOOT.IMG",
+          "size": 16777216
+         },
+         {
+          "path": "asound.state",
+          "size": 1889
+         },
+         {
+          "path": "BOOT/LINUX",
+          "size": 25376776
+         },
+         {
+          "path": "BOOT/INITRD.GZ",
+          "size": 418695
+         },
+         {
+          "path": "BOOT/RK3566.DTB",
+          "size": 117656
+         },
+         {
+          "path": "BOOT/DTB/rk3566-rg503.dtb",
+          "size": 117656
+         },
+         {
+          "path": "BOOT/ANBERNIC",
+          "size": 2418778112
+         },
+         {
+          "path": "BOOTB",
+          "size": 0
+         },
+         {
+          "path": "TOOLS/btrfs_on_windows/README.TXT",
+          "size": 1117
+         },
+         {
+          "path": "TOOLS/btrfs_on_windows/BTRFS.CAT",
+          "size": 15226
+         },
+         {
+          "path": "TOOLS/btrfs_on_windows/X86/UBTRFS.DLL",
+          "size": 495880
+         },
+         {
+          "path": "TOOLS/btrfs_on_windows/X86/BTRFS.SYS",
+          "size": 1051080
+         },
+         {
+          "path": "TOOLS/btrfs_on_windows/X86/shellbtrfs.dll",
+          "size": 1337432
+         },
+         {
+          "path": "TOOLS/btrfs_on_windows/X86/MKBTRFS.EXE",
+          "size": 447464
+         },
+         {
+          "path": "TOOLS/btrfs_on_windows/X64/UBTRFS.DLL",
+          "size": 612336
+         },
+         {
+          "path": "TOOLS/btrfs_on_windows/X64/BTRFS.SYS",
+          "size": 1136040
+         },
+         {
+          "path": "TOOLS/btrfs_on_windows/X64/shellbtrfs.dll",
+          "size": 1677368
+         },
+         {
+          "path": "TOOLS/btrfs_on_windows/X64/MKBTRFS.EXE",
+          "size": 582960
+         },
+         {
+          "path": "TOOLS/btrfs_on_windows/BTRFS.INF",
+          "size": 2830
+         },
+         {
+          "path": "anbernic-boot.conf",
+          "size": 512
+         },
+         {
+          "path": "ASOUNDRC",
+          "size": 636
+         },
+         {
+          "path": "EXTLINUX/extlinux.conf",
+          "size": 199
+         }
+        ],
+        "system_squashfs": null
+       },
+       {
+        "index": 2,
+        "type": "0x83",
+        "start_lba": 6324224,
+        "sectors": 2097152,
+        "size": 1073741824,
+        "fs_magic": "ext",
+        "summary": {
+         "file_count": 0,
+         "dir_count": 1,
+         "top_dirs": [
+          "lost+found"
+         ],
+         "root_files": [],
+         "ext_histogram_top": [],
+         "suspected_rom_count": 0,
+         "suspected_rom_sample": [],
+         "suspected_rom_bytes": 0,
+         "total_file_bytes": 0
+        },
+        "all_files_sample": []
+       }
+      ],
+      "files_listed": 22,
+      "suspected_roms": [],
+      "suspected_rom_count": 0
+     }
+    ],
+    "total_files_listed": 26,
+    "suspected_roms": [],
+    "suspected_rom_count": 0
+   },
+   "files": [
+    {
+     "original_filename": "anbernic-rg503-31-20221102.img.gz",
+     "local_filename": "anbernic-rg503-31-20221102.img.gz",
+     "ota_metadata": {},
+     "release_asset_name": "anbernic-rg503-31-20221102.img.gz",
+     "source_url": "https://drive.google.com/file/d/1tD2u8gGQMwTVQilaAiCND_lZU9fQEaKw/view",
+     "drive_id": "1tD2u8gGQMwTVQilaAiCND_lZU9fQEaKw",
+     "size": 2422215769,
+     "sha256": "648e963e55d517128f76b3b6c0cb24d9528ec16778697fe4afc0b598708ee34a",
+     "github_digest": null,
+     "digest_result": "no maker-published checksum; size matches source metadata, own sha256 recorded",
+     "download": "downloaded",
+     "variant": "RG503 Linux System B EN 20221102 image",
+     "archive_listing": {
+      "entry_count": 1,
+      "top_level_names": [
+       "anbernic-rg503-31-20221102.img"
+      ],
+      "first_entries": [
+       "anbernic-rg503-31-20221102.img"
+      ]
+     },
+     "transfer_zip": null,
+     "split_parts": [
+      {
+       "name": "anbernic-rg503-31-20221102.img.gz.part001",
+       "size": 1992294400,
+       "sha256": "e63add1982211aaaaab8835992492e15e7d4281845b477cb1ed20c6436f06b1b"
+      },
+      {
+       "name": "anbernic-rg503-31-20221102.img.gz.part002",
+       "size": 429921369,
+       "sha256": "ba3ab092f694c7776775ea98c535dae5e2dd621f0a65144da3190ab85318e7c0"
+      }
+     ]
+    }
+   ],
+   "excluded_source_assets": [],
+   "split": {
+    "part_size_bytes": 1992294400,
+    "method": "plain concatenation in part order"
+   },
+   "notes": "RG503 64-bit Linux System B EN 20221102; contents ROM gate applied. Contents gate: extracted image listed 26 files across partitions (names/sizes only, nothing executed, extracted copy deleted); suspected game ROM count 0.",
+   "release_url": "https://github.com/KristopherTadlock/thimsy-firmware/releases/tag/anbernic-rg503/linux-20221102",
+   "release_id": 505550984,
+   "release_assets": [
+    {
+     "name": "anbernic-rg503-31-20221102.img.gz.part001",
+     "size": 1992294400,
+     "sha256": "e63add1982211aaaaab8835992492e15e7d4281845b477cb1ed20c6436f06b1b"
+    },
+    {
+     "name": "anbernic-rg503-31-20221102.img.gz.part002",
+     "size": 429921369,
+     "sha256": "ba3ab092f694c7776775ea98c535dae5e2dd621f0a65144da3190ab85318e7c0"
+    },
+    {
+     "name": "provenance.json",
+     "size": 8768,
+     "sha256": "16359260a5a1ad20a0f44fb867aae8d543b87576b70c2e6d45f37c275b2fdfa0"
+    },
+    {
+     "name": "SHA256SUMS.txt",
+     "size": 340,
+     "sha256": "acce2bbb6b7a2b1c646543830ef5d36ff592dde60b052d2472500eff0ee1c456"
+    }
+   ],
+   "primary_sha256": "648e963e55d517128f76b3b6c0cb24d9528ec16778697fe4afc0b598708ee34a"
   }
  ]
 }
