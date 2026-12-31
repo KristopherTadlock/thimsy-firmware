@@ -18372,6 +18372,2940 @@
     }
    ],
    "primary_sha256": "2d08d3481048c25bc098be6e3ff9966dac4e78bfbf52688bd6f6fc97e69d8041"
+  },
+  {
+   "device": "odroid-go",
+   "device_name": "ODROID-GO",
+   "devices": [
+    "odroid-go"
+   ],
+   "os": "other",
+   "version": "Go-Play 20181004",
+   "version_slug": "go-play-20181004",
+   "release_tag": "odroid-go/other-go-play-20181004",
+   "release_title": "ODROID-GO \u2014 Other Go-Play 20181004",
+   "source_url": "https://github.com/OtherCrashOverride/go-play/releases/tag/20181004",
+   "source_page": "https://github.com/OtherCrashOverride/go-play/releases",
+   "publisher": "maker-endorsed developer (OtherCrashOverride)",
+   "retrieved_date": "2026-12-31",
+   "timezone": "America/Los_Angeles",
+   "latest_verification": {
+    "date": "2026-12-31",
+    "timezone": "America/Los_Angeles",
+    "method": "GitHub release list checked 2026-12-31; Hardkernel ODROID-GO repo README link checked",
+    "listing_url": "https://github.com/OtherCrashOverride/go-play/releases",
+    "newest_seen": "20181004",
+    "evidence": "20181004 is latest of 11 releases, nothing newer since 2018. Hardkernel's hardkernel/ODROID-GO README links GO Play wiki/download pointing at OtherCrashOverride/go-play; Go-Play is factory-default launcher firmware by its original developer. Label: application/launcher firmware, separate from ODROID-GO device firmware 20181001. ROMs/BIOS live on user SD, not in .fw image."
+   },
+   "package_type": "full",
+   "source_metadata_recheck_at_download": {
+    "method": "Google Drive download endpoint range request (filename/size from Content-Disposition/Content-Range)",
+    "files": {
+     "Go-Play.fw": {
+      "url": "https://github.com/OtherCrashOverride/go-play/releases/download/20181004/Go-Play.fw",
+      "expected_size": 3471764,
+      "github_digest": null
+     }
+    }
+   },
+   "published_checksum": null,
+   "integrity": "sha256 + byte size computed on laptop after download; size compared with source metadata; maker-published checksum compared where one exists (see published_checksum); archive contents listed (names only) for device/version and ROM-contents identity; nothing executed",
+   "manifest_check": null,
+   "contents_gate": null,
+   "files": [
+    {
+     "original_filename": "Go-Play.fw",
+     "local_filename": "Go-Play.fw",
+     "ota_metadata": {},
+     "release_asset_name": "Go-Play.fw",
+     "source_url": "https://github.com/OtherCrashOverride/go-play/releases/download/20181004/Go-Play.fw",
+     "drive_id": null,
+     "size": 3471764,
+     "sha256": "f5d330c2b4af3f315dc1c6aa3ea8afdbbc8074fac13fe3f12312786bad8bd4ba",
+     "github_digest": null,
+     "digest_result": "no maker-published checksum; size matches source metadata, own sha256 recorded",
+     "download": "downloaded",
+     "variant": "Go-Play launcher firmware",
+     "archive_listing": null,
+     "transfer_zip": null
+    }
+   ],
+   "excluded_source_assets": [],
+   "split": null,
+   "notes": "Go-Play application/launcher firmware (not full-device image), by original developer OtherCrashOverride, maker-linked from Hardkernel ODROID-GO repo.",
+   "release_url": "https://github.com/KristopherTadlock/thimsy-firmware/releases/tag/odroid-go/other-go-play-20181004",
+   "release_id": 505256810,
+   "release_assets": [
+    {
+     "name": "Go-Play.fw",
+     "size": 3471764,
+     "sha256": "f5d330c2b4af3f315dc1c6aa3ea8afdbbc8074fac13fe3f12312786bad8bd4ba",
+     "github_digest": "sha256:f5d330c2b4af3f315dc1c6aa3ea8afdbbc8074fac13fe3f12312786bad8bd4ba"
+    },
+    {
+     "name": "SHA256SUMS.txt",
+     "size": 78,
+     "sha256": "2956d4f8ad4ef7b79ce304c07eaefbdebb391b70a80872faba78e8dd6c79a24d",
+     "github_digest": "sha256:2956d4f8ad4ef7b79ce304c07eaefbdebb391b70a80872faba78e8dd6c79a24d"
+    },
+    {
+     "name": "provenance.json",
+     "size": 2992,
+     "sha256": "d1327e9e58b70a012850934674d8b69076b06e1f06a9303665bbd7aec3fcd7e7",
+     "github_digest": "sha256:d1327e9e58b70a012850934674d8b69076b06e1f06a9303665bbd7aec3fcd7e7"
+    }
+   ],
+   "primary_sha256": "f5d330c2b4af3f315dc1c6aa3ea8afdbbc8074fac13fe3f12312786bad8bd4ba"
+  },
+  {
+   "device": "miyoo-mini-flip",
+   "device_name": "Miyoo Mini Flip",
+   "devices": [
+    "miyoo-mini-flip"
+   ],
+   "os": "linux",
+   "version": "261130",
+   "version_slug": "261130",
+   "release_tag": "miyoo-mini-flip/linux-261130",
+   "release_title": "Miyoo Mini Flip \u2014 Linux 261130",
+   "source_url": "https://drive.google.com/file/d/1hGzH4eV8K6vbDMCm2O4XTf2ZICrSBJvE/view",
+   "source_page": "https://lomiyoo.com/pages/firmware",
+   "publisher": "maker",
+   "retrieved_date": "2026-12-31",
+   "timezone": "America/Los_Angeles",
+   "latest_verification": {
+    "date": "2026-12-31",
+    "timezone": "America/Los_Angeles",
+    "method": "Miyoo firmware page HTML fetched on laptop 2026-12-31 (Drive ID present in page hrefs); Drive file name confirmed",
+    "listing_url": "https://lomiyoo.com/pages/firmware",
+    "newest_seen": "261130",
+    "evidence": "Maker page links Drive 1hGzH4eV8K6vbDMCm2O4XTf2ZICrSBJvE; file '261130 Firmware.rar'. Supersedes 20251001; nothing newer found. .img internal-memory update package type per maker page."
+   },
+   "package_type": "update",
+   "source_metadata_recheck_at_download": {
+    "method": "Google Drive download endpoint range request (filename/size from Content-Disposition/Content-Range)",
+    "files": {
+     "1hGzH4eV8K6vbDMCm2O4XTf2ZICrSBJvE": {
+      "drive_id": "1hGzH4eV8K6vbDMCm2O4XTf2ZICrSBJvE",
+      "filename": "261130 Firmware.rar",
+      "size": 15055561,
+      "content_type": "application/octet-stream",
+      "last_modified": "Tue, 01 Dec 2026 01:57:25 GMT",
+      "http_status": 206,
+      "content_disposition": "attachment; filename=\"261130 Firmware.rar\"",
+      "content_range": "bytes 0-0/15055561"
+     }
+    }
+   },
+   "published_checksum": null,
+   "integrity": "sha256 + byte size computed on laptop after download; size compared with source metadata; maker-published checksum compared where one exists (see published_checksum); archive contents listed (names only) for device/version and ROM-contents identity; nothing executed",
+   "manifest_check": null,
+   "contents_gate": {
+    "method": "7z extract to staging (listing only, nothing executed, extracted copy deleted), 7z list partitions/files, ROM extension scan",
+    "extracted": [
+     {
+      "from": "261130 Firmware.rar",
+      "files": [
+       {
+        "name": "miyoo285_fw.img",
+        "size": 16134168
+       }
+      ]
+     }
+    ],
+    "images": [
+     {
+      "name": "miyoo285_fw.img",
+      "size": 16134168,
+      "7z_rc": 2,
+      "entry_count": 0,
+      "file_count": 0,
+      "sample_paths": []
+     }
+    ],
+    "total_files_listed": 1,
+    "suspected_roms": [],
+    "suspected_rom_count": 0,
+    "gate_basis": "archive contains only small raw firmware .img file(s) ([{'name': 'miyoo285_fw.img', 'size': 16134168}]); no ROM files by name; image too small for a game library; filesystem listing not applicable to raw update image"
+   },
+   "files": [
+    {
+     "original_filename": "261130 Firmware.rar",
+     "local_filename": "261130 Firmware.rar",
+     "ota_metadata": {},
+     "release_asset_name": "261130.Firmware.rar",
+     "source_url": "https://drive.google.com/file/d/1hGzH4eV8K6vbDMCm2O4XTf2ZICrSBJvE/view",
+     "drive_id": "1hGzH4eV8K6vbDMCm2O4XTf2ZICrSBJvE",
+     "size": 15055561,
+     "sha256": "08a580a4b8d3dbe769599131ebecf58221635a034c27a93409d393b0623b1748",
+     "github_digest": null,
+     "digest_result": "no maker-published checksum; size matches source metadata, own sha256 recorded",
+     "download": "already-present",
+     "variant": "internal-memory firmware update",
+     "archive_listing": {
+      "entry_count": 1,
+      "top_level_names": [
+       "miyoo285_fw.img"
+      ],
+      "first_entries": [
+       "miyoo285_fw.img"
+      ]
+     },
+     "transfer_zip": null
+    }
+   ],
+   "excluded_source_assets": [],
+   "split": null,
+   "notes": "Internal-memory firmware update (.img type). Contents gate: extracted image listed 1 files across partitions (names/sizes only, nothing executed, extracted copy deleted); suspected game ROM count 0.",
+   "release_url": "https://github.com/KristopherTadlock/thimsy-firmware/releases/tag/miyoo-mini-flip/linux-261130",
+   "release_id": 505259078,
+   "release_assets": [
+    {
+     "name": "261130.Firmware.rar",
+     "size": 15055561,
+     "sha256": "08a580a4b8d3dbe769599131ebecf58221635a034c27a93409d393b0623b1748",
+     "github_digest": "sha256:08a580a4b8d3dbe769599131ebecf58221635a034c27a93409d393b0623b1748"
+    },
+    {
+     "name": "SHA256SUMS.txt",
+     "size": 87,
+     "sha256": "1b51a962f319483d726f71b6fa6acdcec196fbaa82014aa34ac8babedebb870f",
+     "github_digest": "sha256:1b51a962f319483d726f71b6fa6acdcec196fbaa82014aa34ac8babedebb870f"
+    },
+    {
+     "name": "provenance.json",
+     "size": 4018,
+     "sha256": "1b05d147608985283c9e97dd6e5411afee5ac3380cebc5ee7e548aa41c1eea75",
+     "github_digest": "sha256:1b05d147608985283c9e97dd6e5411afee5ac3380cebc5ee7e548aa41c1eea75"
+    }
+   ],
+   "primary_sha256": "08a580a4b8d3dbe769599131ebecf58221635a034c27a93409d393b0623b1748"
+  },
+  {
+   "device": "miyoo-mini-plus",
+   "device_name": "Miyoo Mini Plus",
+   "devices": [
+    "miyoo-mini-plus"
+   ],
+   "os": "linux",
+   "version": "0628 (202306282128)",
+   "version_slug": "0628-202306282128",
+   "release_tag": "miyoo-mini-plus/linux-0628-202306282128",
+   "release_title": "Miyoo Mini Plus \u2014 Linux 0628 (202306282128)",
+   "source_url": "https://drive.google.com/file/d/1GNSwiPOWEl2cLq2ZlK0jqDYIf5HMF0Mj/view",
+   "source_page": "https://lomiyoo.com/pages/firmware",
+   "publisher": "maker",
+   "retrieved_date": "2026-12-31",
+   "timezone": "America/Los_Angeles",
+   "latest_verification": {
+    "date": "2026-12-31",
+    "timezone": "America/Los_Angeles",
+    "method": "Miyoo firmware page HTML fetched 2026-12-31 (Drive ID in hrefs); guides corroborate 0628 newest stock",
+    "listing_url": "https://lomiyoo.com/pages/firmware",
+    "newest_seen": "0628 (202306282128)",
+    "evidence": "Maker page links Drive 1GNSwiPOWEl2cLq2ZlK0jqDYIf5HMF0Mj. 202306282128 remains reference stock version; no newer stock release found."
+   },
+   "package_type": "update",
+   "source_metadata_recheck_at_download": {
+    "method": "Google Drive download endpoint range request (filename/size from Content-Disposition/Content-Range)",
+    "files": {
+     "1GNSwiPOWEl2cLq2ZlK0jqDYIf5HMF0Mj": {
+      "drive_id": "1GNSwiPOWEl2cLq2ZlK0jqDYIf5HMF0Mj",
+      "filename": "0628 Firmware.zip",
+      "size": 30058612,
+      "content_type": "application/octet-stream",
+      "last_modified": "Thu, 12 Mar 2026 07:09:31 GMT",
+      "http_status": 206,
+      "content_disposition": "attachment; filename=\"0628 Firmware.zip\"",
+      "content_range": "bytes 0-0/30058612"
+     }
+    }
+   },
+   "published_checksum": null,
+   "integrity": "sha256 + byte size computed on laptop after download; size compared with source metadata; maker-published checksum compared where one exists (see published_checksum); archive contents listed (names only) for device/version and ROM-contents identity; nothing executed",
+   "manifest_check": null,
+   "contents_gate": {
+    "method": "7z extract to staging (listing only, nothing executed, extracted copy deleted), 7z list partitions/files, ROM extension scan",
+    "extracted": [
+     {
+      "from": "0628 Firmware.zip",
+      "files": [
+       {
+        "name": "0628\u56fa\u4ef6.zip",
+        "size": 15027968
+       },
+       {
+        "name": "Brush tutorial.txt",
+        "size": 701
+       },
+       {
+        "name": "miyoo354_fw.img",
+        "size": 16105496
+       }
+      ]
+     },
+     {
+      "from": "0628\u56fa\u4ef6.zip",
+      "files": [
+       {
+        "name": "Brush tutorial.txt",
+        "size": 701
+       },
+       {
+        "name": "miyoo354_fw.img",
+        "size": 16105496
+       }
+      ]
+     }
+    ],
+    "images": [
+     {
+      "name": "miyoo354_fw.img",
+      "size": 16105496,
+      "7z_rc": 2,
+      "entry_count": 0,
+      "file_count": 0,
+      "sample_paths": []
+     },
+     {
+      "name": "miyoo354_fw.img",
+      "size": 16105496,
+      "7z_rc": 2,
+      "entry_count": 0,
+      "file_count": 0,
+      "sample_paths": []
+     }
+    ],
+    "total_files_listed": 5,
+    "suspected_roms": [],
+    "suspected_rom_count": 0,
+    "gate_basis": "archive contains only small raw firmware .img file(s) ([{'name': '0628\u56fa\u4ef6.zip', 'size': 15027968}, {'name': 'Brush tutorial.txt', 'size': 701}, {'name': 'miyoo354_fw.img', 'size': 16105496}, {'name': 'Brush tutorial.txt', 'size': 701}, {'name': 'miyoo354_fw.img', 'size': 16105496}]); no ROM files by name; image too small for a game library; filesystem listing not applicable to raw update image"
+   },
+   "files": [
+    {
+     "original_filename": "0628 Firmware.zip",
+     "local_filename": "0628 Firmware.zip",
+     "ota_metadata": {
+      "has_payload_bin": false,
+      "entry_names_sample": [
+       "0628\u56fa\u4ef6/miyoo354_fw.img",
+       "0628\u56fa\u4ef6/Brush tutorial.txt",
+       "0628\u56fa\u4ef6/0628\u56fa\u4ef6.zip"
+      ]
+     },
+     "release_asset_name": "0628.Firmware.zip",
+     "source_url": "https://drive.google.com/file/d/1GNSwiPOWEl2cLq2ZlK0jqDYIf5HMF0Mj/view",
+     "drive_id": "1GNSwiPOWEl2cLq2ZlK0jqDYIf5HMF0Mj",
+     "size": 30058612,
+     "sha256": "b36dc9e1b1383ace9e2528356484efa7c906b1a5f19bc024d5e7a52462195148",
+     "github_digest": null,
+     "digest_result": "no maker-published checksum; size matches source metadata, own sha256 recorded",
+     "download": "already-present",
+     "variant": "firmware update",
+     "archive_listing": {
+      "entry_count": 3,
+      "top_level_names": [
+       "0628__"
+      ],
+      "first_entries": [
+       "0628__\\miyoo354_fw.img",
+       "0628__\\Brush tutorial.txt",
+       "0628__\\0628__.zip"
+      ]
+     },
+     "transfer_zip": null
+    }
+   ],
+   "excluded_source_assets": [],
+   "split": null,
+   "notes": "Firmware update package. Contents gate: extracted image listed 5 files across partitions (names/sizes only, nothing executed, extracted copy deleted); suspected game ROM count 0.",
+   "release_url": "https://github.com/KristopherTadlock/thimsy-firmware/releases/tag/miyoo-mini-plus/linux-0628-202306282128",
+   "release_id": 505264186,
+   "release_assets": [
+    {
+     "name": "0628.Firmware.zip",
+     "size": 30058612,
+     "sha256": "b36dc9e1b1383ace9e2528356484efa7c906b1a5f19bc024d5e7a52462195148",
+     "github_digest": "sha256:b36dc9e1b1383ace9e2528356484efa7c906b1a5f19bc024d5e7a52462195148"
+    },
+    {
+     "name": "SHA256SUMS.txt",
+     "size": 85,
+     "sha256": "5a5a8521378d10eab4a19da0628adefb09ec6cfa78857d85d21e3336eb209468",
+     "github_digest": "sha256:5a5a8521378d10eab4a19da0628adefb09ec6cfa78857d85d21e3336eb209468"
+    },
+    {
+     "name": "provenance.json",
+     "size": 4963,
+     "sha256": "12e1ac1f35b7e9adb0504c7659111aa29c57827773d8ff4ea8fa64e664284043",
+     "github_digest": "sha256:12e1ac1f35b7e9adb0504c7659111aa29c57827773d8ff4ea8fa64e664284043"
+    }
+   ],
+   "primary_sha256": "b36dc9e1b1383ace9e2528356484efa7c906b1a5f19bc024d5e7a52462195148"
+  },
+  {
+   "device": "miyoo-flip",
+   "device_name": "Miyoo Flip",
+   "devices": [
+    "miyoo-flip"
+   ],
+   "os": "linux",
+   "version": "202509",
+   "version_slug": "202509",
+   "release_tag": "miyoo-flip/linux-202509",
+   "release_title": "Miyoo Flip \u2014 Linux 202509",
+   "source_url": "https://drive.google.com/file/d/132HbmE9MvwDZDCYb3dWBZkrzAdN0o4U1/view",
+   "source_page": "https://lomiyoo.com/pages/firmware",
+   "publisher": "maker",
+   "retrieved_date": "2026-12-31",
+   "timezone": "America/Los_Angeles",
+   "latest_verification": {
+    "date": "2026-12-31",
+    "timezone": "America/Los_Angeles",
+    "method": "Miyoo firmware page HTML fetched 2026-12-31 (Drive ID in hrefs); Drive name confirmed",
+    "listing_url": "https://lomiyoo.com/pages/firmware",
+    "newest_seen": "202509",
+    "evidence": "Maker page links Drive 132HbmE9MvwDZDCYb3dWBZkrzAdN0o4U1; file 'Miyoo Flip 202509.rar', later than 250527 update; no newer Flip stock firmware found."
+   },
+   "package_type": "update",
+   "source_metadata_recheck_at_download": {
+    "method": "Google Drive download endpoint range request (filename/size from Content-Disposition/Content-Range)",
+    "files": {
+     "132HbmE9MvwDZDCYb3dWBZkrzAdN0o4U1": {
+      "drive_id": "132HbmE9MvwDZDCYb3dWBZkrzAdN0o4U1",
+      "filename": "Miyoo Flip 202509.rar",
+      "size": 61190773,
+      "content_type": "application/octet-stream",
+      "last_modified": "Tue, 24 Nov 2026 07:03:50 GMT",
+      "http_status": 206,
+      "content_disposition": "attachment; filename=\"Miyoo Flip 202509.rar\"",
+      "content_range": "bytes 0-0/61190773"
+     }
+    }
+   },
+   "published_checksum": null,
+   "integrity": "sha256 + byte size computed on laptop after download; size compared with source metadata; maker-published checksum compared where one exists (see published_checksum); archive contents listed (names only) for device/version and ROM-contents identity; nothing executed",
+   "manifest_check": null,
+   "contents_gate": {
+    "method": "7z extract to staging (listing only, nothing executed, extracted copy deleted), 7z list partitions/files, ROM extension scan",
+    "extracted": [
+     {
+      "from": "Miyoo Flip 202509.rar",
+      "files": [
+       {
+        "name": "miyoo355_fw.img",
+        "size": 134942720
+       }
+      ]
+     }
+    ],
+    "images": [
+     {
+      "name": "miyoo355_fw.img",
+      "size": 134942720,
+      "7z_rc": 2,
+      "entry_count": 0,
+      "file_count": 0,
+      "sample_paths": []
+     }
+    ],
+    "total_files_listed": 1,
+    "suspected_roms": [],
+    "suspected_rom_count": 0,
+    "gate_basis": "archive contains only small raw firmware .img file(s) ([{'name': 'miyoo355_fw.img', 'size': 134942720}]); no ROM files by name; image too small for a game library; filesystem listing not applicable to raw update image"
+   },
+   "files": [
+    {
+     "original_filename": "Miyoo Flip 202509.rar",
+     "local_filename": "Miyoo Flip 202509.rar",
+     "ota_metadata": {},
+     "release_asset_name": "Miyoo.Flip.202509.rar",
+     "source_url": "https://drive.google.com/file/d/132HbmE9MvwDZDCYb3dWBZkrzAdN0o4U1/view",
+     "drive_id": "132HbmE9MvwDZDCYb3dWBZkrzAdN0o4U1",
+     "size": 61190773,
+     "sha256": "e4077cb5be91a6959ed430d1c8f024a23efd650fddfbd0919bee853aba90d2fd",
+     "github_digest": null,
+     "digest_result": "no maker-published checksum; size matches source metadata, own sha256 recorded",
+     "download": "downloaded",
+     "variant": "firmware update",
+     "archive_listing": {
+      "entry_count": 2,
+      "top_level_names": [
+       "202509"
+      ],
+      "first_entries": [
+       "202509\\miyoo355_fw.img",
+       "202509"
+      ]
+     },
+     "transfer_zip": null
+    }
+   ],
+   "excluded_source_assets": [],
+   "split": null,
+   "notes": "Firmware update package. Contents gate: extracted image listed 1 files across partitions (names/sizes only, nothing executed, extracted copy deleted); suspected game ROM count 0.",
+   "release_url": "https://github.com/KristopherTadlock/thimsy-firmware/releases/tag/miyoo-flip/linux-202509",
+   "release_id": 505264613,
+   "release_assets": [
+    {
+     "name": "Miyoo.Flip.202509.rar",
+     "size": 61190773,
+     "sha256": "e4077cb5be91a6959ed430d1c8f024a23efd650fddfbd0919bee853aba90d2fd",
+     "github_digest": "sha256:e4077cb5be91a6959ed430d1c8f024a23efd650fddfbd0919bee853aba90d2fd"
+    },
+    {
+     "name": "SHA256SUMS.txt",
+     "size": 89,
+     "sha256": "8f20d007402670f2aab4bd15a1f1c6a8201826753cb4eeaaaaafd5bd62520914",
+     "github_digest": "sha256:8f20d007402670f2aab4bd15a1f1c6a8201826753cb4eeaaaaafd5bd62520914"
+    },
+    {
+     "name": "provenance.json",
+     "size": 3914,
+     "sha256": "0bc6f4ddb8c6d42b9504110f3efd7b6255d46cc3ca6e0b182c78482d659da135",
+     "github_digest": "sha256:0bc6f4ddb8c6d42b9504110f3efd7b6255d46cc3ca6e0b182c78482d659da135"
+    }
+   ],
+   "primary_sha256": "e4077cb5be91a6959ed430d1c8f024a23efd650fddfbd0919bee853aba90d2fd"
+  },
+  {
+   "device": "miyoo-mini-v4",
+   "device_name": "Miyoo Mini V4",
+   "devices": [
+    "miyoo-mini-v4"
+   ],
+   "os": "linux",
+   "version": "1027 (202310271401)",
+   "version_slug": "1027-202310271401",
+   "release_tag": "miyoo-mini-v4/linux-1027-202310271401",
+   "release_title": "Miyoo Mini V4 \u2014 Linux 1027 (202310271401)",
+   "source_url": "https://drive.google.com/file/d/1ibbkcYfxOPA9D1MqRLRMUiqVFXIRxvI0/view",
+   "source_page": "https://lomiyoo.com/pages/firmware",
+   "publisher": "maker",
+   "retrieved_date": "2026-12-31",
+   "timezone": "America/Los_Angeles",
+   "latest_verification": {
+    "date": "2026-12-31",
+    "timezone": "America/Los_Angeles",
+    "method": "Miyoo firmware page HTML fetched 2026-12-31 (Drive ID in hrefs); documentation corroborates 1027 newest V4 stock",
+    "listing_url": "https://lomiyoo.com/pages/firmware",
+    "newest_seen": "1027 (202310271401)",
+    "evidence": "Maker page links Drive 1ibbkcYfxOPA9D1MqRLRMUiqVFXIRxvI0. 1027/202310271401 cited V4 stock (752x560); older 0806 superseded; nothing newer. Larger package: contents gate applied."
+   },
+   "package_type": "update",
+   "source_metadata_recheck_at_download": {
+    "method": "Google Drive download endpoint range request (filename/size from Content-Disposition/Content-Range)",
+    "files": {
+     "1ibbkcYfxOPA9D1MqRLRMUiqVFXIRxvI0": {
+      "drive_id": "1ibbkcYfxOPA9D1MqRLRMUiqVFXIRxvI0",
+      "filename": "miyoo mini v4 1027.zip",
+      "size": 165618259,
+      "content_type": "application/octet-stream",
+      "last_modified": "Thu, 12 Mar 2026 07:07:13 GMT",
+      "http_status": 206,
+      "content_disposition": "attachment; filename=\"miyoo mini v4 1027.zip\"",
+      "content_range": "bytes 0-0/165618259"
+     }
+    }
+   },
+   "published_checksum": null,
+   "integrity": "sha256 + byte size computed on laptop after download; size compared with source metadata; maker-published checksum compared where one exists (see published_checksum); archive contents listed (names only) for device/version and ROM-contents identity; nothing executed",
+   "manifest_check": null,
+   "contents_gate": {
+    "method": "7z extract to staging (listing only, nothing executed, extracted copy deleted), 7z list partitions/files, ROM extension scan",
+    "extracted": [
+     {
+      "from": "miyoo mini v4 1027.zip",
+      "files": [
+       {
+        "name": "Brush tutorial.txt",
+        "size": 839
+       },
+       {
+        "name": "miyoo283_fw.img",
+        "size": 15638552
+       },
+       {
+        "name": "ra32.ss",
+        "size": 5590336
+       },
+       {
+        "name": "retroarch",
+        "size": 5191564
+       },
+       {
+        "name": "audioserver",
+        "size": 13972
+       },
+       {
+        "name": "BPreplayBold.otf",
+        "size": 31480
+       },
+       {
+        "name": "Exo-2-Bold-Italic.ttf",
+        "size": 111056
+       },
+       {
+        "name": "Helvetica-Neue-2.ttf",
+        "size": 269112
+       },
+       {
+        "name": "HENB.TTF",
+        "size": 41508
+       },
+       {
+        "name": "keymon",
+        "size": 50984
+       },
+       {
+        "name": "MainUI",
+        "size": 1401784
+       },
+       {
+        "name": "py.dat",
+        "size": 273044
+       },
+       {
+        "name": "wqy-microhei.ttc",
+        "size": 5177387
+       },
+       {
+        "name": "libasound.so.2",
+        "size": 692460
+       },
+       {
+        "name": "libasound.so.2.0.0",
+        "size": 692460
+       },
+       {
+        "name": "libatopology.so.2",
+        "size": 100984
+       },
+       {
+        "name": "libatopology.so.2.0.0",
+        "size": 100984
+       },
+       {
+        "name": "libautoflip.so",
+        "size": 14452
+       },
+       {
+        "name": "libbz2.so",
+        "size": 233676
+       },
+       {
+        "name": "libbz2.so.1.0",
+        "size": 233676
+       },
+       {
+        "name": "libbz2.so.1.0.6",
+        "size": 233676
+       },
+       {
+        "name": "libfreetype.so",
+        "size": 550748
+       },
+       {
+        "name": "libfreetype.so.6",
+        "size": 550748
+       },
+       {
+        "name": "libfreetype.so.6.17.1",
+        "size": 550748
+       },
+       {
+        "name": "libgamename.so",
+        "size": 1592704
+       },
+       {
+        "name": "libltdl.so",
+        "size": 30364
+       },
+       {
+        "name": "libltdl.so.7",
+        "size": 30364
+       },
+       {
+        "name": "libltdl.so.7.3.1",
+        "size": 30364
+       },
+       {
+        "name": "libmad.so",
+        "size": 98940
+       },
+       {
+        "name": "libmad.so.0",
+        "size": 98940
+       },
+       {
+        "name": "libmad.so.0.2.1",
+        "size": 98940
+       },
+       {
+        "name": "libpadsp.so",
+        "size": 19172
+       },
+       {
+        "name": "libpng.so",
+        "size": 477044
+       },
+       {
+        "name": "libpng.so.3",
+        "size": 489732
+       },
+       {
+        "name": "libpng.so.3.56.0",
+        "size": 489732
+       },
+       {
+        "name": "libpng12.so",
+        "size": 477044
+       },
+       {
+        "name": "libpng12.so.0",
+        "size": 477044
+       },
+       {
+        "name": "libpng12.so.0.56.0",
+        "size": 477044
+       },
+       {
+        "name": "librsautil.so",
+        "size": 46148
+       },
+       {
+        "name": "libSDL-1.2.so.0",
+        "size": 1670360
+       },
+       {
+        "name": "libSDL-1.2.so.0.11.4",
+        "size": 1670360
+       },
+       {
+        "name": "libSDL.so",
+        "size": 1670360
+       },
+       {
+        "name": "libSDL_image-1.2.so.0",
+        "size": 106492
+       },
+       {
+        "name": "libSDL_image-1.2.so.0.8.4",
+        "size": 106492
+       },
+       {
+        "name": "libSDL_image.so",
+        "size": 106492
+       },
+       {
+        "name": "libSDL_mixer-1.2.so.0",
+        "size": 105488
+       },
+       {
+        "name": "libSDL_mixer-1.2.so.0.12.0",
+        "size": 105488
+       },
+       {
+        "name": "libSDL_mixer.so",
+        "size": 105488
+       },
+       {
+        "name": "libSDL_ttf-2.0.so.0",
+        "size": 38648
+       },
+       {
+        "name": "libSDL_ttf-2.0.so.0.10.1",
+        "size": 38648
+       }
+      ]
+     }
+    ],
+    "images": [
+     {
+      "name": "miyoo283_fw.img",
+      "size": 15638552,
+      "7z_rc": 2,
+      "entry_count": 0,
+      "file_count": 0,
+      "sample_paths": []
+     },
+     {
+      "name": "retroarch",
+      "size": 5191564,
+      "7z_rc": 0,
+      "entry_count": 28,
+      "file_count": 26,
+      "sample_paths": [
+       ".interp",
+       ".note.ABI-tag",
+       ".hash",
+       ".gnu.hash",
+       ".dynsym",
+       ".dynstr",
+       ".gnu.version",
+       ".gnu.version_r",
+       ".rel.dyn",
+       ".rel.plt",
+       ".init",
+       ".plt",
+       ".text",
+       ".fini",
+       ".rodata",
+       ".ARM.extab",
+       ".ARM.exidx",
+       ".eh_frame",
+       ".init_array",
+       ".fini_array",
+       ".dynamic",
+       ".got",
+       ".data",
+       ".comment",
+       ".ARM.attributes",
+       ".shstrtab"
+      ]
+     },
+     {
+      "name": "audioserver",
+      "size": 13972,
+      "7z_rc": 0,
+      "entry_count": 27,
+      "file_count": 25,
+      "sample_paths": [
+       ".interp",
+       ".note.ABI-tag",
+       ".hash",
+       ".gnu.hash",
+       ".dynsym",
+       ".dynstr",
+       ".gnu.version",
+       ".gnu.version_r",
+       ".rel.dyn",
+       ".rel.plt",
+       ".init",
+       ".plt",
+       ".text",
+       ".fini",
+       ".rodata",
+       ".ARM.exidx",
+       ".eh_frame",
+       ".init_array",
+       ".fini_array",
+       ".dynamic",
+       ".got",
+       ".data",
+       ".comment",
+       ".ARM.attributes",
+       ".shstrtab"
+      ]
+     },
+     {
+      "name": "keymon",
+      "size": 50984,
+      "7z_rc": 0,
+      "entry_count": 28,
+      "file_count": 26,
+      "sample_paths": [
+       ".interp",
+       ".note.ABI-tag",
+       ".hash",
+       ".gnu.hash",
+       ".dynsym",
+       ".dynstr",
+       ".gnu.version",
+       ".gnu.version_r",
+       ".rel.dyn",
+       ".rel.plt",
+       ".init",
+       ".plt",
+       ".text",
+       ".fini",
+       ".rodata",
+       ".ARM.extab",
+       ".ARM.exidx",
+       ".eh_frame",
+       ".init_array",
+       ".fini_array",
+       ".dynamic",
+       ".got",
+       ".data",
+       ".comment",
+       ".ARM.attributes",
+       ".shstrtab"
+      ]
+     },
+     {
+      "name": "MainUI",
+      "size": 1401784,
+      "7z_rc": 0,
+      "entry_count": 29,
+      "file_count": 27,
+      "sample_paths": [
+       ".interp",
+       ".note.ABI-tag",
+       ".hash",
+       ".gnu.hash",
+       ".dynsym",
+       ".dynstr",
+       ".gnu.version",
+       ".gnu.version_r",
+       ".rel.dyn",
+       ".rel.plt",
+       ".init",
+       ".plt",
+       ".text",
+       ".fini",
+       ".rodata",
+       ".ARM.extab",
+       ".ARM.exidx",
+       ".eh_frame",
+       ".init_array",
+       ".fini_array",
+       ".data.rel.ro",
+       ".dynamic",
+       ".got",
+       ".data",
+       ".comment",
+       ".ARM.attributes",
+       ".shstrtab"
+      ]
+     }
+    ],
+    "total_files_listed": 5136,
+    "suspected_roms": [],
+    "suspected_rom_count": 0
+   },
+   "files": [
+    {
+     "original_filename": "miyoo mini v4 1027.zip",
+     "local_filename": "miyoo mini v4 1027.zip",
+     "ota_metadata": {
+      "has_payload_bin": false,
+      "entry_names_sample": [
+       "miyoo mini v4 1027/Brush tutorial.txt",
+       "miyoo mini v4 1027/miyoo283_fw.img",
+       "miyoo mini v4 1027/RetroArch/ra32.ss",
+       "miyoo mini v4 1027/RetroArch/retroarch",
+       "miyoo mini v4 1027/Themes/Aubergine/BPreplayBold.otf",
+       "miyoo mini v4 1027/Themes/Aubergine/config.json",
+       "miyoo mini v4 1027/Themes/Aubergine/Exo-2-Bold-Italic.ttf",
+       "miyoo mini v4 1027/Themes/Aubergine/Helvetica-Neue-2.ttf",
+       "miyoo mini v4 1027/Themes/Aubergine/HENB.TTF",
+       "miyoo mini v4 1027/Themes/Aubergine/HENB.TTF1",
+       "miyoo mini v4 1027/Themes/Aubergine/preview.png",
+       "miyoo mini v4 1027/Themes/Aubergine/lang/ch.lang",
+       "miyoo mini v4 1027/Themes/Aubergine/lang/ch.lang.short",
+       "miyoo mini v4 1027/Themes/Aubergine/lang/cht.lang",
+       "miyoo mini v4 1027/Themes/Aubergine/lang/cht.lang.short",
+       "miyoo mini v4 1027/Themes/Aubergine/lang/de.lang",
+       "miyoo mini v4 1027/Themes/Aubergine/lang/de.lang.short",
+       "miyoo mini v4 1027/Themes/Aubergine/lang/en.lang",
+       "miyoo mini v4 1027/Themes/Aubergine/lang/en.lang.short",
+       "miyoo mini v4 1027/Themes/Aubergine/lang/es.lang",
+       "miyoo mini v4 1027/Themes/Aubergine/lang/es.lang.short",
+       "miyoo mini v4 1027/Themes/Aubergine/lang/fr.lang",
+       "miyoo mini v4 1027/Themes/Aubergine/lang/fr.lang.short",
+       "miyoo mini v4 1027/Themes/Aubergine/lang/it.lang",
+       "miyoo mini v4 1027/Themes/Aubergine/lang/it.lang.short",
+       "miyoo mini v4 1027/Themes/Aubergine/lang/ja.lang",
+       "miyoo mini v4 1027/Themes/Aubergine/lang/ja.lang.short",
+       "miyoo mini v4 1027/Themes/Aubergine/lang/ko.lang",
+       "miyoo mini v4 1027/Themes/Aubergine/lang/ko.lang.short",
+       "miyoo mini v4 1027/Themes/Aubergine/lang/pt.lang"
+      ]
+     },
+     "release_asset_name": "miyoo.mini.v4.1027.zip",
+     "source_url": "https://drive.google.com/file/d/1ibbkcYfxOPA9D1MqRLRMUiqVFXIRxvI0/view",
+     "drive_id": "1ibbkcYfxOPA9D1MqRLRMUiqVFXIRxvI0",
+     "size": 165618259,
+     "sha256": "2323002ed8c733fcb078365f1c1330568eaeb15990b46aa6164ec04ae135cb22",
+     "github_digest": null,
+     "digest_result": "no maker-published checksum; size matches source metadata, own sha256 recorded",
+     "download": "downloaded",
+     "variant": "V4 firmware update",
+     "archive_listing": {
+      "entry_count": 5034,
+      "top_level_names": [
+       "miyoo mini v4 1027"
+      ],
+      "first_entries": [
+       "miyoo mini v4 1027\\Brush tutorial.txt",
+       "miyoo mini v4 1027\\miyoo283_fw.img",
+       "miyoo mini v4 1027\\RetroArch\\ra32.ss",
+       "miyoo mini v4 1027\\RetroArch\\retroarch",
+       "miyoo mini v4 1027\\Themes\\Aubergine\\BPreplayBold.otf",
+       "miyoo mini v4 1027\\Themes\\Aubergine\\config.json",
+       "miyoo mini v4 1027\\Themes\\Aubergine\\Exo-2-Bold-Italic.ttf",
+       "miyoo mini v4 1027\\Themes\\Aubergine\\Helvetica-Neue-2.ttf",
+       "miyoo mini v4 1027\\Themes\\Aubergine\\HENB.TTF",
+       "miyoo mini v4 1027\\Themes\\Aubergine\\HENB.TTF1",
+       "miyoo mini v4 1027\\Themes\\Aubergine\\preview.png",
+       "miyoo mini v4 1027\\Themes\\Aubergine\\lang\\ch.lang",
+       "miyoo mini v4 1027\\Themes\\Aubergine\\lang\\ch.lang.short",
+       "miyoo mini v4 1027\\Themes\\Aubergine\\lang\\cht.lang",
+       "miyoo mini v4 1027\\Themes\\Aubergine\\lang\\cht.lang.short",
+       "miyoo mini v4 1027\\Themes\\Aubergine\\lang\\de.lang",
+       "miyoo mini v4 1027\\Themes\\Aubergine\\lang\\de.lang.short",
+       "miyoo mini v4 1027\\Themes\\Aubergine\\lang\\en.lang",
+       "miyoo mini v4 1027\\Themes\\Aubergine\\lang\\en.lang.short",
+       "miyoo mini v4 1027\\Themes\\Aubergine\\lang\\es.lang"
+      ]
+     },
+     "transfer_zip": null
+    }
+   ],
+   "excluded_source_assets": [],
+   "split": null,
+   "notes": "V4 only firmware package. Contents gate: extracted image listed 5136 files across partitions (names/sizes only, nothing executed, extracted copy deleted); suspected game ROM count 0.",
+   "release_url": "https://github.com/KristopherTadlock/thimsy-firmware/releases/tag/miyoo-mini-v4/linux-1027-202310271401",
+   "release_id": 505267792,
+   "release_assets": [
+    {
+     "name": "miyoo.mini.v4.1027.zip",
+     "size": 165618259,
+     "sha256": "2323002ed8c733fcb078365f1c1330568eaeb15990b46aa6164ec04ae135cb22",
+     "github_digest": "sha256:2323002ed8c733fcb078365f1c1330568eaeb15990b46aa6164ec04ae135cb22"
+    },
+    {
+     "name": "SHA256SUMS.txt",
+     "size": 90,
+     "sha256": "0e95af280fb1b75a05a157c85762a900171bc4b4239c5063c84a0314e22ce167",
+     "github_digest": "sha256:0e95af280fb1b75a05a157c85762a900171bc4b4239c5063c84a0314e22ce167"
+    },
+    {
+     "name": "provenance.json",
+     "size": 12912,
+     "sha256": "e6a379985c7c42b0cd4b9f89efc65e9c030856c5c4f5f973becec4cfc9d0158f",
+     "github_digest": "sha256:e6a379985c7c42b0cd4b9f89efc65e9c030856c5c4f5f973becec4cfc9d0158f"
+    }
+   ],
+   "primary_sha256": "2323002ed8c733fcb078365f1c1330568eaeb15990b46aa6164ec04ae135cb22"
+  },
+  {
+   "device": "anbernic-rg477v",
+   "device_name": "Anbernic RG477V",
+   "devices": [
+    "anbernic-rg477v"
+   ],
+   "os": "android",
+   "version": "1.39",
+   "version_slug": "1-39",
+   "release_tag": "anbernic-rg477v/android-1-39",
+   "release_title": "Anbernic RG477V \u2014 Android 1.39",
+   "source_url": "https://we.tl/t-Mmn9KX7oK8cjNrB4",
+   "source_page": "https://anbernic.com/pages/system-update",
+   "publisher": "maker",
+   "retrieved_date": "2026-12-31",
+   "timezone": "America/Los_Angeles",
+   "latest_verification": {
+    "date": "2026-12-31",
+    "timezone": "America/Los_Angeles",
+    "method": "Anbernic system-update page HTML fetched 2026-12-31; WeTransfer transfer metadata listed",
+    "listing_url": "https://anbernic.com/pages/system-update",
+    "newest_seen": "1.39 (V1.38-V1.39)",
+    "evidence": "Maker label RG477V-V1.38-V1.39 links we.tl/t-Mmn9KX7oK8cjNrB4; transfer contains exactly 'RG477V V1.38-V1.39.zip' 39,535,834 B. Incremental OTA from 1.38; no newer listed. Transfer zip (39,535,834 B) contains single update.zip 40,327,486 B (listed 2026-12-31); original filename is update.zip."
+   },
+   "package_type": "update-only",
+   "source_metadata_recheck_at_download": {
+    "method": "Google Drive download endpoint range request (filename/size from Content-Disposition/Content-Range)",
+    "files": {
+     "update.zip": {
+      "url": "https://we.tl/t-Mmn9KX7oK8cjNrB4",
+      "expected_size": 40327486,
+      "github_digest": null
+     }
+    }
+   },
+   "published_checksum": null,
+   "integrity": "sha256 + byte size computed on laptop after download; size compared with source metadata; maker-published checksum compared where one exists (see published_checksum); archive contents listed (names only) for device/version and ROM-contents identity; nothing executed",
+   "manifest_check": null,
+   "contents_gate": null,
+   "files": [
+    {
+     "original_filename": "update.zip",
+     "local_filename": "anbernic-rg477v-v1-38-to-v1-39-update.zip",
+     "ota_metadata": {
+      "META-INF/com/android/metadata": "ota-property-files=payload_metadata.bin:6111:1196808,payload.bin:6111:40317878,payload_properties.txt:40324047:155,apex_info.pb:3735:1265,care_map.pb:5047:1017,metadata:69:814,metadata.pb:951:2736                    \nota-required-cache=0\nota-streaming-property-files=payload.bin:6111:40317878,payload_properties.txt:40324047:155,apex_info.pb:3735:1265,care_map.pb:5047:1017,metadata:69:814,metadata.pb:951:2736                      \nota-type=AB\npost-build=alps/vext_k6897v1_64/k6897v1_64:14/UP1A.231005.007/V654202605290319:user/test-keys\npost-build-incremental=V654202605290319\npost-sdk-level=34\npost-security-patch-level=2024-07-05\npost-timestamp=1779996188\npre-build=alps/vext_k6897v1_64/k6897v1_64:14/UP1A.231005.007/V654202605081249:user/test-keys\npre-build-incremental=V654202605081249\npre-device=k6897v1_64\n",
+      "payload_properties.txt": "FILE_HASH=jPVBnYiDqQ2jfSAYf/xxW/rChGbHqQwgXBIH7UT9i8I=\nFILE_SIZE=40317878\nMETADATA_HASH=YVZ9Il+mmRMyLJQ/fcxcZNISJtY7diBjE/GDcUEPjKU=\nMETADATA_SIZE=1196541\n",
+      "has_payload_bin": true,
+      "entry_names_sample": [
+       "META-INF/com/android/metadata",
+       "META-INF/com/android/metadata.pb",
+       "apex_info.pb",
+       "care_map.pb",
+       "payload.bin",
+       "payload_properties.txt",
+       "META-INF/com/android/otacert"
+      ]
+     },
+     "release_asset_name": "anbernic-rg477v-v1-38-to-v1-39-update.zip",
+     "source_url": "https://we.tl/t-Mmn9KX7oK8cjNrB4",
+     "drive_id": null,
+     "size": 40327486,
+     "sha256": "f64746aec0a26c7aaffe8891ffe5abf5986cf3677b7b7b7019c78ef54f1679bf",
+     "github_digest": null,
+     "digest_result": "no maker-published checksum; size matches source metadata, own sha256 recorded",
+     "download": "downloaded-wetransfer",
+     "variant": "UPDATE step V1.38 -> V1.39",
+     "archive_listing": {
+      "entry_count": 7,
+      "top_level_names": [
+       "META-INF",
+       "apex_info.pb",
+       "care_map.pb",
+       "payload.bin",
+       "payload_properties.txt"
+      ],
+      "first_entries": [
+       "META-INF\\com\\android\\metadata",
+       "META-INF\\com\\android\\metadata.pb",
+       "apex_info.pb",
+       "care_map.pb",
+       "payload.bin",
+       "payload_properties.txt",
+       "META-INF\\com\\android\\otacert"
+      ]
+     },
+     "transfer_zip": {
+      "name": "wetransfer-transfer.zip",
+      "size": 39535834,
+      "sha256": "9d211949c232c5df6752fe4651e99f04c0950f9d5ef1705737e6ee04a6f78f3f"
+     }
+    }
+   ],
+   "excluded_source_assets": [],
+   "split": null,
+   "notes": "UPDATE step V1.38 -> V1.39 (requires V1.38).",
+   "release_url": "https://github.com/KristopherTadlock/thimsy-firmware/releases/tag/anbernic-rg477v/android-1-39",
+   "release_id": 505262614,
+   "release_assets": [
+    {
+     "name": "anbernic-rg477v-v1-38-to-v1-39-update.zip",
+     "size": 40327486,
+     "sha256": "f64746aec0a26c7aaffe8891ffe5abf5986cf3677b7b7b7019c78ef54f1679bf",
+     "github_digest": "sha256:f64746aec0a26c7aaffe8891ffe5abf5986cf3677b7b7b7019c78ef54f1679bf"
+    },
+    {
+     "name": "SHA256SUMS.txt",
+     "size": 109,
+     "sha256": "a70887d8aa64c0a3915ceb9017f4c6345e7bb5a3b934d70c1205e9f1a13c086e",
+     "github_digest": "sha256:a70887d8aa64c0a3915ceb9017f4c6345e7bb5a3b934d70c1205e9f1a13c086e"
+    },
+    {
+     "name": "provenance.json",
+     "size": 4601,
+     "sha256": "e5db370ff1dbcc987472f731502851ba1b549bb952c3bcc3e60e8ad6809f1fc8",
+     "github_digest": "sha256:e5db370ff1dbcc987472f731502851ba1b549bb952c3bcc3e60e8ad6809f1fc8"
+    }
+   ],
+   "primary_sha256": "f64746aec0a26c7aaffe8891ffe5abf5986cf3677b7b7b7019c78ef54f1679bf"
+  },
+  {
+   "device": "anbernic-rg477m",
+   "device_name": "Anbernic RG477M",
+   "devices": [
+    "anbernic-rg477m"
+   ],
+   "os": "android",
+   "version": "1.32",
+   "version_slug": "1-32",
+   "release_tag": "anbernic-rg477m/android-1-32",
+   "release_title": "Anbernic RG477M \u2014 Android 1.32",
+   "source_url": "https://we.tl/t-pn982LPWbqH2s6hO",
+   "source_page": "https://anbernic.com/pages/system-update",
+   "publisher": "maker",
+   "retrieved_date": "2026-12-31",
+   "timezone": "America/Los_Angeles",
+   "latest_verification": {
+    "date": "2026-12-31",
+    "timezone": "America/Los_Angeles",
+    "method": "Anbernic page HTML fetched 2026-12-31; WeTransfer metadata listed",
+    "listing_url": "https://anbernic.com/pages/system-update",
+    "newest_seen": "1.32 (V1.30-V1.32)",
+    "evidence": "Maker label RG477M-V1.30-V1.32 links we.tl/t-pn982LPWbqH2s6hO; transfer exactly 'RG477M V1.30-V1.32.zip' 66,502,540 B. Incremental OTA from 1.30; no newer listed. Transfer zip (66,502,540 B) contains single update.zip 76,087,334 B; original filename is update.zip."
+   },
+   "package_type": "update-only",
+   "source_metadata_recheck_at_download": {
+    "method": "Google Drive download endpoint range request (filename/size from Content-Disposition/Content-Range)",
+    "files": {
+     "update.zip": {
+      "url": "https://we.tl/t-pn982LPWbqH2s6hO",
+      "expected_size": 76087334,
+      "github_digest": null
+     }
+    }
+   },
+   "published_checksum": null,
+   "integrity": "sha256 + byte size computed on laptop after download; size compared with source metadata; maker-published checksum compared where one exists (see published_checksum); archive contents listed (names only) for device/version and ROM-contents identity; nothing executed",
+   "manifest_check": null,
+   "contents_gate": null,
+   "files": [
+    {
+     "original_filename": "update.zip",
+     "local_filename": "anbernic-rg477m-v1-30-to-v1-32-update.zip",
+     "ota_metadata": {
+      "META-INF/com/android/metadata": "ota-property-files=payload_metadata.bin:6113:12346247,payload.bin:6113:76077723,payload_properties.txt:76083894:156,apex_info.pb:3737:1265,care_map.pb:5049:1017,metadata:69:815,metadata.pb:952:2737                    \nota-required-cache=0\nota-streaming-property-files=payload.bin:6113:76077723,payload_properties.txt:76083894:156,apex_info.pb:3737:1265,care_map.pb:5049:1017,metadata:69:815,metadata.pb:952:2737                      \nota-type=AB\npost-build=alps/vext_k6897v1_64/k6897v1_64:14/UP1A.231005.007/V654202605282152:user/test-keys\npost-build-incremental=V654202605282152\npost-sdk-level=34\npost-security-patch-level=2024-07-05\npost-timestamp=1779976408\npre-build=alps/vext_k6897v1_64/k6897v1_64:14/UP1A.231005.007/V654202508212136:user/test-keys\npre-build-incremental=V654202508212136\npre-device=k6897v1_64\n",
+      "payload_properties.txt": "FILE_HASH=2xdt9mvfjQP+/wctoQCSXOVnsoB9YIorrqMRaiZOW4U=\nFILE_SIZE=76077723\nMETADATA_HASH=NifK1TKb+1n7BlXUB01C21tUtnWbW6tnOJLE3iN+2bA=\nMETADATA_SIZE=12345980\n",
+      "has_payload_bin": true,
+      "entry_names_sample": [
+       "META-INF/com/android/metadata",
+       "META-INF/com/android/metadata.pb",
+       "apex_info.pb",
+       "care_map.pb",
+       "payload.bin",
+       "payload_properties.txt",
+       "META-INF/com/android/otacert"
+      ]
+     },
+     "release_asset_name": "anbernic-rg477m-v1-30-to-v1-32-update.zip",
+     "source_url": "https://we.tl/t-pn982LPWbqH2s6hO",
+     "drive_id": null,
+     "size": 76087334,
+     "sha256": "8a26b5d7726fea735d9cf8cb1c463841b1bb5babcc7d68abb5bb47547226c47c",
+     "github_digest": null,
+     "digest_result": "no maker-published checksum; size matches source metadata, own sha256 recorded",
+     "download": "downloaded-wetransfer",
+     "variant": "UPDATE step V1.30 -> V1.32",
+     "archive_listing": {
+      "entry_count": 7,
+      "top_level_names": [
+       "META-INF",
+       "apex_info.pb",
+       "care_map.pb",
+       "payload.bin",
+       "payload_properties.txt"
+      ],
+      "first_entries": [
+       "META-INF\\com\\android\\metadata",
+       "META-INF\\com\\android\\metadata.pb",
+       "apex_info.pb",
+       "care_map.pb",
+       "payload.bin",
+       "payload_properties.txt",
+       "META-INF\\com\\android\\otacert"
+      ]
+     },
+     "transfer_zip": {
+      "name": "wetransfer-transfer.zip",
+      "size": 66502540,
+      "sha256": "11776d7003803c12b4fda364336bdedcfe4dfc9dc5ac4d7c7ae7fce2db665e51"
+     }
+    }
+   ],
+   "excluded_source_assets": [],
+   "split": null,
+   "notes": "UPDATE step V1.30 -> V1.32 (requires V1.30).",
+   "release_url": "https://github.com/KristopherTadlock/thimsy-firmware/releases/tag/anbernic-rg477m/android-1-32",
+   "release_id": 505262620,
+   "release_assets": [
+    {
+     "name": "anbernic-rg477m-v1-30-to-v1-32-update.zip",
+     "size": 76087334,
+     "sha256": "8a26b5d7726fea735d9cf8cb1c463841b1bb5babcc7d68abb5bb47547226c47c",
+     "github_digest": "sha256:8a26b5d7726fea735d9cf8cb1c463841b1bb5babcc7d68abb5bb47547226c47c"
+    },
+    {
+     "name": "SHA256SUMS.txt",
+     "size": 109,
+     "sha256": "b5bdafc764dac8c0ae3908fbb223ba783b23b542c15952fb24692ae763f6256d",
+     "github_digest": "sha256:b5bdafc764dac8c0ae3908fbb223ba783b23b542c15952fb24692ae763f6256d"
+    },
+    {
+     "name": "provenance.json",
+     "size": 4551,
+     "sha256": "26359d036becdccf062126db7720d4522e3606bdb71b98635cd7d61d9fd5c466",
+     "github_digest": "sha256:26359d036becdccf062126db7720d4522e3606bdb71b98635cd7d61d9fd5c466"
+    }
+   ],
+   "primary_sha256": "8a26b5d7726fea735d9cf8cb1c463841b1bb5babcc7d68abb5bb47547226c47c"
+  },
+  {
+   "device": "anbernic-rg-35",
+   "device_name": "Anbernic RG 35",
+   "devices": [
+    "anbernic-rg-35"
+   ],
+   "os": "linux",
+   "version": "1.0.0",
+   "version_slug": "1-0-0",
+   "release_tag": "anbernic-rg-35/linux-1-0-0",
+   "release_title": "Anbernic RG 35 \u2014 Linux 1.0.0",
+   "source_url": "https://we.tl/t-g91hcFn4tcqCoFAB",
+   "source_page": "https://anbernic.com/pages/system-update",
+   "publisher": "maker",
+   "retrieved_date": "2026-12-31",
+   "timezone": "America/Los_Angeles",
+   "latest_verification": {
+    "date": "2026-12-31",
+    "timezone": "America/Los_Angeles",
+    "method": "Anbernic page HTML fetched 2026-12-31; WeTransfer metadata listed",
+    "listing_url": "https://anbernic.com/pages/system-update",
+    "newest_seen": "1.0.0 (RG35-System)",
+    "evidence": "Maker label RG35-System links we.tl/t-g91hcFn4tcqCoFAB, contrasted with contact-only RG35-System+Games-32G (system-only established). Transfer exactly RG35-SYSTEM/anbernicos-aarch64-v1.0.0.img.gz 1,840,042,138 B. Only version listed."
+   },
+   "package_type": "full",
+   "source_metadata_recheck_at_download": {
+    "method": "Google Drive download endpoint range request (filename/size from Content-Disposition/Content-Range)",
+    "files": {
+     "anbernicos-aarch64-v1.0.0.img.gz": {
+      "url": "https://we.tl/t-g91hcFn4tcqCoFAB",
+      "expected_size": 1840042138,
+      "github_digest": null
+     }
+    }
+   },
+   "published_checksum": null,
+   "integrity": "sha256 + byte size computed on laptop after download; size compared with source metadata; maker-published checksum compared where one exists (see published_checksum); archive contents listed (names only) for device/version and ROM-contents identity; nothing executed",
+   "manifest_check": null,
+   "contents_gate": {
+    "method": "7z extract to staging (listing only, nothing executed, extracted copy deleted), 7z list partitions/files, ROM extension scan",
+    "extracted": [
+     {
+      "from": "anbernicos-aarch64-v1.0.0.img.gz",
+      "files": [
+       {
+        "name": "anbernicos-aarch64-v1.0.0.img",
+        "size": 2197815296
+       }
+      ]
+     }
+    ],
+    "images": [
+     {
+      "name": "anbernicos-aarch64-v1.0.0.img",
+      "size": 2197815296,
+      "7z_rc": 0,
+      "entry_count": 2,
+      "file_count": 2,
+      "sample_paths": [
+       "0.fat",
+       "1.img"
+      ]
+     }
+    ],
+    "partition_scans": [
+     {
+      "image": "anbernicos-aarch64-v1.0.0.img",
+      "partitions": [
+       {
+        "index": 1,
+        "type": "0xc",
+        "start_lba": 32768,
+        "sectors": 4194304,
+        "size": 2147483648,
+        "fs_magic": "FAT32",
+        "summary": {
+         "file_count": 10,
+         "dir_count": 1,
+         "top_dirs": [
+          "EXTLINUX"
+         ],
+         "root_files": [
+          "rk3326-anbernic-linux.dtb",
+          "BOOT.INI",
+          "rk3326-anbernic-linux1.dtb",
+          "KERNEL",
+          "SYSTEM",
+          "KERNEL.MD5",
+          "SYSTEM.MD5"
+         ],
+         "ext_histogram_top": [
+          [
+           ".conf",
+           3
+          ],
+          [
+           ".dtb",
+           2
+          ],
+          [
+           "(none)",
+           2
+          ],
+          [
+           ".md5",
+           2
+          ],
+          [
+           ".ini",
+           1
+          ]
+         ],
+         "suspected_rom_count": 0,
+         "suspected_rom_sample": [],
+         "suspected_rom_bytes": 0,
+         "total_file_bytes": 1948291882
+        },
+        "all_files_sample": [
+         {
+          "path": "rk3326-anbernic-linux.dtb",
+          "size": 90702
+         },
+         {
+          "path": "EXTLINUX/extlinux.conf",
+          "size": 210
+         },
+         {
+          "path": "EXTLINUX/rk3326-anbernic-linux.dtb.conf",
+          "size": 210
+         },
+         {
+          "path": "EXTLINUX/rk3326-anbernic-linux1.dtb.conf",
+          "size": 211
+         },
+         {
+          "path": "BOOT.INI",
+          "size": 379
+         },
+         {
+          "path": "rk3326-anbernic-linux1.dtb",
+          "size": 91266
+         },
+         {
+          "path": "KERNEL",
+          "size": 19064840
+         },
+         {
+          "path": "SYSTEM",
+          "size": 1929043968
+         },
+         {
+          "path": "KERNEL.MD5",
+          "size": 48
+         },
+         {
+          "path": "SYSTEM.MD5",
+          "size": 48
+         }
+        ],
+        "system_squashfs": {
+         "system_size": 1929043968,
+         "magic": "hsqs",
+         "entry_count": 25057,
+         "top_level": [
+          "anbernic",
+          "bin",
+          "dev",
+          "ee_arch",
+          "etc",
+          "etc\\ImageMagick-7",
+          "etc\\ImageMagick-7\\colors.xml",
+          "etc\\ImageMagick-7\\delegates.xml",
+          "etc\\ImageMagick-7\\log.xml",
+          "etc\\ImageMagick-7\\mime.xml",
+          "etc\\ImageMagick-7\\policy.xml",
+          "etc\\ImageMagick-7\\quantization-table.xml",
+          "etc\\ImageMagick-7\\thresholds.xml",
+          "etc\\ImageMagick-7\\type-apple.xml",
+          "etc\\ImageMagick-7\\type-dejavu.xml",
+          "etc\\ImageMagick-7\\type-ghostscript.xml",
+          "etc\\ImageMagick-7\\type-urw-base35.xml",
+          "etc\\ImageMagick-7\\type-windows.xml",
+          "etc\\ImageMagick-7\\type.xml",
+          "etc\\avahi",
+          "etc\\avahi\\avahi-daemon.conf",
+          "etc\\avahi\\hosts",
+          "etc\\avahi\\services",
+          "etc\\avahi\\services\\sftp-ssh.service",
+          "etc\\avahi\\services\\ssh.service",
+          "etc\\bindresvport.blacklist",
+          "etc\\binfmt.d",
+          "etc\\binfmt.d\\box64.conf",
+          "etc\\binfmt.d\\box86.conf",
+          "etc\\bluetooth",
+          "etc\\bluetooth\\input.conf",
+          "etc\\bluetooth\\main.conf",
+          "etc\\connman",
+          "etc\\connman\\main.conf",
+          "etc\\dbus-1",
+          "etc\\dbus-1\\session.conf",
+          "etc\\dbus-1\\system.conf",
+          "etc\\dbus-1\\system.d",
+          "etc\\dbus-1\\system.d\\avahi-dbus.conf",
+          "etc\\dbus-1\\system.d\\connman.conf"
+         ],
+         "roms_entries": [],
+         "roms_entry_count": 0,
+         "sample": [
+          "anbernic",
+          "bin",
+          "dev",
+          "ee_arch",
+          "etc",
+          "flash",
+          "lib",
+          "media",
+          "portmaster",
+          "proc",
+          "roms",
+          "run",
+          "sbin",
+          "storage",
+          "sys",
+          "tmp",
+          "usr",
+          "var",
+          "etc\\ImageMagick-7",
+          "etc\\avahi",
+          "etc\\bindresvport.blacklist",
+          "etc\\binfmt.d",
+          "etc\\bluetooth",
+          "etc\\connman",
+          "etc\\dbus-1",
+          "etc\\e2scrub.conf",
+          "etc\\emulationstation",
+          "etc\\environment",
+          "etc\\ethertypes",
+          "etc\\firmware"
+         ]
+        }
+       },
+       {
+        "index": 2,
+        "type": "0x83",
+        "start_lba": 4227072,
+        "sectors": 65536,
+        "size": 33554432,
+        "fs_magic": "ext",
+        "summary": {
+         "file_count": 1,
+         "dir_count": 1,
+         "top_dirs": [
+          "lost+found"
+         ],
+         "root_files": [
+          ".please_resize_me"
+         ],
+         "ext_histogram_top": [
+          [
+           "(none)",
+           1
+          ]
+         ],
+         "suspected_rom_count": 0,
+         "suspected_rom_sample": [],
+         "suspected_rom_bytes": 0,
+         "total_file_bytes": 0
+        },
+        "all_files_sample": [
+         {
+          "path": ".please_resize_me",
+          "size": 0
+         }
+        ]
+       }
+      ],
+      "files_listed": 11,
+      "suspected_roms": [],
+      "suspected_rom_count": 0
+     }
+    ],
+    "total_files_listed": 14,
+    "suspected_roms": [],
+    "suspected_rom_count": 0
+   },
+   "files": [
+    {
+     "original_filename": "anbernicos-aarch64-v1.0.0.img.gz",
+     "local_filename": "anbernicos-aarch64-v1.0.0.img.gz",
+     "ota_metadata": {},
+     "release_asset_name": "anbernicos-aarch64-v1.0.0.img.gz",
+     "source_url": "https://we.tl/t-g91hcFn4tcqCoFAB",
+     "drive_id": null,
+     "size": 1840042138,
+     "sha256": "8d33ba6d71a35bbf30ec58414ba9ee9be81ea1b22f334816b4e501a94a946f73",
+     "github_digest": null,
+     "digest_result": "no maker-published checksum; size matches source metadata, own sha256 recorded",
+     "download": "already-present",
+     "variant": "system-only card image",
+     "archive_listing": {
+      "entry_count": 1,
+      "top_level_names": [
+       "anbernicos-aarch64-v1.0.0.img"
+      ],
+      "first_entries": [
+       "anbernicos-aarch64-v1.0.0.img"
+      ]
+     },
+     "transfer_zip": null
+    }
+   ],
+   "excluded_source_assets": [],
+   "split": null,
+   "notes": "System-only image (maker contrasts System+Games-32G contact-only variant, not sourced). Contents gate: extracted image listed 14 files across partitions (names/sizes only, nothing executed, extracted copy deleted); suspected game ROM count 0.",
+   "release_url": "https://github.com/KristopherTadlock/thimsy-firmware/releases/tag/anbernic-rg-35/linux-1-0-0",
+   "release_id": 505284684,
+   "release_assets": [
+    {
+     "name": "anbernicos-aarch64-v1.0.0.img.gz",
+     "size": 1840042138,
+     "sha256": "8d33ba6d71a35bbf30ec58414ba9ee9be81ea1b22f334816b4e501a94a946f73",
+     "github_digest": "sha256:8d33ba6d71a35bbf30ec58414ba9ee9be81ea1b22f334816b4e501a94a946f73"
+    },
+    {
+     "name": "SHA256SUMS.txt",
+     "size": 100,
+     "sha256": "be45cd44ee9aa374bba3a6fe5bff15c3c02b57214cb2a66b9c6ddf66a536905c",
+     "github_digest": "sha256:be45cd44ee9aa374bba3a6fe5bff15c3c02b57214cb2a66b9c6ddf66a536905c"
+    },
+    {
+     "name": "provenance.json",
+     "size": 8758,
+     "sha256": "7e4dceaa582f74428875dfb83a22c2ce1d377d1b6d22079c14941d0d94e17812",
+     "github_digest": "sha256:7e4dceaa582f74428875dfb83a22c2ce1d377d1b6d22079c14941d0d94e17812"
+    }
+   ],
+   "primary_sha256": "8d33ba6d71a35bbf30ec58414ba9ee9be81ea1b22f334816b4e501a94a946f73"
+  },
+  {
+   "device": "anbernic-rg-arc",
+   "device_name": "Anbernic RG ARC-D / RG ARC-S",
+   "devices": [
+    "anbernic-rg-arc-d",
+    "anbernic-rg-arc-s"
+   ],
+   "os": "linux",
+   "version": "V12",
+   "version_slug": "v12",
+   "release_tag": "anbernic-rg-arc/linux-v12",
+   "release_title": "Anbernic RG ARC-D / RG ARC-S \u2014 Linux V12",
+   "source_url": "https://we.tl/t-aLk1XNWImd",
+   "source_page": "https://anbernic.com/pages/system-update",
+   "publisher": "maker",
+   "retrieved_date": "2026-12-31",
+   "timezone": "America/Los_Angeles",
+   "latest_verification": {
+    "date": "2026-12-31",
+    "timezone": "America/Los_Angeles",
+    "method": "Anbernic page HTML fetched 2026-12-31; WeTransfer metadata listed",
+    "listing_url": "https://anbernic.com/pages/system-update",
+    "newest_seen": "V12 (20240104 label / 20240120 file)",
+    "evidence": "Maker section 'RG ARC-D/RG ARC-S Linux OS' version 20240104-V12 links we.tl/t-aLk1XNWImd; transfer: anbernicos-v12-20240120.img.gz 2,421,095,285 B + instruction txt 1,327 B. No newer Linux version listed. Contents gate applied (no system-only label)."
+   },
+   "package_type": "full",
+   "source_metadata_recheck_at_download": {
+    "method": "Google Drive download endpoint range request (filename/size from Content-Disposition/Content-Range)",
+    "files": {
+     "anbernicos-v12-20240120.img.gz": {
+      "url": "https://we.tl/t-aLk1XNWImd",
+      "expected_size": 2421095285,
+      "github_digest": null
+     },
+     "arc-v12-instructions.txt": {
+      "url": "https://we.tl/t-aLk1XNWImd",
+      "expected_size": 1327,
+      "github_digest": null
+     }
+    }
+   },
+   "published_checksum": null,
+   "integrity": "sha256 + byte size computed on laptop after download; size compared with source metadata; maker-published checksum compared where one exists (see published_checksum); archive contents listed (names only) for device/version and ROM-contents identity; nothing executed",
+   "manifest_check": null,
+   "contents_gate": {
+    "method": "7z extract to staging (listing only, nothing executed, extracted copy deleted), 7z list partitions/files, ROM extension scan",
+    "extracted": [
+     {
+      "from": "anbernicos-v12-20240120.img.gz",
+      "files": [
+       {
+        "name": "anbernicos-v12-20240120.img",
+        "size": 4311744512
+       }
+      ]
+     }
+    ],
+    "images": [
+     {
+      "name": "anbernicos-v12-20240120.img",
+      "size": 4311744512,
+      "7z_rc": 2,
+      "entry_count": 3,
+      "file_count": 3,
+      "sample_paths": [
+       "0.uboot.img",
+       "1.resource.img",
+       "2.ANBERNIC.img"
+      ]
+     }
+    ],
+    "partition_scans": [
+     {
+      "image": "anbernicos-v12-20240120.img",
+      "partitions": [
+       {
+        "index": 1,
+        "type": "0xc",
+        "start_lba": 32768,
+        "sectors": 6291456,
+        "size": 3221225472,
+        "fs_magic": "FAT32",
+        "summary": {
+         "file_count": 30,
+         "dir_count": 8,
+         "top_dirs": [
+          "BOOT",
+          "EXTLINUX",
+          "TOOLS"
+         ],
+         "root_files": [
+          "UBOOT.IMG",
+          "asound.state",
+          "anbernic-boot.conf",
+          "ASOUNDRC",
+          "BOOTB"
+         ],
+         "ext_histogram_top": [
+          [
+           ".dtb",
+           6
+          ],
+          [
+           ".dll",
+           4
+          ],
+          [
+           "(none)",
+           4
+          ],
+          [
+           ".pak",
+           4
+          ],
+          [
+           ".sys",
+           2
+          ],
+          [
+           ".exe",
+           2
+          ],
+          [
+           ".conf",
+           2
+          ],
+          [
+           ".img",
+           1
+          ],
+          [
+           ".inf",
+           1
+          ],
+          [
+           ".cat",
+           1
+          ],
+          [
+           ".txt",
+           1
+          ],
+          [
+           ".state",
+           1
+          ],
+          [
+           ".gz",
+           1
+          ]
+         ],
+         "suspected_rom_count": 0,
+         "suspected_rom_sample": [],
+         "suspected_rom_bytes": 0,
+         "total_file_bytes": 2638789204
+        },
+        "all_files_sample": [
+         {
+          "path": "UBOOT.IMG",
+          "size": 16777216
+         },
+         {
+          "path": "TOOLS/btrfs_on_windows/BTRFS.INF",
+          "size": 2830
+         },
+         {
+          "path": "TOOLS/btrfs_on_windows/BTRFS.CAT",
+          "size": 15226
+         },
+         {
+          "path": "TOOLS/btrfs_on_windows/X86/BTRFS.SYS",
+          "size": 1051080
+         },
+         {
+          "path": "TOOLS/btrfs_on_windows/X86/MKBTRFS.EXE",
+          "size": 447464
+         },
+         {
+          "path": "TOOLS/btrfs_on_windows/X86/UBTRFS.DLL",
+          "size": 495880
+         },
+         {
+          "path": "TOOLS/btrfs_on_windows/X86/shellbtrfs.dll",
+          "size": 1337432
+         },
+         {
+          "path": "TOOLS/btrfs_on_windows/README.TXT",
+          "size": 1117
+         },
+         {
+          "path": "TOOLS/btrfs_on_windows/X64/BTRFS.SYS",
+          "size": 1136040
+         },
+         {
+          "path": "TOOLS/btrfs_on_windows/X64/MKBTRFS.EXE",
+          "size": 582960
+         },
+         {
+          "path": "TOOLS/btrfs_on_windows/X64/UBTRFS.DLL",
+          "size": 612336
+         },
+         {
+          "path": "TOOLS/btrfs_on_windows/X64/shellbtrfs.dll",
+          "size": 1677368
+         },
+         {
+          "path": "asound.state",
+          "size": 1889
+         },
+         {
+          "path": "BOOT/LINUX",
+          "size": 25434120
+         },
+         {
+          "path": "BOOT/DATA/DATA2.PAK",
+          "size": 113829537
+         },
+         {
+          "path": "BOOT/DATA/DATA1.PAK",
+          "size": 195070464
+         },
+         {
+          "path": "BOOT/DATA/DATA3.PAK",
+          "size": 254643653
+         },
+         {
+          "path": "BOOT/DATA/DATA4.PAK",
+          "size": 269829223
+         },
+         {
+          "path": "BOOT/INITRD.GZ",
+          "size": 418789
+         },
+         {
+          "path": "BOOT/RK3566.DTB",
+          "size": 125175
+         },
+         {
+          "path": "BOOT/DTB/rk3566-rg403v.dtb",
+          "size": 124670
+         },
+         {
+          "path": "BOOT/DTB/rk3566-rg353m.dtb",
+          "size": 125187
+         },
+         {
+          "path": "BOOT/DTB/rk3566-rg-arc.dtb",
+          "size": 124639
+         },
+         {
+          "path": "BOOT/DTB/rk3566-rg353v.dtb",
+          "size": 125223
+         },
+         {
+          "path": "BOOT/DTB/rk3566-rg353p.dtb",
+          "size": 125187
+         },
+         {
+          "path": "BOOT/ANBERNIC",
+          "size": 1754673152
+         },
+         {
+          "path": "anbernic-boot.conf",
+          "size": 512
+         },
+         {
+          "path": "ASOUNDRC",
+          "size": 636
+         },
+         {
+          "path": "EXTLINUX/extlinux.conf",
+          "size": 199
+         },
+         {
+          "path": "BOOTB",
+          "size": 0
+         }
+        ],
+        "system_squashfs": null
+       },
+       {
+        "index": 2,
+        "type": "0x83",
+        "start_lba": 6324224,
+        "sectors": 2097152,
+        "size": 1073741824,
+        "fs_magic": "ext",
+        "summary": {
+         "file_count": 0,
+         "dir_count": 1,
+         "top_dirs": [
+          "lost+found"
+         ],
+         "root_files": [],
+         "ext_histogram_top": [],
+         "suspected_rom_count": 0,
+         "suspected_rom_sample": [],
+         "suspected_rom_bytes": 0,
+         "total_file_bytes": 0
+        },
+        "all_files_sample": []
+       }
+      ],
+      "files_listed": 30,
+      "suspected_roms": [],
+      "suspected_rom_count": 0
+     }
+    ],
+    "total_files_listed": 34,
+    "suspected_roms": [],
+    "suspected_rom_count": 0
+   },
+   "files": [
+    {
+     "original_filename": "anbernicos-v12-20240120.img.gz",
+     "local_filename": "anbernicos-v12-20240120.img.gz",
+     "ota_metadata": {},
+     "release_asset_name": "anbernicos-v12-20240120.img.gz",
+     "source_url": "https://we.tl/t-aLk1XNWImd",
+     "drive_id": null,
+     "size": 2421095285,
+     "sha256": "d75c3cd88538b7bab07d1284ec04fa7580fa7a533ecdf81391e88a2841d8e5c7",
+     "github_digest": null,
+     "digest_result": "no maker-published checksum; size matches source metadata, own sha256 recorded",
+     "download": "already-present",
+     "variant": "shared ARC-D/ARC-S Linux card image",
+     "archive_listing": {
+      "entry_count": 1,
+      "top_level_names": [
+       "anbernicos-v12-20240120.img"
+      ],
+      "first_entries": [
+       "anbernicos-v12-20240120.img"
+      ]
+     },
+     "transfer_zip": null,
+     "split_parts": [
+      {
+       "name": "anbernicos-v12-20240120.img.gz.part001",
+       "size": 1992294400,
+       "sha256": "184803dddb5fa78b33a6b70eab4ae86945297fe31e71ff7f2e0671192639d9d7"
+      },
+      {
+       "name": "anbernicos-v12-20240120.img.gz.part002",
+       "size": 428800885,
+       "sha256": "175a16457148f590f392e3f3608a2b32c278b7126c14db60544ef207f2ec2c35"
+      }
+     ]
+    },
+    {
+     "original_filename": "arc-v12-instructions.txt",
+     "local_filename": "arc-v12-instructions.txt",
+     "ota_metadata": {},
+     "release_asset_name": "arc-v12-instructions.txt",
+     "source_url": "https://we.tl/t-aLk1XNWImd",
+     "drive_id": null,
+     "size": 1327,
+     "sha256": "9280c5a4e3db11881c2c89040b224af29bc00c4f83d83b1ad3137a653f26c373",
+     "github_digest": null,
+     "digest_result": "no maker-published checksum; size matches source metadata, own sha256 recorded",
+     "download": "wetransfer-companion",
+     "variant": "maker instruction text (original filename contains non-ASCII characters)",
+     "archive_listing": null,
+     "transfer_zip": null
+    }
+   ],
+   "excluded_source_assets": [],
+   "split": {
+    "part_size_bytes": 1992294400,
+    "method": "plain concatenation in part order"
+   },
+   "notes": "Shared ARC-D/ARC-S Linux image; maker label date 20240104 vs filename 20240120 recorded. Instruction txt companion included. Contents gate: extracted image listed 34 files across partitions (names/sizes only, nothing executed, extracted copy deleted); suspected game ROM count 0.",
+   "release_url": "https://github.com/KristopherTadlock/thimsy-firmware/releases/tag/anbernic-rg-arc/linux-v12",
+   "release_id": 505296753,
+   "release_assets": [
+    {
+     "name": "anbernicos-v12-20240120.img.gz.part001",
+     "size": 1992294400,
+     "sha256": "184803dddb5fa78b33a6b70eab4ae86945297fe31e71ff7f2e0671192639d9d7",
+     "github_digest": "sha256:184803dddb5fa78b33a6b70eab4ae86945297fe31e71ff7f2e0671192639d9d7"
+    },
+    {
+     "name": "anbernicos-v12-20240120.img.gz.part002",
+     "size": 428800885,
+     "sha256": "175a16457148f590f392e3f3608a2b32c278b7126c14db60544ef207f2ec2c35",
+     "github_digest": "sha256:175a16457148f590f392e3f3608a2b32c278b7126c14db60544ef207f2ec2c35"
+    },
+    {
+     "name": "arc-v12-instructions.txt",
+     "size": 1327,
+     "sha256": "9280c5a4e3db11881c2c89040b224af29bc00c4f83d83b1ad3137a653f26c373",
+     "github_digest": "sha256:9280c5a4e3db11881c2c89040b224af29bc00c4f83d83b1ad3137a653f26c373"
+    },
+    {
+     "name": "SHA256SUMS.txt",
+     "size": 423,
+     "sha256": "d034b0903c3b358f1db21cdd30237cb42c59a2a84c08fdb33d13ede3041a304c",
+     "github_digest": "sha256:d034b0903c3b358f1db21cdd30237cb42c59a2a84c08fdb33d13ede3041a304c"
+    },
+    {
+     "name": "provenance.json",
+     "size": 9905,
+     "sha256": "7eddcc083d75d12d0b0972148717bd3ded23b497d4d8c5071e705e25a7805e5c",
+     "github_digest": "sha256:7eddcc083d75d12d0b0972148717bd3ded23b497d4d8c5071e705e25a7805e5c"
+    }
+   ],
+   "primary_sha256": "d75c3cd88538b7bab07d1284ec04fa7580fa7a533ecdf81391e88a2841d8e5c7"
+  },
+  {
+   "device": "anbernic-rg350pm",
+   "device_name": "Anbernic RG350P / RG350M",
+   "devices": [
+    "anbernic-rg350m",
+    "anbernic-rg350p"
+   ],
+   "os": "linux",
+   "version": "system image (no version given)",
+   "version_slug": "system-image-no-version-given",
+   "release_tag": "anbernic-rg350pm/linux-system-image-no-version-given",
+   "release_title": "Anbernic RG350P / RG350M \u2014 Linux system image (no version given)",
+   "source_url": "https://we.tl/t-PYWjH1Ted2",
+   "source_page": "https://anbernic.com/pages/system-update",
+   "publisher": "maker",
+   "retrieved_date": "2026-12-31",
+   "timezone": "America/Los_Angeles",
+   "latest_verification": {
+    "date": "2026-12-31",
+    "timezone": "America/Los_Angeles",
+    "method": "Anbernic page HTML fetched 2026-12-31; WeTransfer metadata listed",
+    "listing_url": "https://anbernic.com/pages/system-update",
+    "newest_seen": "RG350P/M System image (only listed)",
+    "evidence": "Maker section 'RG350P/M System image' links we.tl/t-PYWjH1Ted2; transfer: RG350P-SYSTEM/350P.img 3,965,190,144 B + UPDATE/vmlinuz.bin 2,738,079 B. No version number given by maker; only system image listed for these models. Contents gate applied."
+   },
+   "package_type": "full",
+   "source_metadata_recheck_at_download": {
+    "method": "Google Drive download endpoint range request (filename/size from Content-Disposition/Content-Range)",
+    "files": {
+     "350P.img": {
+      "url": "https://we.tl/t-PYWjH1Ted2",
+      "expected_size": 3965190144,
+      "github_digest": null
+     },
+     "vmlinuz.bin": {
+      "url": "https://we.tl/t-PYWjH1Ted2",
+      "expected_size": 2738079,
+      "github_digest": null
+     }
+    }
+   },
+   "published_checksum": null,
+   "integrity": "sha256 + byte size computed on laptop after download; size compared with source metadata; maker-published checksum compared where one exists (see published_checksum); archive contents listed (names only) for device/version and ROM-contents identity; nothing executed",
+   "manifest_check": null,
+   "contents_gate": {
+    "method": "7z extract to staging (listing only, nothing executed, extracted copy deleted), 7z list partitions/files, ROM extension scan",
+    "images": [
+     {
+      "name": "350P.img",
+      "size": 3965190144,
+      "7z_rc": 0,
+      "entry_count": 0,
+      "file_count": 0,
+      "sample_paths": []
+     }
+    ],
+    "partition_scans": [
+     {
+      "image": "350P.img",
+      "partitions": [
+       {
+        "index": 1,
+        "type": "0xb",
+        "start_lba": 32,
+        "sectors": 819168,
+        "size": 419414016,
+        "fs_magic": "FAT32",
+        "summary": {
+         "file_count": 16,
+         "dir_count": 3,
+         "top_dirs": [
+          "DEV",
+          "ROOT",
+          "System Volume Information"
+         ],
+         "root_files": [
+          "VMLINUZ.BAK",
+          "VMLINUZ.BIN",
+          "rootfs.squashfs.bak.sha1",
+          "rootfs.squashfs.sha1",
+          "vmlinuz.bak.sha1",
+          "vmlinuz.bin.sha1",
+          "mininit-syspart",
+          "mininit-syspart.sha1",
+          "modules.squashfs",
+          "modules.squashfs.bak",
+          "modules.squashfs.bak.sha1",
+          "modules.squashfs.sha1",
+          "rootfs.squashfs",
+          "rootfs.squashfs.bak"
+         ],
+         "ext_histogram_top": [
+          [
+           ".sha1",
+           7
+          ],
+          [
+           ".bak",
+           3
+          ],
+          [
+           "(none)",
+           2
+          ],
+          [
+           ".squashfs",
+           2
+          ],
+          [
+           ".bin",
+           1
+          ],
+          [
+           ".dat",
+           1
+          ]
+         ],
+         "suspected_rom_count": 0,
+         "suspected_rom_sample": [],
+         "suspected_rom_bytes": 0,
+         "total_file_bytes": 211121577
+        },
+        "all_files_sample": [
+         {
+          "path": "VMLINUZ.BAK",
+          "size": 2738165
+         },
+         {
+          "path": "VMLINUZ.BIN",
+          "size": 2738157
+         },
+         {
+          "path": "rootfs.squashfs.bak.sha1",
+          "size": 41
+         },
+         {
+          "path": "rootfs.squashfs.sha1",
+          "size": 41
+         },
+         {
+          "path": "vmlinuz.bak.sha1",
+          "size": 41
+         },
+         {
+          "path": "vmlinuz.bin.sha1",
+          "size": 41
+         },
+         {
+          "path": "mininit-syspart",
+          "size": 746576
+         },
+         {
+          "path": "mininit-syspart.sha1",
+          "size": 41
+         },
+         {
+          "path": "modules.squashfs",
+          "size": 651264
+         },
+         {
+          "path": "modules.squashfs.bak",
+          "size": 651264
+         },
+         {
+          "path": "modules.squashfs.bak.sha1",
+          "size": 41
+         },
+         {
+          "path": "modules.squashfs.sha1",
+          "size": 41
+         },
+         {
+          "path": "rootfs.squashfs",
+          "size": 94707712
+         },
+         {
+          "path": "rootfs.squashfs.bak",
+          "size": 108888064
+         },
+         {
+          "path": "System Volume Information/IndexerVolumeGuid",
+          "size": 76
+         },
+         {
+          "path": "System Volume Information/WPSettings.dat",
+          "size": 12
+         }
+        ],
+        "system_squashfs": null
+       },
+       {
+        "index": 2,
+        "type": "0x83",
+        "start_lba": 819200,
+        "sectors": 6925312,
+        "size": 3545759744,
+        "fs_magic": "ext",
+        "summary": {
+         "file_count": 4392,
+         "dir_count": 212,
+         "top_dirs": [
+          "MP3",
+          "MP4",
+          "ROMS",
+          "apps",
+          "local",
+          "lost+found"
+         ],
+         "root_files": [],
+         "ext_histogram_top": [
+          [
+           ".png",
+           4041
+          ],
+          [
+           ".cfg",
+           65
+          ],
+          [
+           "(none)",
+           51
+          ],
+          [
+           ".opk",
+           48
+          ],
+          [
+           ".sav",
+           27
+          ],
+          [
+           ".epm",
+           24
+          ],
+          [
+           ".dat",
+           16
+          ],
+          [
+           ".srm",
+           15
+          ],
+          [
+           ".conf",
+           14
+          ],
+          [
+           ".bin",
+           9
+          ],
+          [
+           ".txt",
+           8
+          ],
+          [
+           ".",
+           8
+          ],
+          [
+           ".zip",
+           6
+          ],
+          [
+           ".bmp",
+           5
+          ],
+          [
+           ".hi",
+           5
+          ],
+          [
+           ".ssv",
+           4
+          ],
+          [
+           ".pos",
+           3
+          ],
+          [
+           ".gp1",
+           3
+          ],
+          [
+           ".nv",
+           3
+          ],
+          [
+           ".lst",
+           3
+          ],
+          [
+           ".state",
+           2
+          ],
+          [
+           ".keymap",
+           2
+          ],
+          [
+           ".ini",
+           2
+          ],
+          [
+           ".mcr",
+           2
+          ],
+          [
+           ".sor",
+           2
+          ]
+         ],
+         "suspected_rom_count": 1,
+         "suspected_rom_sample": [
+          {
+           "path": "local/home/.temper/syscards/syscard3.pce",
+           "size": 262656
+          }
+         ],
+         "suspected_rom_bytes": 262656,
+         "total_file_bytes": 1442449792
+        },
+        "all_files_sample": [
+         {
+          "path": "apps/apricots.opk",
+          "size": 311296
+         },
+         {
+          "path": "apps/Arkanoid_20191217.opk",
+          "size": 5169152
+         },
+         {
+          "path": "apps/AstroLander.opk",
+          "size": 630784
+         },
+         {
+          "path": "apps/Biniax2.opk",
+          "size": 2392064
+         },
+         {
+          "path": "apps/blockrage.opk",
+          "size": 77824
+         },
+         {
+          "path": "apps/CaveStory.opk",
+          "size": 1945600
+         },
+         {
+          "path": "apps/Commander-unicode.opk",
+          "size": 2433024
+         },
+         {
+          "path": "apps/dosbox.opk",
+          "size": 1499136
+         },
+         {
+          "path": "apps/Drill.opk",
+          "size": 245760
+         },
+         {
+          "path": "apps/Fairy_Sword_20191202.opk",
+          "size": 202477568
+         },
+         {
+          "path": "apps/fba-rg350.opk",
+          "size": 6291456
+         },
+         {
+          "path": "apps/fceux.opk",
+          "size": 442368
+         },
+         {
+          "path": "apps/ffplay.opk",
+          "size": 7798784
+         },
+         {
+          "path": "apps/freedink.opk",
+          "size": 27840512
+         },
+         {
+          "path": "apps/gambatte-gcw0-r572u3-20190718-004431.opk",
+          "size": 258048
+         },
+         {
+          "path": "apps/gambatte.opk",
+          "size": 184320
+         },
+         {
+          "path": "apps/gcw0_sdlpal_mhv_20180105_ch.opk",
+          "size": 18554880
+         },
+         {
+          "path": "apps/GenplusGX.opk",
+          "size": 999424
+         },
+         {
+          "path": "apps/gmu-rg350-unicode-190926.opk",
+          "size": 1064960
+         },
+         {
+          "path": "apps/gmu.opk",
+          "size": 708608
+         },
+         {
+          "path": "apps/Gngeo_Neo_Geo.opk",
+          "size": 1589248
+         },
+         {
+          "path": "apps/griffon.opk",
+          "size": 9170944
+         },
+         {
+          "path": "apps/hocoslamfy-od.opk",
+          "size": 13312000
+         },
+         {
+          "path": "apps/input-test_20200405.opk",
+          "size": 16384
+         },
+         {
+          "path": "apps/last-mission_20191219_0.opk",
+          "size": 5713920
+         },
+         {
+          "path": "apps/MineSweeper.opk",
+          "size": 143360
+         },
+         {
+          "path": "apps/oda_freedoom.opk",
+          "size": 14209024
+         },
+         {
+          "path": "apps/oldplay_v135.opk",
+          "size": 3723264
+         },
+         {
+          "path": "apps/OpenBOR.opk",
+          "size": 638976
+         },
+         {
+          "path": "apps/OpenJazz_20191217.opk",
+          "size": 2797568
+         },
+         {
+          "path": "apps/opentyrian_r1055.opk",
+          "size": 5033984
+         },
+         {
+          "path": "apps/oswan.opk",
+          "size": 176128
+         },
+         {
+          "path": "apps/pcsx4all.opk",
+          "size": 405504
+         },
+         {
+          "path": "apps/picodrive.opk",
+          "size": 356352
+         },
+         {
+          "path": "apps/PocketSNES.opk",
+          "size": 307200
+         },
+         {
+          "path": "apps/powder_117.opk",
+          "size": 598016
+         },
+         {
+          "path": "apps/puzzletube.opk",
+          "size": 13959168
+         },
+         {
+          "path": "apps/Race_Neogeo_Pocket.opk",
+          "size": 249856
+         },
+         {
+          "path": "apps/Regba.opk",
+          "size": 245760
+         },
+         {
+          "path": "apps/rg350test_v1.3d.opk",
+          "size": 876544
+         },
+         {
+          "path": "apps/SameGoo.opk",
+          "size": 1892352
+         },
+         {
+          "path": "apps/snowman.opk",
+          "size": 10330112
+         },
+         {
+          "path": "apps/SORRv51.opk",
+          "size": 230109184
+         },
+         {
+          "path": "apps/spout.opk",
+          "size": 20480
+         },
+         {
+          "path": "apps/stringrolled.opk",
+          "size": 1748992
+         },
+         {
+          "path": "apps/supertux.opk",
+          "size": 6537216
+         },
+         {
+          "path": "apps/temper_1_24.opk",
+          "size": 278528
+         },
+         {
+          "path": "apps/wvector.opk",
+          "size": 1085440
+         },
+         {
+          "path": "local/etc/adjtime",
+          "size": 44
+         },
+         {
+          "path": "local/etc/brightness.state",
+          "size": 4
+         },
+         {
+          "path": "local/etc/dropbear_dss_host_key",
+          "size": 458
+         },
+         {
+          "path": "local/etc/dropbear_ecdsa_host_key",
+          "size": 243
+         },
+         {
+          "path": "local/etc/dropbear_rsa_host_key",
+          "size": 805
+         },
+         {
+          "path": "local/etc/shadow",
+          "size": 14
+         },
+         {
+          "path": "local/etc/shadow-",
+          "size": 15
+         },
+         {
+          "path": "local/etc/timezone",
+          "size": 25
+         },
+         {
+          "path": "local/etc/volume.state",
+          "size": 3
+         },
+         {
+          "path": "local/home/.apricots/apricots.cfg",
+          "size": 1338
+         },
+         {
+          "path": "local/home/.arkanoid/high.scr",
+          "size": 0
+         },
+         {
+          "path": "local/home/.blockrage/blockrage.rc",
+          "size": 104
+         },
+         {
+          "path": "local/home/.config/ffplay/file_settings/\u6743\u5229\u7684\u6e38\u620f\u7247\u6bb52.rmvb.pos",
+          "size": 1
+         },
+         {
+          "path": "local/home/.config/ffplay/file_settings/\u6781\u54c1\u98de\u8f6616\uff1a\u4ea1\u547d\u72c2\u98d9-320X240.mp4.pos",
+          "size": 1
+         },
+         {
+          "path": "local/home/.config/ffplay/file_settings/\u7edd\u5bf9\u70ed\u8840\uff0c\u6781\u54c1\u98de\u8f66-480X320.mp4.pos",
+          "size": 1
+         },
+         {
+          "path": "local/home/.config/gmu/dingux.keymap",
+          "size": 1358
+         },
+         {
+          "path": "local/home/.config/gmu/gcw0.keymap",
+          "size": 1358
+         },
+         {
+          "path": "local/home/.config/gmu/gmu.dingux.conf",
+          "size": 1269
+         },
+         {
+          "path": "local/home/.config/gmu/gmu.gcw0.conf",
+          "size": 1389
+         },
+         {
+          "path": "local/home/.config/gmu/gmuinput.dingux.conf",
+          "size": 251
+         },
+         {
+          "path": "local/home/.config/gmu/gmuinput.gcw0.conf",
+          "size": 252
+         },
+         {
+          "path": "local/home/.config/gmu/playlist.m3u",
+          "size": 8
+         },
+         {
+          "path": "local/home/.config/snowman/controls.cfg",
+          "size": 58
+         },
+         {
+          "path": "local/home/.config/snowman/levelcount.dat",
+          "size": 0
+         },
+         {
+          "path": "local/home/.dosbox/dosbox-SVN.conf",
+          "size": 11370
+         },
+         {
+          "path": "local/home/.fba/configs/1941.cfg",
+          "size": 595
+         },
+         {
+          "path": "local/home/.fba/configs/1942.cfg",
+          "size": 595
+         },
+         {
+          "path": "local/home/.fba/default.cfg",
+          "size": 600
+         },
+         {
+          "path": "local/home/.fba/fbasdl.ini",
+          "size": 565
+         },
+         {
+          "path": "local/home/.fba/frontend.cfg",
+          "size": 105
+         },
+         {
+          "path": "local/home/.fba/lastromlist.txt",
+          "size": 2342
+         },
+         {
+          "path": "local/home/.fba/lastsel.cap",
+          "size": 12
+         }
+        ]
+       }
+      ],
+      "files_listed": 4408,
+      "suspected_roms": [],
+      "suspected_rom_count": 0
+     }
+    ],
+    "total_files_listed": 4408,
+    "suspected_roms": [],
+    "suspected_rom_count": 0
+   },
+   "files": [
+    {
+     "original_filename": "350P.img",
+     "local_filename": "350P.img",
+     "ota_metadata": {},
+     "release_asset_name": "350P.img",
+     "source_url": "https://we.tl/t-PYWjH1Ted2",
+     "drive_id": null,
+     "size": 3965190144,
+     "sha256": "24a40d9d39f6f1869f8e55626eb025230c80addc02fdb4dba77d6dc619ba69f8",
+     "github_digest": null,
+     "digest_result": "no maker-published checksum; size matches source metadata, own sha256 recorded",
+     "download": "already-present",
+     "variant": "shared RG350P/M system card image",
+     "archive_listing": null,
+     "transfer_zip": null,
+     "split_parts": [
+      {
+       "name": "350P.img.part001",
+       "size": 1992294400,
+       "sha256": "cfd5e871b385a3c57d33495fe882cf59a30f3fb51fee6d2b87cfa604c9cd8341"
+      },
+      {
+       "name": "350P.img.part002",
+       "size": 1972895744,
+       "sha256": "954c41b661abbafd67f9e64202922aade3564921b748f5aa213ddb400a268e37"
+      }
+     ]
+    },
+    {
+     "original_filename": "vmlinuz.bin",
+     "local_filename": "vmlinuz.bin",
+     "ota_metadata": {},
+     "release_asset_name": "vmlinuz.bin",
+     "source_url": "https://we.tl/t-PYWjH1Ted2",
+     "drive_id": null,
+     "size": 2738079,
+     "sha256": "a3440ca6d7569ef71cfa1d17a38394d463466dd6128dfee73b020c2f8956c785",
+     "github_digest": null,
+     "digest_result": "no maker-published checksum; size matches source metadata, own sha256 recorded",
+     "download": "wetransfer-companion",
+     "variant": "kernel update companion (UPDATE folder)",
+     "archive_listing": null,
+     "transfer_zip": null
+    }
+   ],
+   "excluded_source_assets": [],
+   "split": {
+    "part_size_bytes": 1992294400,
+    "method": "plain concatenation in part order"
+   },
+   "notes": "Shared RG350P/M system image, no maker version number. vmlinuz.bin update companion included labelled. Contents gate: extracted image listed 4408 files across partitions (names/sizes only, nothing executed, extracted copy deleted); suspected game ROM count 0.",
+   "release_url": "https://github.com/KristopherTadlock/thimsy-firmware/releases/tag/anbernic-rg350pm/linux-system-image-no-version-given",
+   "release_id": 505337968,
+   "release_assets": [
+    {
+     "name": "350P.img.part001",
+     "size": 1992294400,
+     "sha256": "cfd5e871b385a3c57d33495fe882cf59a30f3fb51fee6d2b87cfa604c9cd8341",
+     "github_digest": "sha256:cfd5e871b385a3c57d33495fe882cf59a30f3fb51fee6d2b87cfa604c9cd8341"
+    },
+    {
+     "name": "350P.img.part002",
+     "size": 1972895744,
+     "sha256": "954c41b661abbafd67f9e64202922aade3564921b748f5aa213ddb400a268e37",
+     "github_digest": "sha256:954c41b661abbafd67f9e64202922aade3564921b748f5aa213ddb400a268e37"
+    },
+    {
+     "name": "vmlinuz.bin",
+     "size": 2738079,
+     "sha256": "a3440ca6d7569ef71cfa1d17a38394d463466dd6128dfee73b020c2f8956c785",
+     "github_digest": "sha256:a3440ca6d7569ef71cfa1d17a38394d463466dd6128dfee73b020c2f8956c785"
+    },
+    {
+     "name": "SHA256SUMS.txt",
+     "size": 344,
+     "sha256": "3bb500bc6ba1375852097467a9443379d2ef614509e6427b3ffc0b6fd4893521",
+     "github_digest": "sha256:3bb500bc6ba1375852097467a9443379d2ef614509e6427b3ffc0b6fd4893521"
+    },
+    {
+     "name": "provenance.json",
+     "size": 16885,
+     "sha256": "64bb3e647cb457c4758bde952d8b68099338e32fe1c3e53fe5da9ce7cd213211",
+     "github_digest": "sha256:64bb3e647cb457c4758bde952d8b68099338e32fe1c3e53fe5da9ce7cd213211"
+    }
+   ],
+   "primary_sha256": "24a40d9d39f6f1869f8e55626eb025230c80addc02fdb4dba77d6dc619ba69f8"
+  },
+  {
+   "device": "anbernic-rg-ds",
+   "device_name": "Anbernic RG DS",
+   "devices": [
+    "anbernic-rg-ds"
+   ],
+   "os": "android",
+   "version": "1.18",
+   "version_slug": "1-18",
+   "release_tag": "anbernic-rg-ds/android-1-18",
+   "release_title": "Anbernic RG DS \u2014 Android 1.18",
+   "source_url": "https://we.tl/t-sstPjQA1Ptgo5edO",
+   "source_page": "https://anbernic.com/pages/system-update",
+   "publisher": "maker",
+   "retrieved_date": "2026-12-31",
+   "timezone": "America/Los_Angeles",
+   "latest_verification": {
+    "date": "2026-12-31",
+    "timezone": "America/Los_Angeles",
+    "method": "Anbernic page HTML fetched 2026-12-31; WeTransfer metadata listed",
+    "listing_url": "https://anbernic.com/pages/system-update",
+    "newest_seen": "V1.18",
+    "evidence": "Maker label 'RG DS V1.18' links we.tl/t-sstPjQA1Ptgo5edO; transfer: RGDS-V1.18/IMAGE/update.img 5,571,961,418 B + guide txt 934 B + SDDiskTool_v1.79.zip 331,896 B. No newer Android version listed (Linux entries separate)."
+   },
+   "package_type": "full",
+   "source_metadata_recheck_at_download": {
+    "method": "Google Drive download endpoint range request (filename/size from Content-Disposition/Content-Range)",
+    "files": {
+     "update.img": {
+      "url": "https://we.tl/t-sstPjQA1Ptgo5edO",
+      "expected_size": 5571961418,
+      "github_digest": null
+     },
+     "Upgrade the firmware via SD card.txt": {
+      "url": "https://we.tl/t-sstPjQA1Ptgo5edO",
+      "expected_size": 934,
+      "github_digest": null
+     },
+     "SDDiskTool_v1.79.zip": {
+      "url": "https://we.tl/t-sstPjQA1Ptgo5edO",
+      "expected_size": 331896,
+      "github_digest": null
+     }
+    }
+   },
+   "published_checksum": null,
+   "integrity": "sha256 + byte size computed on laptop after download; size compared with source metadata; maker-published checksum compared where one exists (see published_checksum); archive contents listed (names only) for device/version and ROM-contents identity; nothing executed",
+   "manifest_check": null,
+   "contents_gate": null,
+   "files": [
+    {
+     "original_filename": "update.img",
+     "local_filename": "anbernic-rg-ds-v1-18-update.img",
+     "ota_metadata": {},
+     "release_asset_name": "anbernic-rg-ds-v1-18-update.img",
+     "source_url": "https://we.tl/t-sstPjQA1Ptgo5edO",
+     "drive_id": null,
+     "size": 5571961418,
+     "sha256": "031cd21a1ff12884c73e431e603af958676434827b932c5985bd0ebbe0c47448",
+     "github_digest": null,
+     "digest_result": "no maker-published checksum; size matches source metadata, own sha256 recorded",
+     "download": "downloaded-wetransfer",
+     "variant": "Android full image",
+     "archive_listing": null,
+     "transfer_zip": {
+      "name": "wetransfer-transfer.zip",
+      "size": 5572294997,
+      "sha256": "50b9550872a63e46106d82bd4fbd7a6e5feb0e86b08ef166fe595d99770f721c"
+     },
+     "split_parts": [
+      {
+       "name": "anbernic-rg-ds-v1-18-update.img.part001",
+       "size": 1992294400,
+       "sha256": "6bbe59cc66da9c18b91d9e8a4cd79729a62c2985ff109c6a4dc49f1cc8bd9e9f"
+      },
+      {
+       "name": "anbernic-rg-ds-v1-18-update.img.part002",
+       "size": 1992294400,
+       "sha256": "adb81d83b0db1245c0d02f9eba4d0e84cfdd54609a648c903b94756dba848439"
+      },
+      {
+       "name": "anbernic-rg-ds-v1-18-update.img.part003",
+       "size": 1587372618,
+       "sha256": "bed306da3e4b77b5748b705bbe5e7b53187d1b2e9901180695cd6127eeaaec29"
+      }
+     ]
+    },
+    {
+     "original_filename": "Upgrade the firmware via SD card.txt",
+     "local_filename": "Upgrade the firmware via SD card.txt",
+     "ota_metadata": {},
+     "release_asset_name": "Upgrade.the.firmware.via.SD.card.txt",
+     "source_url": "https://we.tl/t-sstPjQA1Ptgo5edO",
+     "drive_id": null,
+     "size": 934,
+     "sha256": "ae267b5d424224ee18e277f000c96ab58deb66a9fb04b4d25b88d6c24edc4703",
+     "github_digest": null,
+     "digest_result": "no maker-published checksum; size matches source metadata, own sha256 recorded",
+     "download": "wetransfer-companion",
+     "variant": "maker upgrade guide",
+     "archive_listing": null,
+     "transfer_zip": null
+    },
+    {
+     "original_filename": "SDDiskTool_v1.79.zip",
+     "local_filename": "SDDiskTool_v1.79.zip",
+     "ota_metadata": {
+      "has_payload_bin": false,
+      "entry_names_sample": [
+       "SDDiskTool_v1.79/",
+       "SDDiskTool_v1.79/config.ini",
+       "SDDiskTool_v1.79/Language/",
+       "SDDiskTool_v1.79/Language/Chinese.ini",
+       "SDDiskTool_v1.79/Language/English.ini",
+       "SDDiskTool_v1.79/revision.txt",
+       "SDDiskTool_v1.79/sd_boot_config.config",
+       "SDDiskTool_v1.79/SD_Firmware_Tool.exe"
+      ]
+     },
+     "release_asset_name": "SDDiskTool_v1.79.zip",
+     "source_url": "https://we.tl/t-sstPjQA1Ptgo5edO",
+     "drive_id": null,
+     "size": 331896,
+     "sha256": "ad64758bac9facdd3dc052231c4a613e54ad423b88f658250de098eb6e6b8568",
+     "github_digest": null,
+     "digest_result": "no maker-published checksum; size matches source metadata, own sha256 recorded",
+     "download": "wetransfer-companion",
+     "variant": "maker flashing tool companion",
+     "archive_listing": {
+      "entry_count": 8,
+      "top_level_names": [
+       "SDDiskTool_v1.79"
+      ],
+      "first_entries": [
+       "SDDiskTool_v1.79",
+       "SDDiskTool_v1.79\\config.ini",
+       "SDDiskTool_v1.79\\Language",
+       "SDDiskTool_v1.79\\Language\\Chinese.ini",
+       "SDDiskTool_v1.79\\Language\\English.ini",
+       "SDDiskTool_v1.79\\revision.txt",
+       "SDDiskTool_v1.79\\sd_boot_config.config",
+       "SDDiskTool_v1.79\\SD_Firmware_Tool.exe"
+      ]
+     },
+     "transfer_zip": null
+    }
+   ],
+   "excluded_source_assets": [],
+   "split": {
+    "part_size_bytes": 1992294400,
+    "method": "plain concatenation in part order"
+   },
+   "notes": "Android full image update.img with maker guide + SDDiskTool companions labelled.",
+   "release_url": "https://github.com/KristopherTadlock/thimsy-firmware/releases/tag/anbernic-rg-ds/android-1-18",
+   "release_id": 505313055,
+   "release_assets": [
+    {
+     "name": "anbernic-rg-ds-v1-18-update.img.part001",
+     "size": 1992294400,
+     "sha256": "6bbe59cc66da9c18b91d9e8a4cd79729a62c2985ff109c6a4dc49f1cc8bd9e9f",
+     "github_digest": "sha256:6bbe59cc66da9c18b91d9e8a4cd79729a62c2985ff109c6a4dc49f1cc8bd9e9f"
+    },
+    {
+     "name": "anbernic-rg-ds-v1-18-update.img.part002",
+     "size": 1992294400,
+     "sha256": "adb81d83b0db1245c0d02f9eba4d0e84cfdd54609a648c903b94756dba848439",
+     "github_digest": "sha256:adb81d83b0db1245c0d02f9eba4d0e84cfdd54609a648c903b94756dba848439"
+    },
+    {
+     "name": "anbernic-rg-ds-v1-18-update.img.part003",
+     "size": 1587372618,
+     "sha256": "bed306da3e4b77b5748b705bbe5e7b53187d1b2e9901180695cd6127eeaaec29",
+     "github_digest": "sha256:bed306da3e4b77b5748b705bbe5e7b53187d1b2e9901180695cd6127eeaaec29"
+    },
+    {
+     "name": "Upgrade.the.firmware.via.SD.card.txt",
+     "size": 934,
+     "sha256": "ae267b5d424224ee18e277f000c96ab58deb66a9fb04b4d25b88d6c24edc4703",
+     "github_digest": "sha256:ae267b5d424224ee18e277f000c96ab58deb66a9fb04b4d25b88d6c24edc4703"
+    },
+    {
+     "name": "SDDiskTool_v1.79.zip",
+     "size": 331896,
+     "sha256": "ad64758bac9facdd3dc052231c4a613e54ad423b88f658250de098eb6e6b8568",
+     "github_digest": "sha256:ad64758bac9facdd3dc052231c4a613e54ad423b88f658250de098eb6e6b8568"
+    },
+    {
+     "name": "SHA256SUMS.txt",
+     "size": 612,
+     "sha256": "221ae4a11c5b7836475d607adae8223909a5c1247d595384cea9eacb5893f243",
+     "github_digest": "sha256:221ae4a11c5b7836475d607adae8223909a5c1247d595384cea9eacb5893f243"
+    },
+    {
+     "name": "provenance.json",
+     "size": 5815,
+     "sha256": "0ea8b1e90e6a82a290f89447b32d4bb6fafe22a9c0fbf0b224bd96bd7ba0a434",
+     "github_digest": "sha256:0ea8b1e90e6a82a290f89447b32d4bb6fafe22a9c0fbf0b224bd96bd7ba0a434"
+    }
+   ],
+   "primary_sha256": "031cd21a1ff12884c73e431e603af958676434827b932c5985bd0ebbe0c47448"
   }
  ]
 }
