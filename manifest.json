@@ -1,5 +1,11 @@
 {
  "generated": "2026-12-31",
+ "decisions": [
+  {
+   "date": "2026-12-31",
+   "decision": "Michael: keep ODROID-GO Go-Play release published with inconclusive contents-gate noted; no removal."
+  }
+ ],
  "removed_releases": [
   {
    "tag": "anbernic-rg350pm/linux-system-image-no-version-given",
@@ -18392,7 +18398,7 @@
    "primary_sha256": "f5d330c2b4af3f315dc1c6aa3ea8afdbbc8074fac13fe3f12312786bad8bd4ba",
    "contents_gate_batch17": {
     "date": "2026-12-31",
-    "verdict": "inconclusive-raw-binary",
+    "verdict": "inconclusive-raw-binary-kept-published",
     "method": "laptop original size/sha256 matched manifest; no partition table/filesystem/archive signatures found; strings scan",
     "files_listed": 0,
     "flagged": "none",
@@ -49450,6 +49456,4868 @@
     }
    ],
    "primary_sha256": "6baf04763a87e83ee34aaae2bf1316b814c51d890f9a23d2073302ccf27511e4"
+  },
+  {
+   "device": "retro-lite-cm5",
+   "device_name": "Retro Lite CM5 / RetrOLED CM5",
+   "devices": [
+    "retro-lite-cm5",
+    "retroled-cm5"
+   ],
+   "os": "linux",
+   "version": "Armbian 25.11.0-trunk (kernel 6.1.115, libmali OpenGLES g13p0 + x11-wsi fixes)",
+   "version_slug": "armbian-25-11-0-trunk-kernel-6-1-115-libmali",
+   "release_tag": "retro-lite-cm5/linux-armbian-25-11-0-trunk-kernel-6-1-115-libmali",
+   "release_title": "Retro Lite CM5 / RetrOLED CM5 \u2014 Linux Armbian 25.11.0-trunk (kernel 6.1.115, libmali OpenGLES g13p0 + x11-wsi fixes)",
+   "source_url": "https://github.com/StonedEdge/Retro-Lite-CM5/releases/tag/Armbian-RetrOLED-CM5_6.1.115_libmali",
+   "source_page": "https://github.com/StonedEdge/Retro-Lite-CM5/releases",
+   "publisher": "maker (StonedEdge/Retro-Lite-CM5 project; designers StonedEdge/GinKage/notime2d8)",
+   "retrieved_date": "2026-12-31",
+   "timezone": "America/Los_Angeles",
+   "latest_verification": {
+    "date": "2026-12-31",
+    "timezone": "America/Los_Angeles",
+    "method": "GitHub API GET /repos/StonedEdge/Retro-Lite-CM5/releases re-checked at publish time 2026-12-31 (America/Los_Angeles), plus research-lane maker releases page check same date",
+    "listing_url": "https://github.com/StonedEdge/Retro-Lite-CM5/releases",
+    "newest_seen": "Armbian-RetrOLED-CM5_6.1.115_libmali (2025-04-27T01:58:56Z), kernel 6.1.115, notes call it 'the latest image'; next: Mesa 6.1.115 (2025-04-27), RetrOLED 6.1.75, Retro-Lite 6.1.75, Android 13 betas. No newer maker release.",
+    "evidence": "GitHub API release list order/dates and asset digest sha256:9541d6bb24ceabbee80604c12d0c609b1abae9ad2ff317813c38d7280d42800a, size 1944434080."
+   },
+   "package_type": "full",
+   "source_metadata_recheck_at_download": {
+    "method": "GitHub API / HEAD recheck recorded in latest_verification.evidence",
+    "files": {
+     "Armbian-unofficial_25.11.0-trunk_Retroled-cm5_noble_vendor_6.1.115_gnome_desktop.img.zip": {
+      "url": "https://github.com/StonedEdge/Retro-Lite-CM5/releases/download/Armbian-RetrOLED-CM5_6.1.115_libmali/Armbian-unofficial_25.11.0-trunk_Retroled-cm5_noble_vendor_6.1.115_gnome_desktop.img.zip",
+      "expected_size": 1944434080,
+      "github_digest": "sha256:9541d6bb24ceabbee80604c12d0c609b1abae9ad2ff317813c38d7280d42800a"
+     }
+    }
+   },
+   "published_checksum": "sha256:9541d6bb24ceabbee80604c12d0c609b1abae9ad2ff317813c38d7280d42800a",
+   "integrity": "sha256 + byte size computed on laptop after download; size compared with source metadata; maker-published checksum compared where one exists; archive/image contents listed (names/sizes only) for device/version and ROM/BIOS identity; nothing executed",
+   "manifest_check": null,
+   "contents_gate": {
+    "method": "7z extract container to staging (listing/hashing only, nothing executed, extracted copy deleted), partition table + FAT/ext filesystem listing via batch18_publish partition_scan, ROM/BIOS filename scan (is_rom_bios), raw string scan for version markers; unscanned filesystems recorded per-partition",
+    "container": "Armbian-unofficial_25.11.0-trunk_Retroled-cm5_noble_vendor_6.1.115_gnome_desktop.img.zip",
+    "container_size": 1944434080,
+    "extracted": [
+     {
+      "name": "Armbian-unofficial_25.11.0-trunk_Retroled-cm5_noble_vendor_6.1.115_gnome_desktop.img",
+      "size": 6635388928,
+      "sha256": "b8830aa636730517f21db77829a5e67dedccae10a23382be78b647408027ce4e"
+     }
+    ],
+    "partition_scans": [
+     {
+      "image": "Armbian-unofficial_25.11.0-trunk_Retroled-cm5_noble_vendor_6.1.115_gnome_desktop.img",
+      "partitions": [
+       {
+        "index": 1,
+        "type": "gpt",
+        "name": "rootfs",
+        "start_lba": 32768,
+        "sectors": 12924928,
+        "size": 6617563136,
+        "fs_magic": "ext",
+        "summary": {
+         "file_count": 92248,
+         "dir_count": 8661,
+         "top_dirs": [
+          "bin.usr-is-merged",
+          "boot",
+          "dev",
+          "etc",
+          "home",
+          "lib.usr-is-merged",
+          "lost+found",
+          "media",
+          "mnt",
+          "opt",
+          "proc",
+          "root",
+          "run",
+          "sbin.usr-is-merged",
+          "selinux",
+          "srv",
+          "sys",
+          "tmp",
+          "usr",
+          "var"
+         ],
+         "root_files": [
+          "bin",
+          "lib",
+          "sbin"
+         ],
+         "ext_histogram_top": [
+          [
+           "(none)",
+           15841
+          ],
+          [
+           ".svg",
+           12071
+          ],
+          [
+           ".gz",
+           10216
+          ],
+          [
+           ".h",
+           5521
+          ],
+          [
+           ".mo",
+           2452
+          ],
+          [
+           ".py",
+           2430
+          ],
+          [
+           ".ko",
+           2273
+          ],
+          [
+           ".rst",
+           2055
+          ],
+          [
+           ".pyc",
+           2022
+          ],
+          [
+           ".page",
+           1830
+          ],
+          [
+           ".cmake",
+           1806
+          ],
+          [
+           ".vim",
+           1671
+          ],
+          [
+           ".so",
+           1550
+          ],
+          [
+           ".png",
+           1533
+          ],
+          [
+           ".xml",
+           1416
+          ],
+          [
+           ".list",
+           1416
+          ],
+          [
+           ".md5sums",
+           1416
+          ],
+          [
+           ".pl",
+           1253
+          ],
+          [
+           ".txt",
+           1148
+          ],
+          [
+           ".js",
+           993
+          ],
+          [
+           ".conf",
+           965
+          ],
+          [
+           ".pm",
+           961
+          ],
+          [
+           ".0",
+           924
+          ],
+          [
+           ".dtb",
+           884
+          ],
+          [
+           ".json",
+           706
+          ]
+         ],
+         "suspected_rom_count": 175,
+         "suspected_rom_sample": [
+          {
+           "path": "etc/locale.gen",
+           "size": 9563
+          },
+          {
+           "path": "etc/ssl/certs/ca-certificates.crt",
+           "size": 219342
+          },
+          {
+           "path": "usr/include/mgba/internal/gba/bios.h",
+           "size": 2076
+          },
+          {
+           "path": "usr/include/linux/apm_bios.h",
+           "size": 3683
+          },
+          {
+           "path": "usr/lib/firmware/mt7662_rom_patch.bin",
+           "size": 29
+          },
+          {
+           "path": "usr/lib/firmware/mediatek/ROMv2_lm_patch_1_0_hdr.bin",
+           "size": 113080
+          },
+          {
+           "path": "usr/lib/firmware/mediatek/ROMv2_lm_patch_1_1_hdr.bin",
+           "size": 50296
+          },
+          {
+           "path": "usr/lib/firmware/mediatek/mt7662_rom_patch.bin",
+           "size": 26350
+          },
+          {
+           "path": "usr/lib/firmware/mediatek/mt7915_eeprom_dbdc.bin",
+           "size": 3584
+          },
+          {
+           "path": "usr/lib/firmware/mediatek/mt7915_eeprom.bin",
+           "size": 3584
+          },
+          {
+           "path": "usr/lib/firmware/mediatek/mt7915_rom_patch.bin",
+           "size": 144544
+          },
+          {
+           "path": "usr/lib/modules/6.1.115-vendor-rk35xx/kernel/net/netfilter/nf_conntrack_netbios_ns.ko",
+           "size": 7776
+          },
+          {
+           "path": "usr/lib/thunar-archive-plugin/xarchiver.tap",
+           "size": 1468
+          },
+          {
+           "path": "usr/sbin/doc_loadbios",
+           "size": 67672
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/AC_RAIZ_FNMT-RCM.crt",
+           "size": 1972
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/ACCVRAIZ1.crt",
+           "size": 2772
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/AC_RAIZ_FNMT-RCM_SERVIDORES_SEGUROS.crt",
+           "size": 904
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/Atos_TrustedRoot_2011.crt",
+           "size": 1261
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/Certainly_Root_E1.crt",
+           "size": 741
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/BJCA_Global_Root_CA2.crt",
+           "size": 806
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/Autoridad_de_Certificacion_Firmaprofesional_CIF_A62634068.crt",
+           "size": 2167
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/Baltimore_CyberTrust_Root.crt",
+           "size": 1261
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/COMODO_ECC_Certification_Authority.crt",
+           "size": 940
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/COMODO_RSA_Certification_Authority.crt",
+           "size": 2086
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/Certum_Trusted_Root_CA.crt",
+           "size": 2053
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/Certum_EC-384_CA.crt",
+           "size": 891
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/CommScope_Public_Trust_ECC_Root-01.crt",
+           "size": 794
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/Certum_Trusted_Network_CA_2.crt",
+           "size": 2078
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/Entrust.net_Premium_2048_Secure_Server_CA.crt",
+           "size": 1505
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/CommScope_Public_Trust_ECC_Root-02.crt",
+           "size": 794
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/CommScope_Public_Trust_RSA_Root-01.crt",
+           "size": 1939
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/CommScope_Public_Trust_RSA_Root-02.crt",
+           "size": 1939
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/Comodo_AAA_Services_root.crt",
+           "size": 1517
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/D-TRUST_BR_Root_CA_1_2020.crt",
+           "size": 1050
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/D-TRUST_EV_Root_CA_1_2020.crt",
+           "size": 1050
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/D-TRUST_Root_Class_3_CA_2_2009.crt",
+           "size": 1517
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/DigiCert_Assured_ID_Root_G2.crt",
+           "size": 1306
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/DigiCert_Assured_ID_Root_G3.crt",
+           "size": 851
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/DigiCert_Global_Root_G3.crt",
+           "size": 839
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/DigiCert_High_Assurance_EV_Root_CA.crt",
+           "size": 1367
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/DigiCert_TLS_ECC_P384_Root_G5.crt",
+           "size": 790
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/DigiCert_Trusted_Root_G4.crt",
+           "size": 1988
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/Entrust_Root_Certification_Authority_-_EC1.crt",
+           "size": 1090
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/GLOBALTRUST_2020.crt",
+           "size": 1972
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/Entrust_Root_Certification_Authority_-_G4.crt",
+           "size": 2244
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/GTS_Root_R2.crt",
+           "size": 1911
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/IdenTrust_Commercial_Root_CA_1.crt",
+           "size": 1923
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/GlobalSign_ECC_Root_CA_-_R4.crt",
+           "size": 704
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/GlobalSign_Root_CA_-_R3.crt",
+           "size": 1229
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/GlobalSign_Root_CA_-_R6.crt",
+           "size": 1972
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/Go_Daddy_Class_2_CA.crt",
+           "size": 1448
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/HARICA_TLS_ECC_Root_CA_2021.crt",
+           "size": 867
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/HARICA_TLS_RSA_Root_CA_2021.crt",
+           "size": 2017
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/HiPKI_Root_CA_-_G1.crt",
+           "size": 1939
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/Microsec_e-Szigno_Root_CA_2009.crt",
+           "size": 1460
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/OISTE_WISeKey_Global_Root_GB_CA.crt",
+           "size": 1346
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/Microsoft_ECC_Root_Certificate_Authority_2017.crt",
+           "size": 875
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/NAVER_Global_Root_Certification_Authority.crt",
+           "size": 2013
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/OISTE_WISeKey_Global_Root_GC_CA.crt",
+           "size": 895
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/QuoVadis_Root_CA_2_G3.crt",
+           "size": 1923
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/QuoVadis_Root_CA_3.crt",
+           "size": 2354
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/QuoVadis_Root_CA_3_G3.crt",
+           "size": 1923
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/SSL.com_EV_Root_Certification_Authority_ECC.crt",
+           "size": 956
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/SecureSign_RootCA11.crt",
+           "size": 1249
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/SZAFIR_ROOT_CA2.crt",
+           "size": 1257
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/SSL.com_EV_Root_Certification_Authority_RSA_R2.crt",
+           "size": 2114
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/SSL.com_Root_Certification_Authority_ECC.crt",
+           "size": 944
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/SSL.com_Root_Certification_Authority_RSA.crt",
+           "size": 2094
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/Sectigo_Public_Server_Authentication_Root_R46.crt",
+           "size": 1980
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/SwissSign_Silver_CA_-_G2.crt",
+           "size": 2049
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/Security_Communication_RootCA2.crt",
+           "size": 1261
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/Starfield_Root_Certificate_Authority_-_G2.crt",
+           "size": 1399
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/Starfield_Services_Root_Certificate_Authority_-_G2.crt",
+           "size": 1424
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/TWCA_Global_Root_CA.crt",
+           "size": 1883
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/TunTrust_Root_CA.crt",
+           "size": 2037
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/TUBITAK_Kamu_SM_SSL_Kok_Sertifikasi_-_Surum_1.crt",
+           "size": 1582
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/TrustAsia_Global_Root_CA_G4.crt",
+           "size": 871
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/Trustwave_Global_ECC_P256_Certification_Authority.crt",
+           "size": 883
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/certSIGN_Root_CA_G2.crt",
+           "size": 1891
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/UCA_Global_G2_Root.crt",
+           "size": 1891
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/Trustwave_Global_ECC_P384_Certification_Authority.crt",
+           "size": 969
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/UCA_Extended_Validation_Root.crt",
+           "size": 1915
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/USERTrust_ECC_Certification_Authority.crt",
+           "size": 948
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/vTrus_ECC_Root_CA.crt",
+           "size": 774
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/e-Szigno_Root_CA_2017.crt",
+           "size": 843
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/Actalis_Authentication_Root_CA.crt",
+           "size": 2049
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/CFCA_EV_ROOT.crt",
+           "size": 1984
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/Atos_TrustedRoot_Root_CA_ECC_TLS_2021.crt",
+           "size": 782
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/Atos_TrustedRoot_Root_CA_RSA_TLS_2021.crt",
+           "size": 1931
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/Certainly_Root_R1.crt",
+           "size": 1891
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/Amazon_Root_CA_4.crt",
+           "size": 737
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/DigiCert_TLS_RSA4096_Root_G5.crt",
+           "size": 1931
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/Certigna.crt",
+           "size": 1330
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/GlobalSign_Root_R46.crt",
+           "size": 1915
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/BJCA_Global_Root_CA1.crt",
+           "size": 1952
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/Microsoft_RSA_Root_Certificate_Authority_2017.crt",
+           "size": 2021
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/D-TRUST_Root_Class_3_CA_2_EV_2009.crt",
+           "size": 1537
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/GlobalSign_Root_CA.crt",
+           "size": 1261
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/Entrust_Root_Certification_Authority_-_G2.crt",
+           "size": 1533
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/Amazon_Root_CA_2.crt",
+           "size": 1883
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/Hellenic_Academic_and_Research_Institutions_ECC_RootCA_2015.crt",
+           "size": 1017
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/GlobalSign_ECC_Root_CA_-_R5.crt",
+           "size": 794
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/ANF_Secure_Server_Root_CA.crt",
+           "size": 2118
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/GTS_Root_R3.crt",
+           "size": 765
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/ISRG_Root_X2.crt",
+           "size": 790
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/Amazon_Root_CA_3.crt",
+           "size": 656
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/ISRG_Root_X1.crt",
+           "size": 1939
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/NetLock_Arany_=Class_Gold=_F\u0151tan\u00fas\u00edtv\u00e1ny.crt",
+           "size": 1476
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/IdenTrust_Public_Sector_Root_CA_1.crt",
+           "size": 1931
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/Buypass_Class_3_Root_CA.crt",
+           "size": 1915
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/DigiCert_Global_Root_G2.crt",
+           "size": 1294
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/AffirmTrust_Premium_ECC.crt",
+           "size": 753
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/QuoVadis_Root_CA_2.crt",
+           "size": 2041
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/Buypass_Class_2_Root_CA.crt",
+           "size": 1915
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/Amazon_Root_CA_1.crt",
+           "size": 1188
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/DigiCert_Global_Root_CA.crt",
+           "size": 1338
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/Certum_Trusted_Network_CA.crt",
+           "size": 1354
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/DigiCert_Assured_ID_Root_CA.crt",
+           "size": 1350
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/SSL.com_TLS_RSA_Root_CA_2022.crt",
+           "size": 1980
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/GDCA_TrustAUTH_R5_ROOT.crt",
+           "size": 1980
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/GTS_Root_R4.crt",
+           "size": 765
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/AffirmTrust_Networking.crt",
+           "size": 1204
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/Izenpe.com.crt",
+           "size": 2122
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/Go_Daddy_Root_Certificate_Authority_-_G2.crt",
+           "size": 1367
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/CA_Disig_Root_R2.crt",
+           "size": 1935
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/QuoVadis_Root_CA_1_G3.crt",
+           "size": 1923
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/Hongkong_Post_Root_CA_3.crt",
+           "size": 2074
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/Certigna_Root_CA.crt",
+           "size": 2264
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/Hellenic_Academic_and_Research_Institutions_RootCA_2015.crt",
+           "size": 2155
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/Entrust_Root_Certification_Authority.crt",
+           "size": 1643
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/COMODO_Certification_Authority.crt",
+           "size": 1489
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/AffirmTrust_Premium.crt",
+           "size": 1891
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/AffirmTrust_Commercial.crt",
+           "size": 1204
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/GlobalSign_Root_E46.crt",
+           "size": 769
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/GTS_Root_R1.crt",
+           "size": 1911
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/SSL.com_TLS_ECC_Root_CA_2022.crt",
+           "size": 834
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/Starfield_Class_2_CA.crt",
+           "size": 1468
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/SecureTrust_CA.crt",
+           "size": 1350
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/Sectigo_Public_Server_Authentication_Root_E46.crt",
+           "size": 834
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/Secure_Global_CA.crt",
+           "size": 1354
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/Security_Communication_ECC_RootCA1.crt",
+           "size": 830
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/Security_Communication_RootCA3.crt",
+           "size": 1968
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/SwissSign_Gold_CA_-_G2.crt",
+           "size": 2045
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/Security_Communication_Root_CA.crt",
+           "size": 1224
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/TWCA_Root_Certification_Authority.crt",
+           "size": 1269
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/T-TeleSec_GlobalRoot_Class_2.crt",
+           "size": 1367
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/T-TeleSec_GlobalRoot_Class_3.crt",
+           "size": 1367
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/TeliaSonera_Root_CA_v1.crt",
+           "size": 1870
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/Telia_Root_CA_v2.crt",
+           "size": 1952
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/TrustAsia_Global_Root_CA_G3.crt",
+           "size": 2017
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/Trustwave_Global_Certification_Authority.crt",
+           "size": 2090
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/XRamp_Global_CA_Root.crt",
+           "size": 1513
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/certSIGN_ROOT_CA.crt",
+           "size": 1176
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/USERTrust_RSA_Certification_Authority.crt",
+           "size": 2094
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/ePKI_Root_Certification_Authority.crt",
+           "size": 2033
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/emSign_Root_CA_-_G1.crt",
+           "size": 1302
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/emSign_ECC_Root_CA_-_C3.crt",
+           "size": 814
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/emSign_ECC_Root_CA_-_G3.crt",
+           "size": 859
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/emSign_Root_CA_-_C1.crt",
+           "size": 1257
+          },
+          {
+           "path": "usr/share/ca-certificates/mozilla/vTrus_Root_CA.crt",
+           "size": 1911
+          },
+          {
+           "path": "usr/share/man/man7/smbios-type-11.7.gz",
+           "size": 1030
+          },
+          {
+           "path": "usr/share/glmark2/models/asteroid-high.3ds",
+           "size": 672087
+          },
+          {
+           "path": "usr/share/glmark2/models/asteroid-low.3ds",
+           "size": 10183
+          },
+          {
+           "path": "usr/share/glmark2/models/cat.3ds",
+           "size": 231714
+          },
+          {
+           "path": "usr/share/glmark2/models/cube.3ds",
+           "size": 699
+          },
+          {
+           "path": "usr/share/glmark2/models/horse.3ds",
+           "size": 143522
+          },
+          {
+           "path": "usr/share/vkmark/models/horse.3ds",
+           "size": 143522
+          },
+          {
+           "path": "usr/share/vkmark/models/cat.3ds",
+           "size": 231714
+          },
+          {
+           "path": "usr/share/vkmark/models/cube.3ds",
+           "size": 699
+          },
+          {
+           "path": "usr/share/doc/ca-certificates/examples/ca-certificates-local/local/Local_Root_CA.crt",
+           "size": 123
+          },
+          {
+           "path": "usr/share/doc/openvpn/examples/sample-keys/client-ec.crt",
+           "size": 4846
+          },
+          {
+           "path": "usr/share/doc/openvpn/examples/sample-keys/ca.crt",
+           "size": 2224
+          },
+          {
+           "path": "usr/share/doc/openvpn/examples/sample-keys/client.crt",
+           "size": 5981
+          },
+          {
+           "path": "usr/share/doc/openvpn/examples/sample-keys/server-ec.crt",
+           "size": 5301
+          },
+          {
+           "path": "usr/share/doc/openvpn/examples/sample-keys/server.crt",
+           "size": 6438
+          }
+         ],
+         "suspected_rom_bytes": 2332472,
+         "total_file_bytes": 4932912848
+        },
+        "all_files_sample": [
+         {
+          "path": "bin",
+          "size": 7
+         },
+         {
+          "path": "lib",
+          "size": 7
+         },
+         {
+          "path": "sbin",
+          "size": 8
+         },
+         {
+          "path": "etc/motd",
+          "size": 13
+         },
+         {
+          "path": "etc/mtab",
+          "size": 19
+         },
+         {
+          "path": "etc/resolv.conf",
+          "size": 37
+         },
+         {
+          "path": "etc/rmt",
+          "size": 13
+         },
+         {
+          "path": "etc/NetworkManager/conf.d/default-wifi-powersave-on.conf",
+          "size": 32
+         },
+         {
+          "path": "etc/NetworkManager/conf.d/00-armbian-readme.conf",
+          "size": 103
+         },
+         {
+          "path": "etc/NetworkManager/conf.d/zz-10-override-wifi-random-mac-disable.conf",
+          "size": 86
+         },
+         {
+          "path": "etc/NetworkManager/conf.d/zz-20-override-wifi-powersave-disable.conf",
+          "size": 32
+         },
+         {
+          "path": "etc/NetworkManager/NetworkManager.conf",
+          "size": 98
+         },
+         {
+          "path": "etc/UPower/UPower.conf",
+          "size": 2847
+         },
+         {
+          "path": "etc/X11/Xreset.d/README",
+          "size": 205
+         },
+         {
+          "path": "etc/X11/Xresources/x11-common",
+          "size": 319
+         },
+         {
+          "path": "etc/X11/Xsession.d/20x11-common_process-args",
+          "size": 1867
+         },
+         {
+          "path": "etc/X11/Xsession.d/20dbus_xdg-runtime",
+          "size": 1115
+         },
+         {
+          "path": "etc/X11/Xsession.d/50x11-common_determine-startup",
+          "size": 1568
+         },
+         {
+          "path": "etc/X11/Xsession.d/30x11-common_xresources",
+          "size": 878
+         },
+         {
+          "path": "etc/X11/Xsession.d/35x11-common_xhost-local",
+          "size": 389
+         }
+        ]
+       }
+      ],
+      "files_listed": 92248,
+      "suspected_roms": [
+       {
+        "path": "etc/locale.gen",
+        "size": 9563
+       },
+       {
+        "path": "etc/ssl/certs/ca-certificates.crt",
+        "size": 219342
+       },
+       {
+        "path": "usr/include/mgba/internal/gba/bios.h",
+        "size": 2076
+       },
+       {
+        "path": "usr/include/linux/apm_bios.h",
+        "size": 3683
+       },
+       {
+        "path": "usr/lib/firmware/mt7662_rom_patch.bin",
+        "size": 29
+       },
+       {
+        "path": "usr/lib/firmware/mediatek/ROMv2_lm_patch_1_0_hdr.bin",
+        "size": 113080
+       },
+       {
+        "path": "usr/lib/firmware/mediatek/ROMv2_lm_patch_1_1_hdr.bin",
+        "size": 50296
+       },
+       {
+        "path": "usr/lib/firmware/mediatek/mt7662_rom_patch.bin",
+        "size": 26350
+       },
+       {
+        "path": "usr/lib/firmware/mediatek/mt7915_eeprom_dbdc.bin",
+        "size": 3584
+       },
+       {
+        "path": "usr/lib/firmware/mediatek/mt7915_eeprom.bin",
+        "size": 3584
+       },
+       {
+        "path": "usr/lib/firmware/mediatek/mt7915_rom_patch.bin",
+        "size": 144544
+       },
+       {
+        "path": "usr/lib/modules/6.1.115-vendor-rk35xx/kernel/net/netfilter/nf_conntrack_netbios_ns.ko",
+        "size": 7776
+       },
+       {
+        "path": "usr/lib/thunar-archive-plugin/xarchiver.tap",
+        "size": 1468
+       },
+       {
+        "path": "usr/sbin/doc_loadbios",
+        "size": 67672
+       },
+       {
+        "path": "usr/share/ca-certificates/mozilla/AC_RAIZ_FNMT-RCM.crt",
+        "size": 1972
+       },
+       {
+        "path": "usr/share/ca-certificates/mozilla/ACCVRAIZ1.crt",
+        "size": 2772
+       },
+       {
+        "path": "usr/share/ca-certificates/mozilla/AC_RAIZ_FNMT-RCM_SERVIDORES_SEGUROS.crt",
+        "size": 904
+       },
+       {
+        "path": "usr/share/ca-certificates/mozilla/Atos_TrustedRoot_2011.crt",
+        "size": 1261
+       },
+       {
+        "path": "usr/share/ca-certificates/mozilla/Certainly_Root_E1.crt",
+        "size": 741
+       },
+       {
+        "path": "usr/share/ca-certificates/mozilla/BJCA_Global_Root_CA2.crt",
+        "size": 806
+       },
+       {
+        "path": "usr/share/ca-certificates/mozilla/Autoridad_de_Certificacion_Firmaprofesional_CIF_A62634068.crt",
+        "size": 2167
+       },
+       {
+        "path": "usr/share/ca-certificates/mozilla/Baltimore_CyberTrust_Root.crt",
+        "size": 1261
+       },
+       {
+        "path": "usr/share/ca-certificates/mozilla/COMODO_ECC_Certification_Authority.crt",
+        "size": 940
+       },
+       {
+        "path": "usr/share/ca-certificates/mozilla/COMODO_RSA_Certification_Authority.crt",
+        "size": 2086
+       },
+       {
+        "path": "usr/share/ca-certificates/mozilla/Certum_Trusted_Root_CA.crt",
+        "size": 2053
+       },
+       {
+        "path": "usr/share/ca-certificates/mozilla/Certum_EC-384_CA.crt",
+        "size": 891
+       },
+       {
+        "path": "usr/share/ca-certificates/mozilla/CommScope_Public_Trust_ECC_Root-01.crt",
+        "size": 794
+       },
+       {
+        "path": "usr/share/ca-certificates/mozilla/Certum_Trusted_Network_CA_2.crt",
+        "size": 2078
+       },
+       {
+        "path": "usr/share/ca-certificates/mozilla/Entrust.net_Premium_2048_Secure_Server_CA.crt",
+        "size": 1505
+       },
+       {
+        "path": "usr/share/ca-certificates/mozilla/CommScope_Public_Trust_ECC_Root-02.crt",
+        "size": 794
+       },
+       {
+        "path": "usr/share/ca-certificates/mozilla/CommScope_Public_Trust_RSA_Root-01.crt",
+        "size": 1939
+       },
+       {
+        "path": "usr/share/ca-certificates/mozilla/CommScope_Public_Trust_RSA_Root-02.crt",
+        "size": 1939
+       },
+       {
+        "path": "usr/share/ca-certificates/mozilla/Comodo_AAA_Services_root.crt",
+        "size": 1517
+       },
+       {
+        "path": "usr/share/ca-certificates/mozilla/D-TRUST_BR_Root_CA_1_2020.crt",
+        "size": 1050
+       },
+       {
+        "path": "usr/share/ca-certificates/mozilla/D-TRUST_EV_Root_CA_1_2020.crt",
+        "size": 1050
+       },
+       {
+        "path": "usr/share/ca-certificates/mozilla/D-TRUST_Root_Class_3_CA_2_2009.crt",
+        "size": 1517
+       },
+       {
+        "path": "usr/share/ca-certificates/mozilla/DigiCert_Assured_ID_Root_G2.crt",
+        "size": 1306
+       },
+       {
+        "path": "usr/share/ca-certificates/mozilla/DigiCert_Assured_ID_Root_G3.crt",
+        "size": 851
+       },
+       {
+        "path": "usr/share/ca-certificates/mozilla/DigiCert_Global_Root_G3.crt",
+        "size": 839
+       },
+       {
+        "path": "usr/share/ca-certificates/mozilla/DigiCert_High_Assurance_EV_Root_CA.crt",
+        "size": 1367
+       },
+       {
+        "path": "usr/share/ca-certificates/mozilla/DigiCert_TLS_ECC_P384_Root_G5.crt",
+        "size": 790
+       },
+       {
+        "path": "usr/share/ca-certificates/mozilla/DigiCert_Trusted_Root_G4.crt",
+        "size": 1988
+       },
+       {
+        "path": "usr/share/ca-certificates/mozilla/Entrust_Root_Certification_Authority_-_EC1.crt",
+        "size": 1090
+       },
+       {
+        "path": "usr/share/ca-certificates/mozilla/GLOBALTRUST_2020.crt",
+        "size": 1972
+       },
+       {
+        "path": "usr/share/ca-certificates/mozilla/Entrust_Root_Certification_Authority_-_G4.crt",
+        "size": 2244
+       },
+       {
+        "path": "usr/share/ca-certificates/mozilla/GTS_Root_R2.crt",
+        "size": 1911
+       },
+       {
+        "path": "usr/share/ca-certificates/mozilla/IdenTrust_Commercial_Root_CA_1.crt",
+        "size": 1923
+       },
+       {
+        "path": "usr/share/ca-certificates/mozilla/GlobalSign_ECC_Root_CA_-_R4.crt",
+        "size": 704
+       },
+       {
+        "path": "usr/share/ca-certificates/mozilla/GlobalSign_Root_CA_-_R3.crt",
+        "size": 1229
+       },
+       {
+        "path": "usr/share/ca-certificates/mozilla/GlobalSign_Root_CA_-_R6.crt",
+        "size": 1972
+       },
+       {
+        "path": "usr/share/ca-certificates/mozilla/Go_Daddy_Class_2_CA.crt",
+        "size": 1448
+       },
+       {
+        "path": "usr/share/ca-certificates/mozilla/HARICA_TLS_ECC_Root_CA_2021.crt",
+        "size": 867
+       },
+       {
+        "path": "usr/share/ca-certificates/mozilla/HARICA_TLS_RSA_Root_CA_2021.crt",
+        "size": 2017
+       },
+       {
+        "path": "usr/share/ca-certificates/mozilla/HiPKI_Root_CA_-_G1.crt",
+        "size": 1939
+       },
+       {
+        "path": "usr/share/ca-certificates/mozilla/Microsec_e-Szigno_Root_CA_2009.crt",
+        "size": 1460
+       },
+       {
+        "path": "usr/share/ca-certificates/mozilla/OISTE_WISeKey_Global_Root_GB_CA.crt",
+        "size": 1346
+       },
+       {
+        "path": "usr/share/ca-certificates/mozilla/Microsoft_ECC_Root_Certificate_Authority_2017.crt",
+        "size": 875
+       },
+       {
+        "path": "usr/share/ca-certificates/mozilla/NAVER_Global_Root_Certification_Authority.crt",
+        "size": 2013
+       },
+       {
+        "path": "usr/share/ca-certificates/mozilla/OISTE_WISeKey_Global_Root_GC_CA.crt",
+        "size": 895
+       },
+       {
+        "path": "usr/share/ca-certificates/mozilla/QuoVadis_Root_CA_2_G3.crt",
+        "size": 1923
+       },
+       {
+        "path": "usr/share/ca-certificates/mozilla/QuoVadis_Root_CA_3.crt",
+        "size": 2354
+       },
+       {
+        "path": "usr/share/ca-certificates/mozilla/QuoVadis_Root_CA_3_G3.crt",
+        "size": 1923
+       },
+       {
+        "path": "usr/share/ca-certificates/mozilla/SSL.com_EV_Root_Certification_Authority_ECC.crt",
+        "size": 956
+       },
+       {
+        "path": "usr/share/ca-certificates/mozilla/SecureSign_RootCA11.crt",
+        "size": 1249
+       },
+       {
+        "path": "usr/share/ca-certificates/mozilla/SZAFIR_ROOT_CA2.crt",
+        "size": 1257
+       },
+       {
+        "path": "usr/share/ca-certificates/mozilla/SSL.com_EV_Root_Certification_Authority_RSA_R2.crt",
+        "size": 2114
+       },
+       {
+        "path": "usr/share/ca-certificates/mozilla/SSL.com_Root_Certification_Authority_ECC.crt",
+        "size": 944
+       },
+       {
+        "path": "usr/share/ca-certificates/mozilla/SSL.com_Root_Certification_Authority_RSA.crt",
+        "size": 2094
+       },
+       {
+        "path": "usr/share/ca-certificates/mozilla/Sectigo_Public_Server_Authentication_Root_R46.crt",
+        "size": 1980
+       },
+       {
+        "path": "usr/share/ca-certificates/mozilla/SwissSign_Silver_CA_-_G2.crt",
+        "size": 2049
+       },
+       {
+        "path": "usr/share/ca-certificates/mozilla/Security_Communication_RootCA2.crt",
+        "size": 1261
+       },
+       {
+        "path": "usr/share/ca-certificates/mozilla/Starfield_Root_Certificate_Authority_-_G2.crt",
+        "size": 1399
+       },
+       {
+        "path": "usr/share/ca-certificates/mozilla/Starfield_Services_Root_Certificate_Authority_-_G2.crt",
+        "size": 1424
+       },
+       {
+        "path": "usr/share/ca-certificates/mozilla/TWCA_Global_Root_CA.crt",
+        "size": 1883
+       },
+       {
+        "path": "usr/share/ca-certificates/mozilla/TunTrust_Root_CA.crt",
+        "size": 2037
+       },
+       {
+        "path": "usr/share/ca-certificates/mozilla/TUBITAK_Kamu_SM_SSL_Kok_Sertifikasi_-_Surum_1.crt",
+        "size": 1582
+       },
+       {
+        "path": "usr/share/ca-certificates/mozilla/TrustAsia_Global_Root_CA_G4.crt",
+        "size": 871
+       },
+       {
+        "path": "usr/share/ca-certificates/mozilla/Trustwave_Global_ECC_P256_Certification_Authority.crt",
+        "size": 883
+       },
+       {
+        "path": "usr/share/ca-certificates/mozilla/certSIGN_Root_CA_G2.crt",
+        "size": 1891
+       },
+       {
+        "path": "usr/share/ca-certificates/mozilla/UCA_Global_G2_Root.crt",
+        "size": 1891
+       },
+       {
+        "path": "usr/share/ca-certificates/mozilla/Trustwave_Global_ECC_P384_Certification_Authority.crt",
+        "size": 969
+       },
+       {
+        "path": "usr/share/ca-certificates/mozilla/UCA_Extended_Validation_Root.crt",
+        "size": 1915
+       },
+       {
+        "path": "usr/share/ca-certificates/mozilla/USERTrust_ECC_Certification_Authority.crt",
+        "size": 948
+       },
+       {
+        "path": "usr/share/ca-certificates/mozilla/vTrus_ECC_Root_CA.crt",
+        "size": 774
+       },
+       {
+        "path": "usr/share/ca-certificates/mozilla/e-Szigno_Root_CA_2017.crt",
+        "size": 843
+       },
+       {
+        "path": "usr/share/ca-certificates/mozilla/Actalis_Authentication_Root_CA.crt",
+        "size": 2049
+       },
+       {
+        "path": "usr/share/ca-certificates/mozilla/CFCA_EV_ROOT.crt",
+        "size": 1984
+       },
+       {
+        "path": "usr/share/ca-certificates/mozilla/Atos_TrustedRoot_Root_CA_ECC_TLS_2021.crt",
+        "size": 782
+       },
+       {
+        "path": "usr/share/ca-certificates/mozilla/Atos_TrustedRoot_Root_CA_RSA_TLS_2021.crt",
+        "size": 1931
+       },
+       {
+        "path": "usr/share/ca-certificates/mozilla/Certainly_Root_R1.crt",
+        "size": 1891
+       },
+       {
+        "path": "usr/share/ca-certificates/mozilla/Amazon_Root_CA_4.crt",
+        "size": 737
+       },
+       {
+        "path": "usr/share/ca-certificates/mozilla/DigiCert_TLS_RSA4096_Root_G5.crt",
+        "size": 1931
+       },
+       {
+        "path": "usr/share/ca-certificates/mozilla/Certigna.crt",
+        "size": 1330
+       },
+       {
+        "path": "usr/share/ca-certificates/mozilla/GlobalSign_Root_R46.crt",
+        "size": 1915
+       },
+       {
+        "path": "usr/share/ca-certificates/mozilla/BJCA_Global_Root_CA1.crt",
+        "size": 1952
+       },
+       {
+        "path": "usr/share/ca-certificates/mozilla/Microsoft_RSA_Root_Certificate_Authority_2017.crt",
+        "size": 2021
+       },
+       {
+        "path": "usr/share/ca-certificates/mozilla/D-TRUST_Root_Class_3_CA_2_EV_2009.crt",
+        "size": 1537
+       },
+       {
+        "path": "usr/share/ca-certificates/mozilla/GlobalSign_Root_CA.crt",
+        "size": 1261
+       },
+       {
+        "path": "usr/share/ca-certificates/mozilla/Entrust_Root_Certification_Authority_-_G2.crt",
+        "size": 1533
+       },
+       {
+        "path": "usr/share/ca-certificates/mozilla/Amazon_Root_CA_2.crt",
+        "size": 1883
+       }
+      ],
+      "suspected_rom_count": 175
+     }
+    ],
+    "string_scan": {
+     "Armbian-unofficial_25.11.0-trunk_Retroled-cm5_noble_vendor_6.1.115_gnome_desktop.img": {
+      "VERSION_ID": [
+       {
+        "offset": 62720552,
+        "context": "............................ID=.............................VERSION_ID=.............................PRETTY_NAME=............................DISTRIB_ID=............................."
+       },
+       {
+        "offset": 111369880,
+        "context": "'%s': %s....Unable to read line in file '%s': %s....NAME....VERSION_ID......HOME_URL........Unable to open hardware database: %s....ID_VENDOR_FROM_DATABASE.ID_MODEL_FROM_DATABASE.."
+       },
+       {
+        "offset": 121143160,
+        "context": "....Invalid character reference.....basic_string::_M_create.VERSION_ID=.....PRETTY_NAME=..../etc/os-release./usr/lib/os-release...../etc/redhat-release...../etc/debian_version....."
+       },
+       {
+        "offset": 223633389,
+        "context": "der represents the priority order:..    * the value of the \"VERSION_ID\" attribute of the os-release file,.    * the value of the \"Release\" attribute returned by the lsb_release.   "
+       },
+       {
+        "offset": 223693533,
+        "context": "der represents the priority order:..    * the value of the \"VERSION_ID\" attribute of the os-release file,.    * the value of the \"Release\" attribute returned by the lsb_release.   "
+       },
+       {
+        "offset": 332533924,
+        "context": "g_system_name(info[\"NAME\"]).            version = info.get(\"VERSION_ID\").            if name and version:.                self._os_version = (name, version).                return "
+       },
+       {
+        "offset": 332701916,
+        "context": "t exist,.        'lsb_release -sir' output..        ..NAME..VERSION_IDz-. Falling back to calling 'lsb_release -sir'.N..lsb_releasez.-sirFT)...check..stdout..stderr..text..... )..."
+       },
+       {
+        "offset": 335966953,
+        "context": "ODENAME\").        self.result[\"Release\"] = self.result.get(\"VERSION_ID\")..    def parse(self):.        f = open(self.file).        for line in f:.            line = line.strip().  "
+       }
+      ],
+      "STEAMOS_VERSION": [],
+      "3.8.14": [],
+      "Retroled": [
+       {
+        "offset": 6631223605,
+        "context": "an-unofficial.Revision:       25.11.0-trunk.Board:          Retroled-cm5.Kernel:         Linux  (vendor).Build date:     31.08.2025.Sources:        https://api:11cfa0286dbfb2b18e08"
+       }
+      ],
+      "retro-lite": [
+       {
+        "offset": 1553985264,
+        "context": "-lp5-v10.dtb.... ...rk3588s-orangepi-5b.dtb.....0...rk3588s-retro-lite-cm5.dtb..................(. .rk3588s-radxa-cm5-rpi-cm4-io.dtb....,.#.rk3588s-tablet-rk806-single-v10.dtb....."
+       },
+       {
+        "offset": 1843295802,
+        "context": "-Se092-P184f-H8c72-V920a-B11a8-R448a..Package: linux-u-boot-retro-lite-cm5-vendor.Priority: optional.Section: kernel.Installed-Size: 1848.Maintainer: Armbian Linux <info@armbian.co"
+       },
+       {
+        "offset": 1843296086,
+        "context": "ian-u-boot, u-boot-sunxi.Filename: pool/main/l/linux-u-boot-retro-lite-cm5-vendor/linux-u-boot-retro-lite-cm5-vendor_25.5.1_arm64__2017.09-S3e40-P187d-H7573-Ve93e-Bb703-R448a.deb.S"
+       },
+       {
+        "offset": 1843296121,
+        "context": "pool/main/l/linux-u-boot-retro-lite-cm5-vendor/linux-u-boot-retro-lite-cm5-vendor_25.5.1_arm64__2017.09-S3e40-P187d-H7573-Ve93e-Bb703-R448a.deb.Size: 554740.MD5sum: b24589ef8f00cb6"
+       },
+       {
+        "offset": 1843296544,
+        "context": "cf2b2da437a88a90dd80d93090f22e2.Description: Das U-Boot for retro-lite-cm5. version \"2017.09\" git revision \"3e40925b0b71bea8f9c59088ad0f3310eb6639d5\" patches hash \"187d3a6456001525"
+       },
+       {
+        "offset": 1843297053,
+        "context": "-S3e40-P187d-H7573-Ve93e-Bb703-R448a..Package: linux-u-boot-retro-lite-cm5-vendor.Priority: optional.Section: kernel.Installed-Size: 1851.Maintainer: Armbian Linux <info@armbian.co"
+       },
+       {
+        "offset": 1843297337,
+        "context": "ian-u-boot, u-boot-sunxi.Filename: pool/main/l/linux-u-boot-retro-lite-cm5-vendor/linux-u-boot-retro-lite-cm5-vendor_25.2.3_arm64__2017.09-Sb9a0-P0ef3-H3d34-Ve93e-Bb703-R448a.deb.S"
+       },
+       {
+        "offset": 1843297372,
+        "context": "pool/main/l/linux-u-boot-retro-lite-cm5-vendor/linux-u-boot-retro-lite-cm5-vendor_25.2.3_arm64__2017.09-Sb9a0-P0ef3-H3d34-Ve93e-Bb703-R448a.deb.Size: 556664.MD5sum: 47fb0fdac02b70a"
+       }
+      ],
+      "RetrOLED": [
+       {
+        "offset": 347728,
+        "context": "ockchip,rk3588.............................................&RetrOLED CM5........aliases............,/serial@feb50000...............4/spi@fe2b0000..............9/pinctrl/gpio@fd8a00"
+       },
+       {
+        "offset": 9843872,
+        "context": "ockchip,rk3588.............................................&RetrOLED CM5........aliases............,/serial@feb50000...............4/spi@fe2b0000..............9/pinctrl/gpio@fd8a00"
+       },
+       {
+        "offset": 2941698224,
+        "context": "...........................................+...............7RetrOLED CM5........aliases............=/csi2-dcphy0...............H/csi2-dcphy1...............S/csi2-dphy0............]"
+       },
+       {
+        "offset": 6134882480,
+        "context": "...........................................+...............7RetrOLED CM5........aliases............=/csi2-dcphy0...............H/csi2-dcphy1...............S/csi2-dphy0............]"
+       },
+       {
+        "offset": 6137159248,
+        "context": "ockchip,rk3588.............................................&RetrOLED CM5........aliases............,/serial@feb50000...............4/spi@fe2b0000..............9/pinctrl/gpio@fd8a00"
+       },
+       {
+        "offset": 6144013472,
+        "context": "ockchip,rk3588.............................................&RetrOLED CM5........aliases............,/serial@feb50000...............4/spi@fe2b0000..............9/pinctrl/gpio@fd8a00"
+       },
+       {
+        "offset": 6631215166,
+        "context": "PLEASE DO NOT EDIT THIS FILE.BOARD=retroled-cm5.BOARD_NAME=\"RetrOLED CM5\".BOARDFAMILY=rockchip-rk3588.BUILD_REPOSITORY_URL=https://api:11cfa0286dbfb2b18e08810654d481ba59cba6e4@gith"
+       },
+       {
+        "offset": 6631219262,
+        "context": "PLEASE DO NOT EDIT THIS FILE.BOARD=retroled-cm5.BOARD_NAME=\"RetrOLED CM5\".BOARDFAMILY=rockchip-rk3588.BUILD_REPOSITORY_URL=https://api:11cfa0286dbfb2b18e08810654d481ba59cba6e4@gith"
+       }
+      ]
+     }
+    },
+    "total_files_listed": 92248,
+    "suspected_roms": [
+     {
+      "path": "etc/locale.gen",
+      "size": 9563
+     },
+     {
+      "path": "etc/ssl/certs/ca-certificates.crt",
+      "size": 219342
+     },
+     {
+      "path": "usr/include/mgba/internal/gba/bios.h",
+      "size": 2076
+     },
+     {
+      "path": "usr/include/linux/apm_bios.h",
+      "size": 3683
+     },
+     {
+      "path": "usr/lib/firmware/mt7662_rom_patch.bin",
+      "size": 29
+     },
+     {
+      "path": "usr/lib/firmware/mediatek/ROMv2_lm_patch_1_0_hdr.bin",
+      "size": 113080
+     },
+     {
+      "path": "usr/lib/firmware/mediatek/ROMv2_lm_patch_1_1_hdr.bin",
+      "size": 50296
+     },
+     {
+      "path": "usr/lib/firmware/mediatek/mt7662_rom_patch.bin",
+      "size": 26350
+     },
+     {
+      "path": "usr/lib/firmware/mediatek/mt7915_eeprom_dbdc.bin",
+      "size": 3584
+     },
+     {
+      "path": "usr/lib/firmware/mediatek/mt7915_eeprom.bin",
+      "size": 3584
+     },
+     {
+      "path": "usr/lib/firmware/mediatek/mt7915_rom_patch.bin",
+      "size": 144544
+     },
+     {
+      "path": "usr/lib/modules/6.1.115-vendor-rk35xx/kernel/net/netfilter/nf_conntrack_netbios_ns.ko",
+      "size": 7776
+     },
+     {
+      "path": "usr/lib/thunar-archive-plugin/xarchiver.tap",
+      "size": 1468
+     },
+     {
+      "path": "usr/sbin/doc_loadbios",
+      "size": 67672
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/AC_RAIZ_FNMT-RCM.crt",
+      "size": 1972
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/ACCVRAIZ1.crt",
+      "size": 2772
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/AC_RAIZ_FNMT-RCM_SERVIDORES_SEGUROS.crt",
+      "size": 904
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/Atos_TrustedRoot_2011.crt",
+      "size": 1261
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/Certainly_Root_E1.crt",
+      "size": 741
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/BJCA_Global_Root_CA2.crt",
+      "size": 806
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/Autoridad_de_Certificacion_Firmaprofesional_CIF_A62634068.crt",
+      "size": 2167
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/Baltimore_CyberTrust_Root.crt",
+      "size": 1261
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/COMODO_ECC_Certification_Authority.crt",
+      "size": 940
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/COMODO_RSA_Certification_Authority.crt",
+      "size": 2086
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/Certum_Trusted_Root_CA.crt",
+      "size": 2053
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/Certum_EC-384_CA.crt",
+      "size": 891
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/CommScope_Public_Trust_ECC_Root-01.crt",
+      "size": 794
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/Certum_Trusted_Network_CA_2.crt",
+      "size": 2078
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/Entrust.net_Premium_2048_Secure_Server_CA.crt",
+      "size": 1505
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/CommScope_Public_Trust_ECC_Root-02.crt",
+      "size": 794
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/CommScope_Public_Trust_RSA_Root-01.crt",
+      "size": 1939
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/CommScope_Public_Trust_RSA_Root-02.crt",
+      "size": 1939
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/Comodo_AAA_Services_root.crt",
+      "size": 1517
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/D-TRUST_BR_Root_CA_1_2020.crt",
+      "size": 1050
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/D-TRUST_EV_Root_CA_1_2020.crt",
+      "size": 1050
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/D-TRUST_Root_Class_3_CA_2_2009.crt",
+      "size": 1517
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/DigiCert_Assured_ID_Root_G2.crt",
+      "size": 1306
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/DigiCert_Assured_ID_Root_G3.crt",
+      "size": 851
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/DigiCert_Global_Root_G3.crt",
+      "size": 839
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/DigiCert_High_Assurance_EV_Root_CA.crt",
+      "size": 1367
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/DigiCert_TLS_ECC_P384_Root_G5.crt",
+      "size": 790
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/DigiCert_Trusted_Root_G4.crt",
+      "size": 1988
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/Entrust_Root_Certification_Authority_-_EC1.crt",
+      "size": 1090
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/GLOBALTRUST_2020.crt",
+      "size": 1972
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/Entrust_Root_Certification_Authority_-_G4.crt",
+      "size": 2244
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/GTS_Root_R2.crt",
+      "size": 1911
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/IdenTrust_Commercial_Root_CA_1.crt",
+      "size": 1923
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/GlobalSign_ECC_Root_CA_-_R4.crt",
+      "size": 704
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/GlobalSign_Root_CA_-_R3.crt",
+      "size": 1229
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/GlobalSign_Root_CA_-_R6.crt",
+      "size": 1972
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/Go_Daddy_Class_2_CA.crt",
+      "size": 1448
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/HARICA_TLS_ECC_Root_CA_2021.crt",
+      "size": 867
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/HARICA_TLS_RSA_Root_CA_2021.crt",
+      "size": 2017
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/HiPKI_Root_CA_-_G1.crt",
+      "size": 1939
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/Microsec_e-Szigno_Root_CA_2009.crt",
+      "size": 1460
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/OISTE_WISeKey_Global_Root_GB_CA.crt",
+      "size": 1346
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/Microsoft_ECC_Root_Certificate_Authority_2017.crt",
+      "size": 875
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/NAVER_Global_Root_Certification_Authority.crt",
+      "size": 2013
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/OISTE_WISeKey_Global_Root_GC_CA.crt",
+      "size": 895
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/QuoVadis_Root_CA_2_G3.crt",
+      "size": 1923
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/QuoVadis_Root_CA_3.crt",
+      "size": 2354
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/QuoVadis_Root_CA_3_G3.crt",
+      "size": 1923
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/SSL.com_EV_Root_Certification_Authority_ECC.crt",
+      "size": 956
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/SecureSign_RootCA11.crt",
+      "size": 1249
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/SZAFIR_ROOT_CA2.crt",
+      "size": 1257
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/SSL.com_EV_Root_Certification_Authority_RSA_R2.crt",
+      "size": 2114
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/SSL.com_Root_Certification_Authority_ECC.crt",
+      "size": 944
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/SSL.com_Root_Certification_Authority_RSA.crt",
+      "size": 2094
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/Sectigo_Public_Server_Authentication_Root_R46.crt",
+      "size": 1980
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/SwissSign_Silver_CA_-_G2.crt",
+      "size": 2049
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/Security_Communication_RootCA2.crt",
+      "size": 1261
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/Starfield_Root_Certificate_Authority_-_G2.crt",
+      "size": 1399
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/Starfield_Services_Root_Certificate_Authority_-_G2.crt",
+      "size": 1424
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/TWCA_Global_Root_CA.crt",
+      "size": 1883
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/TunTrust_Root_CA.crt",
+      "size": 2037
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/TUBITAK_Kamu_SM_SSL_Kok_Sertifikasi_-_Surum_1.crt",
+      "size": 1582
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/TrustAsia_Global_Root_CA_G4.crt",
+      "size": 871
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/Trustwave_Global_ECC_P256_Certification_Authority.crt",
+      "size": 883
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/certSIGN_Root_CA_G2.crt",
+      "size": 1891
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/UCA_Global_G2_Root.crt",
+      "size": 1891
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/Trustwave_Global_ECC_P384_Certification_Authority.crt",
+      "size": 969
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/UCA_Extended_Validation_Root.crt",
+      "size": 1915
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/USERTrust_ECC_Certification_Authority.crt",
+      "size": 948
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/vTrus_ECC_Root_CA.crt",
+      "size": 774
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/e-Szigno_Root_CA_2017.crt",
+      "size": 843
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/Actalis_Authentication_Root_CA.crt",
+      "size": 2049
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/CFCA_EV_ROOT.crt",
+      "size": 1984
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/Atos_TrustedRoot_Root_CA_ECC_TLS_2021.crt",
+      "size": 782
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/Atos_TrustedRoot_Root_CA_RSA_TLS_2021.crt",
+      "size": 1931
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/Certainly_Root_R1.crt",
+      "size": 1891
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/Amazon_Root_CA_4.crt",
+      "size": 737
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/DigiCert_TLS_RSA4096_Root_G5.crt",
+      "size": 1931
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/Certigna.crt",
+      "size": 1330
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/GlobalSign_Root_R46.crt",
+      "size": 1915
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/BJCA_Global_Root_CA1.crt",
+      "size": 1952
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/Microsoft_RSA_Root_Certificate_Authority_2017.crt",
+      "size": 2021
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/D-TRUST_Root_Class_3_CA_2_EV_2009.crt",
+      "size": 1537
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/GlobalSign_Root_CA.crt",
+      "size": 1261
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/Entrust_Root_Certification_Authority_-_G2.crt",
+      "size": 1533
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/Amazon_Root_CA_2.crt",
+      "size": 1883
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/Hellenic_Academic_and_Research_Institutions_ECC_RootCA_2015.crt",
+      "size": 1017
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/GlobalSign_ECC_Root_CA_-_R5.crt",
+      "size": 794
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/ANF_Secure_Server_Root_CA.crt",
+      "size": 2118
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/GTS_Root_R3.crt",
+      "size": 765
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/ISRG_Root_X2.crt",
+      "size": 790
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/Amazon_Root_CA_3.crt",
+      "size": 656
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/ISRG_Root_X1.crt",
+      "size": 1939
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/NetLock_Arany_=Class_Gold=_F\u0151tan\u00fas\u00edtv\u00e1ny.crt",
+      "size": 1476
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/IdenTrust_Public_Sector_Root_CA_1.crt",
+      "size": 1931
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/Buypass_Class_3_Root_CA.crt",
+      "size": 1915
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/DigiCert_Global_Root_G2.crt",
+      "size": 1294
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/AffirmTrust_Premium_ECC.crt",
+      "size": 753
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/QuoVadis_Root_CA_2.crt",
+      "size": 2041
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/Buypass_Class_2_Root_CA.crt",
+      "size": 1915
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/Amazon_Root_CA_1.crt",
+      "size": 1188
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/DigiCert_Global_Root_CA.crt",
+      "size": 1338
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/Certum_Trusted_Network_CA.crt",
+      "size": 1354
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/DigiCert_Assured_ID_Root_CA.crt",
+      "size": 1350
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/SSL.com_TLS_RSA_Root_CA_2022.crt",
+      "size": 1980
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/GDCA_TrustAUTH_R5_ROOT.crt",
+      "size": 1980
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/GTS_Root_R4.crt",
+      "size": 765
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/AffirmTrust_Networking.crt",
+      "size": 1204
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/Izenpe.com.crt",
+      "size": 2122
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/Go_Daddy_Root_Certificate_Authority_-_G2.crt",
+      "size": 1367
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/CA_Disig_Root_R2.crt",
+      "size": 1935
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/QuoVadis_Root_CA_1_G3.crt",
+      "size": 1923
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/Hongkong_Post_Root_CA_3.crt",
+      "size": 2074
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/Certigna_Root_CA.crt",
+      "size": 2264
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/Hellenic_Academic_and_Research_Institutions_RootCA_2015.crt",
+      "size": 2155
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/Entrust_Root_Certification_Authority.crt",
+      "size": 1643
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/COMODO_Certification_Authority.crt",
+      "size": 1489
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/AffirmTrust_Premium.crt",
+      "size": 1891
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/AffirmTrust_Commercial.crt",
+      "size": 1204
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/GlobalSign_Root_E46.crt",
+      "size": 769
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/GTS_Root_R1.crt",
+      "size": 1911
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/SSL.com_TLS_ECC_Root_CA_2022.crt",
+      "size": 834
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/Starfield_Class_2_CA.crt",
+      "size": 1468
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/SecureTrust_CA.crt",
+      "size": 1350
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/Sectigo_Public_Server_Authentication_Root_E46.crt",
+      "size": 834
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/Secure_Global_CA.crt",
+      "size": 1354
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/Security_Communication_ECC_RootCA1.crt",
+      "size": 830
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/Security_Communication_RootCA3.crt",
+      "size": 1968
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/SwissSign_Gold_CA_-_G2.crt",
+      "size": 2045
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/Security_Communication_Root_CA.crt",
+      "size": 1224
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/TWCA_Root_Certification_Authority.crt",
+      "size": 1269
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/T-TeleSec_GlobalRoot_Class_2.crt",
+      "size": 1367
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/T-TeleSec_GlobalRoot_Class_3.crt",
+      "size": 1367
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/TeliaSonera_Root_CA_v1.crt",
+      "size": 1870
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/Telia_Root_CA_v2.crt",
+      "size": 1952
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/TrustAsia_Global_Root_CA_G3.crt",
+      "size": 2017
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/Trustwave_Global_Certification_Authority.crt",
+      "size": 2090
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/XRamp_Global_CA_Root.crt",
+      "size": 1513
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/certSIGN_ROOT_CA.crt",
+      "size": 1176
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/USERTrust_RSA_Certification_Authority.crt",
+      "size": 2094
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/ePKI_Root_Certification_Authority.crt",
+      "size": 2033
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/emSign_Root_CA_-_G1.crt",
+      "size": 1302
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/emSign_ECC_Root_CA_-_C3.crt",
+      "size": 814
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/emSign_ECC_Root_CA_-_G3.crt",
+      "size": 859
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/emSign_Root_CA_-_C1.crt",
+      "size": 1257
+     },
+     {
+      "path": "usr/share/ca-certificates/mozilla/vTrus_Root_CA.crt",
+      "size": 1911
+     },
+     {
+      "path": "usr/share/man/man7/smbios-type-11.7.gz",
+      "size": 1030
+     },
+     {
+      "path": "usr/share/glmark2/models/asteroid-high.3ds",
+      "size": 672087
+     },
+     {
+      "path": "usr/share/glmark2/models/asteroid-low.3ds",
+      "size": 10183
+     },
+     {
+      "path": "usr/share/glmark2/models/cat.3ds",
+      "size": 231714
+     },
+     {
+      "path": "usr/share/glmark2/models/cube.3ds",
+      "size": 699
+     },
+     {
+      "path": "usr/share/glmark2/models/horse.3ds",
+      "size": 143522
+     },
+     {
+      "path": "usr/share/vkmark/models/horse.3ds",
+      "size": 143522
+     },
+     {
+      "path": "usr/share/vkmark/models/cat.3ds",
+      "size": 231714
+     },
+     {
+      "path": "usr/share/vkmark/models/cube.3ds",
+      "size": 699
+     },
+     {
+      "path": "usr/share/doc/ca-certificates/examples/ca-certificates-local/local/Local_Root_CA.crt",
+      "size": 123
+     },
+     {
+      "path": "usr/share/doc/openvpn/examples/sample-keys/client-ec.crt",
+      "size": 4846
+     },
+     {
+      "path": "usr/share/doc/openvpn/examples/sample-keys/ca.crt",
+      "size": 2224
+     },
+     {
+      "path": "usr/share/doc/openvpn/examples/sample-keys/client.crt",
+      "size": 5981
+     },
+     {
+      "path": "usr/share/doc/openvpn/examples/sample-keys/server-ec.crt",
+      "size": 5301
+     },
+     {
+      "path": "usr/share/doc/openvpn/examples/sample-keys/server.crt",
+      "size": 6438
+     }
+    ],
+    "suspected_rom_count": 175,
+    "interesting_paths": [
+     {
+      "path": "etc/os-release",
+      "size": 438
+     },
+     {
+      "path": "usr/include/mgba/internal/gba/bios.h",
+      "size": 2076
+     },
+     {
+      "path": "usr/include/linux/apm_bios.h",
+      "size": 3683
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3308-evb-audio-v10-display-rgb.dtb",
+      "size": 85041
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3308-rock-pi-s.dtb",
+      "size": 71046
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3368-geekbox.dtb",
+      "size": 37545
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3399-eaidk-610.dtb",
+      "size": 100544
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3399-gru-bob.dtb",
+      "size": 98736
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3399-gru-kevin.dtb",
+      "size": 102662
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3399-pinephone-pro.dtb",
+      "size": 91536
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3399-rock-pi-4c.dtb",
+      "size": 97269
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3399-rockpro64-v2.dtb",
+      "size": 100265
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3528-radxa-e20c.dtb",
+      "size": 97466
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3528-rock-2f.dtb",
+      "size": 97659
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3562-evb1-lp4x-v10-sii9022-rgb2hdmi.dtb",
+      "size": 151434
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3562-evb2-ddr4-v10.dtb",
+      "size": 152694
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3566-evb2-lp4x-v10-linux.dtb",
+      "size": 181377
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3566-evb3-ddr3-v10.dtb",
+      "size": 179906
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3566-evb5-lp4x-v10.dtb",
+      "size": 176626
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3566-rk817-eink-w6.dtb",
+      "size": 167316
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3566-rk817-eink-w103.dtb",
+      "size": 169128
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3567-evb2-lp4x-v10.dtb",
+      "size": 184365
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3566-rk817-tablet-v10.dtb",
+      "size": 169955
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3566-rk817-tablet.dtb",
+      "size": 169864
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3568-evb-rk628-rgb2lvds-ddr4-v10.dtb",
+      "size": 185577
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3568-evb1-ddr4-v10-edp-panel.dtb",
+      "size": 189463
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3568-evb1-ddr4-v10-one-vp-two-single-channel-lvds-linux.dtb",
+      "size": 189569
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3568-evb8-lp4-v10-linux.dtb",
+      "size": 188206
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3568-nanopi5-rev03.dtb",
+      "size": 173281
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3568m-serdes-evb-camera-dvp-v10.dtb",
+      "size": 184128
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3568m-serdes-evb-display-dsi1-command2rgb-lp4x-v10.dtb",
+      "size": 183790
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3568m-serdes-v1-evb-display-dsi1-command2dsi-lp4x-v10.dtb",
+      "size": 186820
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3568m-serdes-v1-evb-display-rgb2dsi-lp4x-v10.dtb",
+      "size": 189177
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3576-armsom-cm5-io.dtb",
+      "size": 274749
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3568m-serdes-v1-evb-display-super-frame-dsi0-command2lvds0-lp4x-v10.dtb",
+      "size": 185373
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3568m-serdes-v1-evb-display-super-frame-dsi0-command2dsi-lp4x-v10.dtb",
+      "size": 186831
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3576-evb1-v10-lontium-hdmiin.dtb",
+      "size": 290524
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3576-evb1-v10-rk628-hdmi2csi.dtb",
+      "size": 287664
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3576-test1-v10-sii9022-bt1120-to-hdmi.dtb",
+      "size": 286043
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3576-vehicle-evb-v10.dtb",
+      "size": 314355
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3588-blueberry-edge-v14-linux.dtb",
+      "size": 275373
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3588-coolpi-cm5-genbook.dtb",
+      "size": 278232
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3588-evb1-lp4-v10-linux.dtb",
+      "size": 295210
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3588-evb1-lp4-v10-ipc-6x-linux.dtb",
+      "size": 301833
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3588-evb1-lp4-v10-linux-ipc.dtb",
+      "size": 292850
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3588-evb1-lp4-v10-lt6911uxc-dual-mipi.dtb",
+      "size": 297333
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3588-evb2-lp4-v10-edp2dp.dtb",
+      "size": 289633
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3588-evb3-lp5-v10-edp-linux.dtb",
+      "size": 294113
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3588-evb4-lp4-v10-linux.dtb",
+      "size": 279247
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3588-evb5-lp4-v10-linux.dtb",
+      "size": 284175
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3588-nanopc-t6-lts.dtb",
+      "size": 275817
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3588-smart-am60.dtb",
+      "size": 274860
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3588-vehicle-evb-v22.dtb",
+      "size": 339984
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3588-vehicle-evb-v23.dtb",
+      "size": 333175
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3588s-9tripod-linux.dtb",
+      "size": 242671
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3588s-evb2-lp5-v10-linux.dtb",
+      "size": 253378
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3588s-evb4-lp4x-v10-linux.dtb",
+      "size": 249862
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3588s-evb4-lp4x-v10.dtb",
+      "size": 250107
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3588s-khadas-edge2.dtb",
+      "size": 241588
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3588s-radxa-e52c.dtb",
+      "size": 232591
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3588s-retroled-cm5.dtb",
+      "size": 240612
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3326-863-lp3-v10-avb.dtb",
+      "size": 107853
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3308bs-evb-rgb-display-v20.dtb",
+      "size": 83534
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/px30-evb-ddr4-v10-linux.dtb",
+      "size": 106597
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3528-evb1-ddr4-v10-linux.dtb",
+      "size": 104326
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3399-nanopi-m4.dtb",
+      "size": 96494
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3399-sapphire.dtb",
+      "size": 96892
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3399-sapphire-excavator.dtb",
+      "size": 100793
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3368-orion-r68-meta.dtb",
+      "size": 37602
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3399-nanopi-r4s-enterprise.dtb",
+      "size": 96580
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3528-hinlink-h28k.dtb",
+      "size": 98044
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3308bs-evb-amic-v11.dtb",
+      "size": 81004
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3528-evb1-ddr4-v10-spi-nand-linux.dtb",
+      "size": 104502
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3399-leez-p710.dtb",
+      "size": 94022
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3399-rock-pi-4b.dtb",
+      "size": 97157
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3326-evb-lp3-v10-avb.dtb",
+      "size": 108389
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3308-evb.dtb",
+      "size": 69785
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3562-evb1-lp4x-v10-linux.dtb",
+      "size": 150331
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3562-evb1-lp4x-v10-sii9022-bt1120-to-hdmi.dtb",
+      "size": 151450
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3562-evb2-ddr4-v10-sii9022-bt1120-to-hdmi.dtb",
+      "size": 147366
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3566-evb3-ddr3-v10-linux.dtb",
+      "size": 179333
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3568-evb-rk628-hdmi2gvi-ddr4-v10.dtb",
+      "size": 185492
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3568-evb-rk628-rgb2dsi-ddr4-v10.dtb",
+      "size": 186968
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3568-evb1-ddr4-v10-single-channel-lvds.dtb",
+      "size": 189690
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3568-nanopi5-rev01.dtb",
+      "size": 174932
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3568-odroid-m1.dtb",
+      "size": 180906
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3568-yy3568.dtb",
+      "size": 174969
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3568m-serdes-evb-display-dsi0-command2lvds0-lp4x-v10.dtb",
+      "size": 183790
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3568m-serdes-evb-display-dsi1-command2dsi-lp4x-v10.dtb",
+      "size": 185219
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3568m-serdes-evb-display-lvds2lvds-lp4x-v10.dtb",
+      "size": 185083
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3568m-serdes-evb-display-dsi1-command2lvds0-lp4x-v10.dtb",
+      "size": 183790
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3568m-serdes-v1-evb-display-dsi0-command2dsi-lp4x-v10.dtb",
+      "size": 186821
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3568m-serdes-v1-evb-display-lvds2dsi-lp4x-v10.dtb",
+      "size": 189179
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3576-blueberry-edge-v10.dtb",
+      "size": 285969
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3576-test1-v10-rk628-bt1120-2-hdmi.dtb",
+      "size": 286289
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3576-test5-v10.dtb",
+      "size": 286328
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3588-evb1-lp4-v10-hdmi2dp.dtb",
+      "size": 295475
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3588-evb1-lp4-v10-lt6911uxe.dtb",
+      "size": 297074
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3588-evb3-lp5-v10-linux.dtb",
+      "size": 295627
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3588-evb5-lp4-v10.dtb",
+      "size": 284420
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3588-evb7-v11-linux.dtb",
+      "size": 288833
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3588-nvr-demo-v10-android.dtb",
+      "size": 268334
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3588-nvr-demo1-v21-android.dtb",
+      "size": 271824
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3588-nvr-demo-v10-spi-nand.dtb",
+      "size": 268596
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3588-rock-5-itx.dtb",
+      "size": 274108
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3588-som3588-cat.dtb",
+      "size": 272878
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3588-toybrick-x0-linux.dtb",
+      "size": 283436
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3588-yx-imb3588.dtb",
+      "size": 277954
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3588s-nanopi-r6s.dtb",
+      "size": 236914
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3588s-orangepi-5-pro.dtb",
+      "size": 244832
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3588s-radxa-cm5-io.dtb",
+      "size": 237936
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3326-odroid-go2.dtb",
+      "size": 99920
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3566-evb2-lp4x-v10-edp.dtb",
+      "size": 182605
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3566-h96max-v56.dtb",
+      "size": 171278
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3399-rock-pi-4a.dtb",
+      "size": 96591
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3308bs-evb-mipi-display-v11.dtb",
+      "size": 86516
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3399-nanopi-neo4.dtb",
+      "size": 96310
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3399-gru-scarlet-kd.dtb",
+      "size": 101021
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3566-rk817-tablet-k108.dtb",
+      "size": 170985
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3368-evb-act8846.dtb",
+      "size": 39350
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3528-evb4-ddr4-v10.dtb",
+      "size": 104531
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3326-863-lp3-v10.dtb",
+      "size": 106648
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3399-roc-pc-plus.dtb",
+      "size": 98628
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3566-luckfox-core3566.dtb",
+      "size": 161417
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3399-gru-scarlet-dumo.dtb",
+      "size": 101088
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3399-khadas-edge.dtb",
+      "size": 97267
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3328-rock-pi-e.dtb",
+      "size": 73826
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3568-evb1-ddr4-v10-linux.dtb",
+      "size": 188205
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3566-box-demo-v10.dtb",
+      "size": 161668
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3568-evb1-ddr4-v10-one-vp-two-single-channel-lvds.dtb",
+      "size": 190096
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3567-evb2-lp4x-v10-single-channel-lvds.dtb",
+      "size": 185315
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/px30-evb.dtb",
+      "size": 99406
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3562-evb1-lp4x-v10.dtb",
+      "size": 150428
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3567-evb2-lp4x-v10-one-vp-two-single-channel-lvds.dtb",
+      "size": 185733
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/px30-evb-ddr3-v10-avb.dtb",
+      "size": 107923
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3562-toybrick-android.dtb",
+      "size": 146330
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3562-evb1-lp4x-v10-mcu-k350c4516t.dtb",
+      "size": 152220
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3568-evb1-ddr4-v10.dtb",
+      "size": 188720
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3568-evb8-lp4-v10.dtb",
+      "size": 188721
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3568-iotest-ddr3-v10-linux.dtb",
+      "size": 155801
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3568-iotest-ddr3-v10.dtb",
+      "size": 182656
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3568-ok3568c.dtb",
+      "size": 179499
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3568-rock-3a.dtb",
+      "size": 177123
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3568-nvr-demo-v12-linux-spi-nand.dtb",
+      "size": 167729
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3568m-serdes-evb-display-dsi0-command2dsi-lp4x-v10.dtb",
+      "size": 185219
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3568m-serdes-v1-evb-display-lvds2dual-lvds-lp4x-v10.dtb",
+      "size": 187750
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3568m-serdes-v1-evb-display-lvds2lvds-lp4x-v10.dtb",
+      "size": 187750
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3568m-serdes-v1-evb-display-lvds2dual-lvds-vehicle-lp4x-v10.dtb",
+      "size": 187750
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3576-armsom-cm5-rpi-cm4-io.dtb",
+      "size": 271773
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3576-ebook-v10.dtb",
+      "size": 286079
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3576-iotest-v10.dtb",
+      "size": 277959
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3588-blueberry-edge-v12-maizhuo-linux.dtb",
+      "size": 272470
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3588-evb1-lp4-v10-edp-NV140QUM-N61.dtb",
+      "size": 296151
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3588-evb6-lp4-v10.dtb",
+      "size": 288481
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3588-fxblox-rk1.dtb",
+      "size": 275781
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3588-evb7-v11-rk628-hdmi2csi.dtb",
+      "size": 289532
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3588-rock-5b.dtb",
+      "size": 274079
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3588-rock-5t.dtb",
+      "size": 273135
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3588-toybrick-x0-android.dtb",
+      "size": 288455
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3588-vehicle-evb-v20.dtb",
+      "size": 325491
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3588s-evb3-lp4x-v10.dtb",
+      "size": 251549
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3588s-evb3-lp4x-v10-linux.dtb",
+      "size": 251304
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3588s-nanopi-m6.dtb",
+      "size": 238691
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3588s-roc-pc.dtb",
+      "size": 240817
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3588s-tablet-v11.dtb",
+      "size": 249391
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3568-evb2-lp4x-v10.dtb",
+      "size": 188774
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3326-evb-lp3-v11-avb.dtb",
+      "size": 109321
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3308bs-evb-ddr3-v20-rk618-rgb2dsi.dtb",
+      "size": 86236
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3568-evb-rk628-hdmi2dsi-dual-ddr4-v10.dtb",
+      "size": 186451
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3308-evb-audio-amic-v10.dtb",
+      "size": 82112
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3562-evb2-ddr4-v10-linux.dtb",
+      "size": 152597
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3326-evb-lp3-v11.dtb",
+      "size": 108475
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3568-nanopi5-rev05.dtb",
+      "size": 175137
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3399-orangepi.dtb",
+      "size": 99085
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3326-evb-lp3-v10-linux.dtb",
+      "size": 107617
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3399-gru-scarlet-inx.dtb",
+      "size": 101596
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3568-evb-rk628-hdmi2lvds-dual-ddr4-v10.dtb",
+      "size": 185436
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3528-rock-2a.dtb",
+      "size": 98116
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3528-evb3-lp4x-v10.dtb",
+      "size": 104665
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3358m-vehicle-v10.dtb",
+      "size": 106179
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3568-mixtile-edge2.dtb",
+      "size": 174865
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/px30-evb-ddr3-v11-linux.dtb",
+      "size": 107545
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/px30-evb-ddr3-v10-linux.dtb",
+      "size": 106597
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3328-rock64.dtb",
+      "size": 73363
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3566-evb2-lp4x-v10-eink.dtb",
+      "size": 185615
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3568-evb1-ddr4-v10-linux-spi-nor.dtb",
+      "size": 188203
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3567-evb2-lp4x-v10-two-vp-two-separate-single-channel-lvds.dtb",
+      "size": 186250
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3562-test2-ddr4-v10.dtb",
+      "size": 140710
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3562-evb1-lp4x-v10-spdif.dtb",
+      "size": 150428
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3568-nvr-demo-v10-linux-spi-nand.dtb",
+      "size": 167741
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3568-nvr-demo-v10-linux.dtb",
+      "size": 167717
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3568-pcie-ep-lp4x-v10-linux.dtb",
+      "size": 164141
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3568m-serdes-evb-display-lvds2rgb-lp4x-v10.dtb",
+      "size": 185083
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3568m-serdes-evb-display-rgb2lvds-lp4x-v10.dtb",
+      "size": 185085
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3568m-serdes-v1-evb-display-rgb2lvds-lp4x-v10.dtb",
+      "size": 187724
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3568m-serdes-v1-evb-display-rgb2dual-lvds-vehicle-lp4x-v10.dtb",
+      "size": 187748
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3576-evb1-v10-linux-amp.dtb",
+      "size": 291289
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3576-test1-v10-linux.dtb",
+      "size": 289790
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3576-tablet-v11.dtb",
+      "size": 286957
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3576-test2-v10-linux.dtb",
+      "size": 281924
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3576-test2-v10.dtb",
+      "size": 281812
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3576-test3-v10.dtb",
+      "size": 280702
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3576-vehicle-evb-v20-linux.dtb",
+      "size": 317847
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3576-vehicle-evb-v20.dtb",
+      "size": 327158
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3576s-evb1-v10.dtb",
+      "size": 273735
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3588-evb1-lp4-v10-dsi-dsc-MV2100UZ1.dtb",
+      "size": 294749
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3588-evb2-lp4-v10-edp.dtb",
+      "size": 290198
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3588-evb2-lp4-v10.dtb",
+      "size": 291765
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3588-nanopc-t6.dtb",
+      "size": 275538
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3588-nvr-demo-v10-ipc-4x-linux.dtb",
+      "size": 276925
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3588-turing-rk1.dtb",
+      "size": 267771
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3588s-evb1-lp4x-v10-linux.dtb",
+      "size": 266090
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3588s-radxa-cm5-rpi-cm4-io.dtb",
+      "size": 234128
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3588s-orangepi-5b.dtb",
+      "size": 249528
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3588s-retro-lite-cm5.dtb",
+      "size": 243055
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3576-test1-v10-mcu-k350c4516t.dtb",
+      "size": 286812
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3568m-serdes-v1-evb-display-dsi1-command2dual_lvds-lp4x-v10.dtb",
+      "size": 185362
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/px30-engicam-px30-core-ctouch2-of10.dtb",
+      "size": 96405
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3576-test1-v10-eink.dtb",
+      "size": 286523
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3566-evb2-lp4x-v10-pdm-mic-array.dtb",
+      "size": 182878
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3588-evb1-lp4-v10-linux-amp.dtb",
+      "size": 296390
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/px30-engicam-px30-core-ctouch2.dtb",
+      "size": 95871
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3399-pinebook-pro.dtb",
+      "size": 102669
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3562-evb1-lp4x-v10-rgb-FX070-DHM11BOE-A.dtb",
+      "size": 151429
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3576-evb1-v10-ipc-dual-cam-linux.dtb",
+      "size": 288459
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3528-demo4-ddr4-v10.dtb",
+      "size": 102776
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3568m-serdes-v1-evb-display-dsi0-command2lvds0-lp4x-v10.dtb",
+      "size": 185363
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3566-orangepi-3b-v1.1.dtb",
+      "size": 168850
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3568-evb5-ddr4-v10.dtb",
+      "size": 189588
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3566-evb1-ddr4-v10.dtb",
+      "size": 179403
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3568-evb6-ddr3-v10-linux.dtb",
+      "size": 187193
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3399-kobol-helios64.dtb",
+      "size": 94160
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3568m-serdes-evb-display-rgb2dsi-lp4x-v10.dtb",
+      "size": 186514
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3528-demo4-ddr4-v10-linux.dtb",
+      "size": 102559
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3576-evb1-v10-pdm.dtb",
+      "size": 289570
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3568-evb6-ddr3-v10-rk630-bt656-to-cvbs.dtb",
+      "size": 188483
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3308b-evb-amic-v10.dtb",
+      "size": 81004
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3368-px5-evb.dtb",
+      "size": 37284
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3368-lion-haikou.dtb",
+      "size": 39707
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3562-iotest-lp3-v10-dsm.dtb",
+      "size": 139373
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3568-evb1-ddr4-v10-two-vp-two-separate-single-channel-lvds.dtb",
+      "size": 190609
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3576-100ask-dshanpi-a1.dtb",
+      "size": 279218
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3328-evb.dtb",
+      "size": 76358
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3368-r88.dtb",
+      "size": 37753
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3399-firefly.dtb",
+      "size": 99919
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3566-nanopi-r3-rev01.dtb",
+      "size": 165377
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3399-rock960.dtb",
+      "size": 95781
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3568-evb-rk628-rgb2hdmi-ddr4-v10.dtb",
+      "size": 184383
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3568-hinlink-h66k.dtb",
+      "size": 170487
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3568m-serdes-v1-evb-display-dsi0-dsi1-command2dual_lvdsx2-lp4x-v10.dtb",
+      "size": 184077
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3568-swan1-w28.dtb",
+      "size": 175364
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3588-blueberry-edge-v10-linux.dtb",
+      "size": 272231
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3562-evb1-lp4x-v10-linux-amp.dtb",
+      "size": 151581
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3562-iotest-lp3-v10-linux.dtb",
+      "size": 139288
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3588-evb3-lp5-v10.dtb",
+      "size": 295872
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3568m-serdes-v1-evb-display-rgb2rgb-lp4x-v10.dtb",
+      "size": 187748
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3568-radxa-e25.dtb",
+      "size": 172333
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3568-evb2-lp4x-v10-bt1120-to-hdmi.dtb",
+      "size": 189508
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3568-toybrick-x0-android.dtb",
+      "size": 190264
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3399-roc-pc.dtb",
+      "size": 97911
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3528-mangopi-m28k.dtb",
+      "size": 101035
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3566-orangepi-3b-v2.1.dtb",
+      "size": 169073
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3588-armsom-aim7-io.dtb",
+      "size": 265502
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3566-orangepi-3b.dtb",
+      "size": 168850
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3588-evb7-lp4-v10-linux.dtb",
+      "size": 286416
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3588-evb7-lp4-v10-rk1608-ipc-8x-linux.dtb",
+      "size": 300849
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3588-evb7-lp4-v10.dtb",
+      "size": 286661
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3588-evb7-v11.dtb",
+      "size": 289078
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3588-firefly-itx-3588j.dtb",
+      "size": 277702
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3588-nvr-demo1-v21.dtb",
+      "size": 271503
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3588-hinlink-h88k.dtb",
+      "size": 270355
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3588-nvr-demo3-v10.dtb",
+      "size": 270857
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3588-vehicle-evb-v10.dtb",
+      "size": 303687
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3588-orangepi-5-plus.dtb",
+      "size": 278734
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3588s-evb3-lp4x-v10-sii9022-bt1120-to-hdmi.dtb",
+      "size": 252499
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3588s-nanopi-r6c.dtb",
+      "size": 236941
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3588s-rock-5c.dtb",
+      "size": 235114
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3568-toybrick-sd0-linux.dtb",
+      "size": 186814
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3568-nvr-demo-v12-linux.dtb",
+      "size": 167705
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3566-lckfb-tspi.dtb",
+      "size": 166198
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3568-nvr-demo-v10.dtb",
+      "size": 168293
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3576-tablet-v10.dtb",
+      "size": 287006
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3399-rock-4c-plus.dtb",
+      "size": 89702
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3566-evb2-lp4x-v10.dtb",
+      "size": 181920
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3588-pcie-ep-demo-v11-linux.dtb",
+      "size": 268282
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3576-iotest-v10-edp2dp.dtb",
+      "size": 278007
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3528-armsom-sige1.dtb",
+      "size": 100260
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3399-rockpro64.dtb",
+      "size": 100265
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3568m-serdes-v1-evb-display-dsi0-command2dual_lvds-lp4x-v10.dtb",
+      "size": 185363
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3328-nanopi-r2s.dtb",
+      "size": 74711
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3528-evb2-ddr3-v10.dtb",
+      "size": 104985
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3576-evb1-v10-nvp6324-ahd2csi.dtb",
+      "size": 289921
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3588-evb1-lp4-v10-rk628-hdmi2csi.dtb",
+      "size": 297115
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3562-evb1-lp4x-v10-lvds.dtb",
+      "size": 151440
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3568m-serdes-v1-evb-display-lvds2rgb-lp4x-v10.dtb",
+      "size": 187750
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3308-evb-dmic-pdm-v13.dtb",
+      "size": 82548
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3326-evb-lp3-v12-linux.dtb",
+      "size": 108257
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3568-evb1-ddr4-v10-dual-camera.dtb",
+      "size": 189293
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3576s-tablet-v10.dtb",
+      "size": 271851
+     },
+     {
+      "path": "usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/rk3576-test1-v10-rgb-Q7050ITH2641AA1T.dtb",
+      "size": 286039
+     }
+    ]
+   },
+   "contents_gate_exemptions": [
+    {
+     "path": "etc/locale.gen",
+     "size": 9563,
+     "reason": "glibc locale configuration, not a Genesis ROM"
+    },
+    {
+     "path": "etc/ssl/certs/ca-certificates.crt",
+     "size": 219342,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/include/mgba/internal/gba/bios.h",
+     "size": 2076,
+     "reason": "C header file (name contains bios), not a BIOS binary"
+    },
+    {
+     "path": "usr/include/linux/apm_bios.h",
+     "size": 3683,
+     "reason": "C header file (name contains bios), not a BIOS binary"
+    },
+    {
+     "path": "usr/lib/firmware/mt7662_rom_patch.bin",
+     "size": 29,
+     "reason": "WiFi/Bluetooth device firmware patch/eeprom under usr/lib/firmware, not a game ROM/BIOS"
+    },
+    {
+     "path": "usr/lib/firmware/mediatek/ROMv2_lm_patch_1_0_hdr.bin",
+     "size": 113080,
+     "reason": "WiFi/Bluetooth device firmware patch/eeprom under usr/lib/firmware, not a game ROM/BIOS"
+    },
+    {
+     "path": "usr/lib/firmware/mediatek/ROMv2_lm_patch_1_1_hdr.bin",
+     "size": 50296,
+     "reason": "WiFi/Bluetooth device firmware patch/eeprom under usr/lib/firmware, not a game ROM/BIOS"
+    },
+    {
+     "path": "usr/lib/firmware/mediatek/mt7662_rom_patch.bin",
+     "size": 26350,
+     "reason": "WiFi/Bluetooth device firmware patch/eeprom under usr/lib/firmware, not a game ROM/BIOS"
+    },
+    {
+     "path": "usr/lib/firmware/mediatek/mt7915_eeprom_dbdc.bin",
+     "size": 3584,
+     "reason": "WiFi/Bluetooth device firmware patch/eeprom under usr/lib/firmware, not a game ROM/BIOS"
+    },
+    {
+     "path": "usr/lib/firmware/mediatek/mt7915_eeprom.bin",
+     "size": 3584,
+     "reason": "WiFi/Bluetooth device firmware patch/eeprom under usr/lib/firmware, not a game ROM/BIOS"
+    },
+    {
+     "path": "usr/lib/firmware/mediatek/mt7915_rom_patch.bin",
+     "size": 144544,
+     "reason": "WiFi/Bluetooth device firmware patch/eeprom under usr/lib/firmware, not a game ROM/BIOS"
+    },
+    {
+     "path": "usr/lib/modules/6.1.115-vendor-rk35xx/kernel/net/netfilter/nf_conntrack_netbios_ns.ko",
+     "size": 7776,
+     "reason": "Linux kernel module (netbios name), not a BIOS binary"
+    },
+    {
+     "path": "usr/lib/thunar-archive-plugin/xarchiver.tap",
+     "size": 1468,
+     "reason": "Thunar archive plugin data file, not a tape ROM"
+    },
+    {
+     "path": "usr/sbin/doc_loadbios",
+     "size": 67672,
+     "reason": "mtd-utils doc_loadbios executable, not a BIOS image"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/AC_RAIZ_FNMT-RCM.crt",
+     "size": 1972,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/ACCVRAIZ1.crt",
+     "size": 2772,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/AC_RAIZ_FNMT-RCM_SERVIDORES_SEGUROS.crt",
+     "size": 904,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/Atos_TrustedRoot_2011.crt",
+     "size": 1261,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/Certainly_Root_E1.crt",
+     "size": 741,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/BJCA_Global_Root_CA2.crt",
+     "size": 806,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/Autoridad_de_Certificacion_Firmaprofesional_CIF_A62634068.crt",
+     "size": 2167,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/Baltimore_CyberTrust_Root.crt",
+     "size": 1261,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/COMODO_ECC_Certification_Authority.crt",
+     "size": 940,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/COMODO_RSA_Certification_Authority.crt",
+     "size": 2086,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/Certum_Trusted_Root_CA.crt",
+     "size": 2053,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/Certum_EC-384_CA.crt",
+     "size": 891,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/CommScope_Public_Trust_ECC_Root-01.crt",
+     "size": 794,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/Certum_Trusted_Network_CA_2.crt",
+     "size": 2078,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/Entrust.net_Premium_2048_Secure_Server_CA.crt",
+     "size": 1505,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/CommScope_Public_Trust_ECC_Root-02.crt",
+     "size": 794,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/CommScope_Public_Trust_RSA_Root-01.crt",
+     "size": 1939,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/CommScope_Public_Trust_RSA_Root-02.crt",
+     "size": 1939,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/Comodo_AAA_Services_root.crt",
+     "size": 1517,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/D-TRUST_BR_Root_CA_1_2020.crt",
+     "size": 1050,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/D-TRUST_EV_Root_CA_1_2020.crt",
+     "size": 1050,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/D-TRUST_Root_Class_3_CA_2_2009.crt",
+     "size": 1517,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/DigiCert_Assured_ID_Root_G2.crt",
+     "size": 1306,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/DigiCert_Assured_ID_Root_G3.crt",
+     "size": 851,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/DigiCert_Global_Root_G3.crt",
+     "size": 839,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/DigiCert_High_Assurance_EV_Root_CA.crt",
+     "size": 1367,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/DigiCert_TLS_ECC_P384_Root_G5.crt",
+     "size": 790,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/DigiCert_Trusted_Root_G4.crt",
+     "size": 1988,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/Entrust_Root_Certification_Authority_-_EC1.crt",
+     "size": 1090,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/GLOBALTRUST_2020.crt",
+     "size": 1972,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/Entrust_Root_Certification_Authority_-_G4.crt",
+     "size": 2244,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/GTS_Root_R2.crt",
+     "size": 1911,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/IdenTrust_Commercial_Root_CA_1.crt",
+     "size": 1923,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/GlobalSign_ECC_Root_CA_-_R4.crt",
+     "size": 704,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/GlobalSign_Root_CA_-_R3.crt",
+     "size": 1229,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/GlobalSign_Root_CA_-_R6.crt",
+     "size": 1972,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/Go_Daddy_Class_2_CA.crt",
+     "size": 1448,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/HARICA_TLS_ECC_Root_CA_2021.crt",
+     "size": 867,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/HARICA_TLS_RSA_Root_CA_2021.crt",
+     "size": 2017,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/HiPKI_Root_CA_-_G1.crt",
+     "size": 1939,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/Microsec_e-Szigno_Root_CA_2009.crt",
+     "size": 1460,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/OISTE_WISeKey_Global_Root_GB_CA.crt",
+     "size": 1346,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/Microsoft_ECC_Root_Certificate_Authority_2017.crt",
+     "size": 875,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/NAVER_Global_Root_Certification_Authority.crt",
+     "size": 2013,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/OISTE_WISeKey_Global_Root_GC_CA.crt",
+     "size": 895,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/QuoVadis_Root_CA_2_G3.crt",
+     "size": 1923,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/QuoVadis_Root_CA_3.crt",
+     "size": 2354,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/QuoVadis_Root_CA_3_G3.crt",
+     "size": 1923,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/SSL.com_EV_Root_Certification_Authority_ECC.crt",
+     "size": 956,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/SecureSign_RootCA11.crt",
+     "size": 1249,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/SZAFIR_ROOT_CA2.crt",
+     "size": 1257,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/SSL.com_EV_Root_Certification_Authority_RSA_R2.crt",
+     "size": 2114,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/SSL.com_Root_Certification_Authority_ECC.crt",
+     "size": 944,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/SSL.com_Root_Certification_Authority_RSA.crt",
+     "size": 2094,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/Sectigo_Public_Server_Authentication_Root_R46.crt",
+     "size": 1980,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/SwissSign_Silver_CA_-_G2.crt",
+     "size": 2049,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/Security_Communication_RootCA2.crt",
+     "size": 1261,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/Starfield_Root_Certificate_Authority_-_G2.crt",
+     "size": 1399,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/Starfield_Services_Root_Certificate_Authority_-_G2.crt",
+     "size": 1424,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/TWCA_Global_Root_CA.crt",
+     "size": 1883,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/TunTrust_Root_CA.crt",
+     "size": 2037,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/TUBITAK_Kamu_SM_SSL_Kok_Sertifikasi_-_Surum_1.crt",
+     "size": 1582,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/TrustAsia_Global_Root_CA_G4.crt",
+     "size": 871,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/Trustwave_Global_ECC_P256_Certification_Authority.crt",
+     "size": 883,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/certSIGN_Root_CA_G2.crt",
+     "size": 1891,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/UCA_Global_G2_Root.crt",
+     "size": 1891,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/Trustwave_Global_ECC_P384_Certification_Authority.crt",
+     "size": 969,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/UCA_Extended_Validation_Root.crt",
+     "size": 1915,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/USERTrust_ECC_Certification_Authority.crt",
+     "size": 948,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/vTrus_ECC_Root_CA.crt",
+     "size": 774,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/e-Szigno_Root_CA_2017.crt",
+     "size": 843,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/Actalis_Authentication_Root_CA.crt",
+     "size": 2049,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/CFCA_EV_ROOT.crt",
+     "size": 1984,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/Atos_TrustedRoot_Root_CA_ECC_TLS_2021.crt",
+     "size": 782,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/Atos_TrustedRoot_Root_CA_RSA_TLS_2021.crt",
+     "size": 1931,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/Certainly_Root_R1.crt",
+     "size": 1891,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/Amazon_Root_CA_4.crt",
+     "size": 737,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/DigiCert_TLS_RSA4096_Root_G5.crt",
+     "size": 1931,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/Certigna.crt",
+     "size": 1330,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/GlobalSign_Root_R46.crt",
+     "size": 1915,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/BJCA_Global_Root_CA1.crt",
+     "size": 1952,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/Microsoft_RSA_Root_Certificate_Authority_2017.crt",
+     "size": 2021,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/D-TRUST_Root_Class_3_CA_2_EV_2009.crt",
+     "size": 1537,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/GlobalSign_Root_CA.crt",
+     "size": 1261,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/Entrust_Root_Certification_Authority_-_G2.crt",
+     "size": 1533,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/Amazon_Root_CA_2.crt",
+     "size": 1883,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/Hellenic_Academic_and_Research_Institutions_ECC_RootCA_2015.crt",
+     "size": 1017,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/GlobalSign_ECC_Root_CA_-_R5.crt",
+     "size": 794,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/ANF_Secure_Server_Root_CA.crt",
+     "size": 2118,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/GTS_Root_R3.crt",
+     "size": 765,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/ISRG_Root_X2.crt",
+     "size": 790,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/Amazon_Root_CA_3.crt",
+     "size": 656,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/ISRG_Root_X1.crt",
+     "size": 1939,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/NetLock_Arany_=Class_Gold=_F\u0151tan\u00fas\u00edtv\u00e1ny.crt",
+     "size": 1476,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/IdenTrust_Public_Sector_Root_CA_1.crt",
+     "size": 1931,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/Buypass_Class_3_Root_CA.crt",
+     "size": 1915,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/DigiCert_Global_Root_G2.crt",
+     "size": 1294,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/AffirmTrust_Premium_ECC.crt",
+     "size": 753,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/QuoVadis_Root_CA_2.crt",
+     "size": 2041,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/Buypass_Class_2_Root_CA.crt",
+     "size": 1915,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/Amazon_Root_CA_1.crt",
+     "size": 1188,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/DigiCert_Global_Root_CA.crt",
+     "size": 1338,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/Certum_Trusted_Network_CA.crt",
+     "size": 1354,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/DigiCert_Assured_ID_Root_CA.crt",
+     "size": 1350,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/SSL.com_TLS_RSA_Root_CA_2022.crt",
+     "size": 1980,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/GDCA_TrustAUTH_R5_ROOT.crt",
+     "size": 1980,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/GTS_Root_R4.crt",
+     "size": 765,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/AffirmTrust_Networking.crt",
+     "size": 1204,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/Izenpe.com.crt",
+     "size": 2122,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/Go_Daddy_Root_Certificate_Authority_-_G2.crt",
+     "size": 1367,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/CA_Disig_Root_R2.crt",
+     "size": 1935,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/QuoVadis_Root_CA_1_G3.crt",
+     "size": 1923,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/Hongkong_Post_Root_CA_3.crt",
+     "size": 2074,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/Certigna_Root_CA.crt",
+     "size": 2264,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/Hellenic_Academic_and_Research_Institutions_RootCA_2015.crt",
+     "size": 2155,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/Entrust_Root_Certification_Authority.crt",
+     "size": 1643,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/COMODO_Certification_Authority.crt",
+     "size": 1489,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/AffirmTrust_Premium.crt",
+     "size": 1891,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/AffirmTrust_Commercial.crt",
+     "size": 1204,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/GlobalSign_Root_E46.crt",
+     "size": 769,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/GTS_Root_R1.crt",
+     "size": 1911,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/SSL.com_TLS_ECC_Root_CA_2022.crt",
+     "size": 834,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/Starfield_Class_2_CA.crt",
+     "size": 1468,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/SecureTrust_CA.crt",
+     "size": 1350,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/Sectigo_Public_Server_Authentication_Root_E46.crt",
+     "size": 834,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/Secure_Global_CA.crt",
+     "size": 1354,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/Security_Communication_ECC_RootCA1.crt",
+     "size": 830,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/Security_Communication_RootCA3.crt",
+     "size": 1968,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/SwissSign_Gold_CA_-_G2.crt",
+     "size": 2045,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/Security_Communication_Root_CA.crt",
+     "size": 1224,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/TWCA_Root_Certification_Authority.crt",
+     "size": 1269,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/T-TeleSec_GlobalRoot_Class_2.crt",
+     "size": 1367,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/T-TeleSec_GlobalRoot_Class_3.crt",
+     "size": 1367,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/TeliaSonera_Root_CA_v1.crt",
+     "size": 1870,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/Telia_Root_CA_v2.crt",
+     "size": 1952,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/TrustAsia_Global_Root_CA_G3.crt",
+     "size": 2017,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/Trustwave_Global_Certification_Authority.crt",
+     "size": 2090,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/XRamp_Global_CA_Root.crt",
+     "size": 1513,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/certSIGN_ROOT_CA.crt",
+     "size": 1176,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/USERTrust_RSA_Certification_Authority.crt",
+     "size": 2094,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/ePKI_Root_Certification_Authority.crt",
+     "size": 2033,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/emSign_Root_CA_-_G1.crt",
+     "size": 1302,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/emSign_ECC_Root_CA_-_C3.crt",
+     "size": 814,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/emSign_ECC_Root_CA_-_G3.crt",
+     "size": 859,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/emSign_Root_CA_-_C1.crt",
+     "size": 1257,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/ca-certificates/mozilla/vTrus_Root_CA.crt",
+     "size": 1911,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/man/man7/smbios-type-11.7.gz",
+     "size": 1030,
+     "reason": "SMBIOS man page, not a BIOS binary"
+    },
+    {
+     "path": "usr/share/glmark2/models/asteroid-high.3ds",
+     "size": 672087,
+     "reason": "glmark2/vkmark benchmark 3D model (.3ds = 3D Studio format), not a Nintendo 3DS ROM"
+    },
+    {
+     "path": "usr/share/glmark2/models/asteroid-low.3ds",
+     "size": 10183,
+     "reason": "glmark2/vkmark benchmark 3D model (.3ds = 3D Studio format), not a Nintendo 3DS ROM"
+    },
+    {
+     "path": "usr/share/glmark2/models/cat.3ds",
+     "size": 231714,
+     "reason": "glmark2/vkmark benchmark 3D model (.3ds = 3D Studio format), not a Nintendo 3DS ROM"
+    },
+    {
+     "path": "usr/share/glmark2/models/cube.3ds",
+     "size": 699,
+     "reason": "glmark2/vkmark benchmark 3D model (.3ds = 3D Studio format), not a Nintendo 3DS ROM"
+    },
+    {
+     "path": "usr/share/glmark2/models/horse.3ds",
+     "size": 143522,
+     "reason": "glmark2/vkmark benchmark 3D model (.3ds = 3D Studio format), not a Nintendo 3DS ROM"
+    },
+    {
+     "path": "usr/share/vkmark/models/horse.3ds",
+     "size": 143522,
+     "reason": "glmark2/vkmark benchmark 3D model (.3ds = 3D Studio format), not a Nintendo 3DS ROM"
+    },
+    {
+     "path": "usr/share/vkmark/models/cat.3ds",
+     "size": 231714,
+     "reason": "glmark2/vkmark benchmark 3D model (.3ds = 3D Studio format), not a Nintendo 3DS ROM"
+    },
+    {
+     "path": "usr/share/vkmark/models/cube.3ds",
+     "size": 699,
+     "reason": "glmark2/vkmark benchmark 3D model (.3ds = 3D Studio format), not a Nintendo 3DS ROM"
+    },
+    {
+     "path": "usr/share/doc/ca-certificates/examples/ca-certificates-local/local/Local_Root_CA.crt",
+     "size": 123,
+     "reason": "X.509 CA certificate (.crt), not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/doc/openvpn/examples/sample-keys/client-ec.crt",
+     "size": 4846,
+     "reason": "OpenVPN sample X.509 certificate, not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/doc/openvpn/examples/sample-keys/ca.crt",
+     "size": 2224,
+     "reason": "OpenVPN sample X.509 certificate, not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/doc/openvpn/examples/sample-keys/client.crt",
+     "size": 5981,
+     "reason": "OpenVPN sample X.509 certificate, not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/doc/openvpn/examples/sample-keys/server-ec.crt",
+     "size": 5301,
+     "reason": "OpenVPN sample X.509 certificate, not a game cartridge ROM"
+    },
+    {
+     "path": "usr/share/doc/openvpn/examples/sample-keys/server.crt",
+     "size": 6438,
+     "reason": "OpenVPN sample X.509 certificate, not a game cartridge ROM"
+    }
+   ],
+   "files": [
+    {
+     "original_filename": "Armbian-unofficial_25.11.0-trunk_Retroled-cm5_noble_vendor_6.1.115_gnome_desktop.img.zip",
+     "release_asset_name": "Armbian-unofficial_25.11.0-trunk_Retroled-cm5_noble_vendor_6.1.115_gnome_desktop.img.zip",
+     "size": 1944434080,
+     "sha256": "9541d6bb24ceabbee80604c12d0c609b1abae9ad2ff317813c38d7280d42800a",
+     "digest_result": "match (maker GitHub asset digest)",
+     "variant": "Armbian GNOME desktop SD/eMMC image (zip containing .img), libmali/OpenGLES variant",
+     "download": "already-present"
+    }
+   ],
+   "excluded_source_assets": [],
+   "split": null,
+   "notes": "Maker release tag/name: Armbian-RetrOLED-CM5_6.1.115_libmali / RetroLED-CM5-Armbian-v1.1-libmali (published 2025-04-27), asset board name 'Retroled-cm5'. Contents gate found both rk3588s-retro-lite-cm5.dtb and rk3588s-retroled-cm5.dtb in usr/lib/linux-image-6.1.115-vendor-rk35xx/rockchip/, so this newest maker image covers both Retro Lite CM5 and RetrOLED CM5 boards (queue_devices includes both). Contents gate (2026-12-31, listing/hashing only, nothing executed): 92248 files listed across recognised filesystems; suspected ROM/BIOS by filename: 175, all 175 judged non-ROM system files (see provenance contents_gate_exemptions). Unscanned regions (if any) are recorded per-partition in provenance.json contents_gate.",
+   "modified": false,
+   "modification": null,
+   "release_url": "https://github.com/KristopherTadlock/thimsy-firmware/releases/tag/retro-lite-cm5/linux-armbian-25-11-0-trunk-kernel-6-1-115-libmali",
+   "release_id": 506292415,
+   "release_assets": [
+    {
+     "name": "Armbian-unofficial_25.11.0-trunk_Retroled-cm5_noble_vendor_6.1.115_gnome_desktop.img.zip",
+     "size": 1944434080,
+     "sha256": "9541d6bb24ceabbee80604c12d0c609b1abae9ad2ff317813c38d7280d42800a",
+     "github_digest": "sha256:9541d6bb24ceabbee80604c12d0c609b1abae9ad2ff317813c38d7280d42800a"
+    },
+    {
+     "name": "SHA256SUMS.txt",
+     "size": 156,
+     "sha256": "3c748ba92b90ca618c532f67507e90a6985d556fd98aac27bece5eb6ec696544",
+     "github_digest": "sha256:3c748ba92b90ca618c532f67507e90a6985d556fd98aac27bece5eb6ec696544"
+    },
+    {
+     "name": "provenance.json",
+     "size": 140151,
+     "sha256": "df8a2de28be9383b1e4210398c7dd4266e12c14fa7ca2e4972bd579a8fce9d92",
+     "github_digest": "sha256:df8a2de28be9383b1e4210398c7dd4266e12c14fa7ca2e4972bd579a8fce9d92"
+    }
+   ],
+   "primary_sha256": "9541d6bb24ceabbee80604c12d0c609b1abae9ad2ff317813c38d7280d42800a"
+  },
+  {
+   "device": "valve-steam-deck",
+   "device_name": "Valve Steam Deck LCD / OLED + Lenovo Legion Go S (SteamOS)",
+   "devices": [
+    "valve-steam-deck-lcd",
+    "valve-steam-deck-oled",
+    "lenovo-legion-go-s"
+   ],
+   "os": "steamos",
+   "version": "SteamOS recovery snapshot 20260707.10-3.8.14",
+   "version_slug": "recovery-20260707-10-3-8-14",
+   "release_tag": "valve-steam-deck/steamos-recovery-20260707-10-3-8-14",
+   "release_title": "Valve Steam Deck LCD / OLED + Lenovo Legion Go S (SteamOS) \u2014 Steamos SteamOS recovery snapshot 20260707.10-3.8.14",
+   "source_url": "https://steamdeck-images.steamos.cloud/recovery/steamdeck-repair-latest.img.bz2",
+   "source_page": "https://steamdeck-images.steamos.cloud/recovery/steamdeck-repair-latest.img.bz2 (302 -> steamdeck-oobe-repair-20260707.10-3.8.14.img.bz2)",
+   "publisher": "Valve",
+   "retrieved_date": "2026-12-31",
+   "timezone": "America/Los_Angeles",
+   "latest_verification": {
+    "date": "2026-12-31",
+    "timezone": "America/Los_Angeles",
+    "method": "HEAD on https://steamdeck-images.steamos.cloud/recovery/steamdeck-repair-latest.img.bz2 at publish time 2026-12-31 (America/Los_Angeles) resolving redirect to final dated filename, plus research-lane Valve/Lenovo page checks same date",
+    "listing_url": "https://steamdeck-images.steamos.cloud/recovery/steamdeck-repair-latest.img.bz2",
+    "newest_seen": "302 Location: steamdeck-oobe-repair-20260707.10-3.8.14.img.bz2, Content-Length 3357999306, Last-Modified Tue, 07 Jul 2026 23:28:15 GMT, ETag \"6a4d8b8f-c82700ca\"; 'latest' pointer therefore resolves to the 3.8.14 snapshot",
+    "evidence": "HEAD responses recorded in provenance source_metadata_recheck; contained version taken from final dated filename and cross-checked against image string scan in contents gate where feasible."
+   },
+   "package_type": "full",
+   "source_metadata_recheck_at_download": {
+    "method": "GitHub API / HEAD recheck recorded in latest_verification.evidence",
+    "files": {
+     "steamdeck-oobe-repair-20260707.10-3.8.14.img.bz2": {
+      "url": "https://steamdeck-images.steamos.cloud/recovery/steamdeck-oobe-repair-20260707.10-3.8.14.img.bz2",
+      "expected_size": 3357999306,
+      "github_digest": null
+     }
+    }
+   },
+   "published_checksum": null,
+   "integrity": "sha256 + byte size computed on laptop after download; size compared with source metadata; maker-published checksum compared where one exists; archive/image contents listed (names/sizes only) for device/version and ROM/BIOS identity; nothing executed",
+   "manifest_check": null,
+   "contents_gate": {
+    "method": "7z extract container to staging (listing/hashing only, nothing executed, extracted copy deleted), partition table + FAT/ext filesystem listing via batch18_publish partition_scan, ROM/BIOS filename scan (is_rom_bios), raw string scan for version markers; unscanned filesystems recorded per-partition",
+    "container": "steamdeck-oobe-repair-20260707.10-3.8.14.img.bz2",
+    "container_size": 3357999306,
+    "extracted": [
+     {
+      "name": "steamdeck-oobe-repair-20260707.10-3.8.14.img",
+      "size": 8120172544,
+      "sha256": "f9aa0fa2dd618febf28a5e2a583d1e2b5a8ca3f1205be965da584602ac962f40"
+     }
+    ],
+    "partition_scans": [
+     {
+      "image": "steamdeck-oobe-repair-20260707.10-3.8.14.img",
+      "partitions": [
+       {
+        "index": 1,
+        "type": "gpt",
+        "name": "esp",
+        "start_lba": 34,
+        "sectors": 131038,
+        "size": 67091456,
+        "fs_magic": "FAT32",
+        "summary": {
+         "file_count": 11,
+         "dir_count": 7,
+         "top_dirs": [
+          "SteamOS",
+          "efi"
+         ],
+         "root_files": [],
+         "ext_histogram_top": [
+          [
+           "(none)",
+           6
+          ],
+          [
+           ".pf2",
+           2
+          ],
+          [
+           ".efi",
+           2
+          ],
+          [
+           ".conf",
+           1
+          ]
+         ],
+         "suspected_rom_count": 0,
+         "suspected_rom_sample": [],
+         "suspected_rom_bytes": 0,
+         "total_file_bytes": 1796076
+        },
+        "all_files_sample": [
+         {
+          "path": "SteamOS/conf/A.conf",
+          "size": 252
+         },
+         {
+          "path": "efi/steamos/fonts/default.pf2",
+          "size": 189161
+         },
+         {
+          "path": "efi/steamos/steamcl.efi",
+          "size": 218409
+         },
+         {
+          "path": "efi/steamos/steamcl-version",
+          "size": 76
+         },
+         {
+          "path": "efi/steamos/steamos-bootconf",
+          "size": 980608
+         },
+         {
+          "path": "efi/steamos/steamcl-restricted",
+          "size": 0
+         },
+         {
+          "path": "efi/steamos/steamcl-verbose",
+          "size": 0
+         },
+         {
+          "path": "efi/boot/fonts/default.pf2",
+          "size": 189161
+         },
+         {
+          "path": "efi/boot/bootx64.efi",
+          "size": 218409
+         },
+         {
+          "path": "efi/boot/steamcl-restricted",
+          "size": 0
+         },
+         {
+          "path": "efi/boot/steamcl-verbose",
+          "size": 0
+         }
+        ],
+        "system_squashfs": null
+       },
+       {
+        "index": 2,
+        "type": "gpt",
+        "name": "efi-A",
+        "start_lba": 131072,
+        "sectors": 262144,
+        "size": 134217728,
+        "fs_magic": "FAT32",
+        "summary": {
+         "file_count": 6,
+         "dir_count": 4,
+         "top_dirs": [
+          "EFI",
+          "SteamOS"
+         ],
+         "root_files": [],
+         "ext_histogram_top": [
+          [
+           "(none)",
+           4
+          ],
+          [
+           ".efi",
+           1
+          ],
+          [
+           ".cfg",
+           1
+          ]
+         ],
+         "suspected_rom_count": 0,
+         "suspected_rom_sample": [],
+         "suspected_rom_bytes": 0,
+         "total_file_bytes": 719937
+        },
+        "all_files_sample": [
+         {
+          "path": "SteamOS/partsets/shared",
+          "size": 83
+         },
+         {
+          "path": "SteamOS/partsets/all",
+          "size": 215
+         },
+         {
+          "path": "SteamOS/partsets/A",
+          "size": 126
+         },
+         {
+          "path": "SteamOS/partsets/self",
+          "size": 126
+         },
+         {
+          "path": "EFI/steamos/grubx64.efi",
+          "size": 712704
+         },
+         {
+          "path": "EFI/steamos/grub.cfg",
+          "size": 6683
+         }
+        ],
+        "system_squashfs": null
+       },
+       {
+        "index": 3,
+        "type": "gpt",
+        "name": "rootfs-A",
+        "start_lba": 655360,
+        "sectors": 10485760,
+        "size": 5368709120,
+        "fs_magic": "btrfs",
+        "nonzero_scan": {
+         "scanned_bytes": 5368709120,
+         "nonzero_bytes": 3380757649
+        },
+        "unscanned": "btrfs rootfs: no btrfs listing tool used; filename-level ROM scan not performed inside this partition (raw string scan + partition inventory only)"
+       },
+       {
+        "index": 4,
+        "type": "gpt",
+        "name": "var-A",
+        "start_lba": 11141120,
+        "sectors": 524288,
+        "size": 268435456,
+        "fs_magic": "ext",
+        "summary": {
+         "file_count": 2,
+         "dir_count": 0,
+         "top_dirs": [],
+         "root_files": [
+          "lost+found",
+          "lib"
+         ],
+         "ext_histogram_top": [
+          [
+           "(none)",
+           2
+          ]
+         ],
+         "suspected_rom_count": 0,
+         "suspected_rom_sample": [],
+         "suspected_rom_bytes": 0,
+         "total_file_bytes": 0
+        },
+        "all_files_sample": [
+         {
+          "path": "lost+found",
+          "size": 0
+         },
+         {
+          "path": "lib",
+          "size": 0
+         }
+        ]
+       },
+       {
+        "index": 5,
+        "type": "gpt",
+        "name": "home",
+        "start_lba": 11665408,
+        "sectors": 4194271,
+        "size": 2147466752,
+        "fs_magic": "ext",
+        "summary": {
+         "file_count": 21,
+         "dir_count": 15,
+         "top_dirs": [
+          ".steamos",
+          "deck",
+          "lost+found"
+         ],
+         "root_files": [],
+         "ext_histogram_top": [
+          [
+           "(none)",
+           8
+          ],
+          [
+           ".sh",
+           5
+          ],
+          [
+           ".desktop",
+           4
+          ],
+          [
+           ".img",
+           1
+          ],
+          [
+           ".desktop-appletsrc",
+           1
+          ],
+          [
+           ".profile",
+           1
+          ],
+          [
+           ".orig",
+           1
+          ]
+         ],
+         "suspected_rom_count": 0,
+         "suspected_rom_sample": [],
+         "suspected_rom_bytes": 0,
+         "total_file_bytes": 15235392
+        },
+        "all_files_sample": [
+         {
+          "path": ".steamos/offload/var/kdumpst/kdump-initrd-6.16.12-valve24.4-1-neptune-616-gfe145653a794.img",
+          "size": 15189111
+         },
+         {
+          "path": "deck/Desktop/Clear User.desktop",
+          "size": 385
+         },
+         {
+          "path": "deck/Desktop/Recovery Tools.desktop",
+          "size": 386
+         },
+         {
+          "path": "deck/Desktop/Reimage Device.desktop",
+          "size": 412
+         },
+         {
+          "path": "deck/Desktop/Reinstall OS.desktop",
+          "size": 390
+         },
+         {
+          "path": "deck/.config/kactivitymanagerdrc",
+          "size": 119
+         },
+         {
+          "path": "deck/.config/konsolerc",
+          "size": 68
+         },
+         {
+          "path": "deck/.config/kscreenlockerrc",
+          "size": 24
+         },
+         {
+          "path": "deck/.config/plasma-welcomerc",
+          "size": 55
+         },
+         {
+          "path": "deck/.config/plasmashellrc",
+          "size": 1599
+         },
+         {
+          "path": "deck/.config/plasma-org.kde.plasma.desktop-appletsrc",
+          "size": 4355
+         },
+         {
+          "path": "deck/.bash_logout",
+          "size": 21
+         },
+         {
+          "path": "deck/.bash_profile",
+          "size": 489
+         },
+         {
+          "path": "deck/.bashrc",
+          "size": 692
+         },
+         {
+          "path": "deck/.local/share/konsole/Installer.profile",
+          "size": 423
+         },
+         {
+          "path": "deck/tools/repair_device.sh.orig",
+          "size": 18824
+         },
+         {
+          "path": "deck/tools/factory_reimage.sh",
+          "size": 413
+         },
+         {
+          "path": "deck/tools/repair_device.sh",
+          "size": 17439
+         },
+         {
+          "path": "deck/tools/repair_reimage.sh",
+          "size": 61
+         },
+         {
+          "path": "deck/tools/repair_home.sh",
+          "size": 62
+         }
+        ]
+       }
+      ],
+      "files_listed": 40,
+      "suspected_roms": [],
+      "suspected_rom_count": 0
+     }
+    ],
+    "string_scan": {
+     "steamdeck-oobe-repair-20260707.10-3.8.14.img": {
+      "VERSION_ID": [],
+      "STEAMOS_VERSION": [],
+      "3.8.14": [],
+      "Retroled": [],
+      "retro-lite": [],
+      "RetrOLED": []
+     }
+    },
+    "total_files_listed": 40,
+    "suspected_roms": [],
+    "suspected_rom_count": 0,
+    "interesting_paths": [
+     {
+      "path": "SteamOS/conf/A.conf",
+      "size": 252
+     },
+     {
+      "path": "efi/steamos/fonts/default.pf2",
+      "size": 189161
+     },
+     {
+      "path": "efi/steamos/steamcl.efi",
+      "size": 218409
+     },
+     {
+      "path": "efi/steamos/steamcl-version",
+      "size": 76
+     },
+     {
+      "path": "efi/steamos/steamos-bootconf",
+      "size": 980608
+     },
+     {
+      "path": "efi/steamos/steamcl-restricted",
+      "size": 0
+     },
+     {
+      "path": "efi/steamos/steamcl-verbose",
+      "size": 0
+     },
+     {
+      "path": "SteamOS/partsets/shared",
+      "size": 83
+     },
+     {
+      "path": "SteamOS/partsets/all",
+      "size": 215
+     },
+     {
+      "path": "SteamOS/partsets/A",
+      "size": 126
+     },
+     {
+      "path": "SteamOS/partsets/self",
+      "size": 126
+     },
+     {
+      "path": "EFI/steamos/grubx64.efi",
+      "size": 712704
+     },
+     {
+      "path": "EFI/steamos/grub.cfg",
+      "size": 6683
+     },
+     {
+      "path": ".steamos/offload/var/kdumpst/kdump-initrd-6.16.12-valve24.4-1-neptune-616-gfe145653a794.img",
+      "size": 15189111
+     }
+    ]
+   },
+   "contents_gate_exemptions": [],
+   "files": [
+    {
+     "original_filename": "steamdeck-oobe-repair-20260707.10-3.8.14.img.bz2",
+     "release_asset_name": "steamdeck-oobe-repair-20260707.10-3.8.14.img.bz2",
+     "size": 3357999306,
+     "sha256": "4254ee02ec34ae8add9aceef1881a2ce675a9d0176171df92e0eaa1bf014c594",
+     "digest_result": "no maker-published checksum; size matches HEAD Content-Length, own sha256 recorded",
+     "variant": "SteamOS recovery/reimage image (bzip2-compressed raw disk image), shared LCD + OLED + Legion Go S SteamOS edition",
+     "download": "already-present",
+     "split_parts": [
+      {
+       "name": "steamdeck-oobe-repair-20260707.10-3.8.14.img.bz2.part001",
+       "size": 1992294400,
+       "sha256": "b763c0ae85e58baed8d4f47e1f142c83d08e069de8e315f859f91394826249ed"
+      },
+      {
+       "name": "steamdeck-oobe-repair-20260707.10-3.8.14.img.bz2.part002",
+       "size": 1365704906,
+       "sha256": "0cd3e1f8f6d0985b3b5b6df37f9789b8117eb6f524fda184586516ae5e57122e"
+      }
+     ]
+    }
+   ],
+   "excluded_source_assets": [],
+   "split": {
+    "part_size_bytes": 1992294400,
+    "method": "plain concatenation in part order"
+   },
+   "notes": "LICENSING FLAG: Valve's SteamOS download is presented behind a Steam EULA (personal/non-redistributable per research-lane reporting of Valve's page); this self-hosted copy is published per Michael's firmware-archive direction with that flag recorded here and in provenance.json - review before relying on redistribution. SNAPSHOT CAVEAT: recovery image is a snapshot (contained SteamOS 3.8.14 per final dated filename 20260707.10-3.8.14); after first boot it updates to the current SteamOS channel, so it is not necessarily the newest channel build (research lane saw stable 3.9.10 on 2026-12-21). Lenovo Legion Go S Windows-edition factory image is separate and DDRS-gated (not included); this covers the SteamOS edition only. Contents gate (2026-12-31, listing/hashing only, nothing executed): 40 files listed across recognised filesystems; suspected ROM/BIOS by filename: 0. Unscanned regions (if any) are recorded per-partition in provenance.json contents_gate.",
+   "modified": false,
+   "modification": null,
+   "licensing_flag": "Valve Steam EULA / personal non-redistributable reporting flagged; see notes.",
+   "snapshot_caveat": "Recovery snapshot 3.8.14; updates to current channel after first boot.",
+   "release_url": "https://github.com/KristopherTadlock/thimsy-firmware/releases/tag/valve-steam-deck/steamos-recovery-20260707-10-3-8-14",
+   "release_id": 506282658,
+   "release_assets": [
+    {
+     "name": "steamdeck-oobe-repair-20260707.10-3.8.14.img.bz2.part001",
+     "size": 1992294400,
+     "sha256": "b763c0ae85e58baed8d4f47e1f142c83d08e069de8e315f859f91394826249ed",
+     "github_digest": "sha256:b763c0ae85e58baed8d4f47e1f142c83d08e069de8e315f859f91394826249ed"
+    },
+    {
+     "name": "steamdeck-oobe-repair-20260707.10-3.8.14.img.bz2.part002",
+     "size": 1365704906,
+     "sha256": "0cd3e1f8f6d0985b3b5b6df37f9789b8117eb6f524fda184586516ae5e57122e",
+     "github_digest": "sha256:0cd3e1f8f6d0985b3b5b6df37f9789b8117eb6f524fda184586516ae5e57122e"
+    },
+    {
+     "name": "SHA256SUMS.txt",
+     "size": 385,
+     "sha256": "e24b73c5ce8ca0db5dbe9dd88401faea3558ab986aaacf65dd8050eb9dc374e2",
+     "github_digest": "sha256:e24b73c5ce8ca0db5dbe9dd88401faea3558ab986aaacf65dd8050eb9dc374e2"
+    },
+    {
+     "name": "provenance.json",
+     "size": 14510,
+     "sha256": "be8f52ab9d42d6dac1ad6b53a7b0df446e143b9ce9d80546d6c725d41037952b",
+     "github_digest": "sha256:be8f52ab9d42d6dac1ad6b53a7b0df446e143b9ce9d80546d6c725d41037952b"
+    }
+   ],
+   "primary_sha256": "4254ee02ec34ae8add9aceef1881a2ce675a9d0176171df92e0eaa1bf014c594"
   }
  ]
 }
