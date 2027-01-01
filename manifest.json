@@ -6,6 +6,12 @@
    "release_id": 505337968,
    "removed": "2026-12-31",
    "reason": "Contained PC Engine BIOS syscard3.pce; per Michael 2026-12-31 no ROMs/BIOS are published to this repo. Release and tag deleted; replaced by anbernic-rg350pm/linux-system-image-no-version-given-modified with BIOS files removed."
+  },
+  {
+   "tag": "funkey-s/linux-2-3-0",
+   "release_id": 502879962,
+   "removed": "2026-12-31",
+   "reason": "Batch-17 contents gate found 61 bundled game ROMs in each of usr/local/share/mnt_files.zip and usr/local/share/mnt_freware_games.zip plus usr/games/lynxboot.img (Atari Lynx BIOS), in both the sdcard image rootfs and rootfs.fwu; per Michael 2026-12-31 no ROMs/BIOS are published to this repo. Release and tag deleted (verified 404 via GitHub API); replaced by funkey-s/linux-2-3-0-modified with those files removed."
   }
  ],
  "repository": "KristopherTadlock/thimsy-firmware",
@@ -149,7 +155,15 @@
      "github_digest": "sha256:4700fa5faab12763360a923b8e77e3633c17686b3cb568ea68f1b3f689f5eebd"
     }
    ],
-   "primary_sha256": "20dd7c59b19cf845d2f2756f2c1f9f1679ee4cae6673da1775d6f16d3402a7c0"
+   "primary_sha256": "20dd7c59b19cf845d2f2756f2c1f9f1679ee4cae6673da1775d6f16d3402a7c0",
+   "contents_gate_batch17": {
+    "date": "2026-12-31",
+    "verdict": "clean-with-unscanned-kernel",
+    "method": "laptop originals size/sha256 matched manifest; recursive archives and recovery-img gap ext rootfs listing, names/sizes only, no bios/ exemption",
+    "files_listed": 1685,
+    "flagged": "rom/note 116 B only (note file, not a ROM/BIOS)",
+    "unscanned": "update awimg uImage raw kernel image not filesystem-listed (strings scan: no ROM/BIOS filenames; squashfs signatures judged false positives in kernel data); recovery ext rootfs of same version listed clean"
+   }
   },
   {
    "device": "trimui-brick-pro",
@@ -283,127 +297,15 @@
      "github_digest": "sha256:d980639be6981210b2de4d7e1bbd5382b557a36e45d2d2f0f1f0203f60dbeee6"
     }
    ],
-   "primary_sha256": "385cd2affdd9f6d73421012c8c6a78ef601f69589d5addb6b0a6b01b335102d1"
-  },
-  {
-   "device": "funkey-s",
-   "device_name": "FunKey S",
-   "os": "linux",
-   "version": "2.3.0",
-   "version_slug": "2-3-0",
-   "release_tag": "funkey-s/linux-2-3-0",
-   "release_title": "FunKey S \u2014 Linux 2.3.0",
-   "source_url": "https://github.com/FunKey-Project/FunKey-OS/releases/download/FunKey-OS-2.3.0/FunKey-sdcard-2.3.0.img",
-   "source_page": "https://github.com/FunKey-Project/FunKey-OS/releases/tag/FunKey-OS-2.3.0",
-   "publisher": "maker",
-   "retrieved_date": "2026-12-29",
-   "timezone": "America/Los_Angeles",
-   "latest_verification": {
-    "date": "2026-12-29",
-    "timezone": "America/Los_Angeles",
-    "method": "Official GitHub release list FunKey-Project/FunKey-OS via GitHub API + release page",
-    "listing_url": "https://api.github.com/repos/FunKey-Project/FunKey-OS/releases?per_page=20",
-    "newest_seen": "FunKey-OS-2.3.0 (published 2021-06-25), followed by 2.2.0 (2021-04-23)",
-    "evidence": "First/newest release is tag FunKey-OS-2.3.0, draft=false, prerelease=false, published_at 2021-06-25T14:36:36Z; next is 2.2.0. Queue version is newest."
-   },
-   "source_metadata_recheck_at_download": {
-    "repo": "FunKey-Project/FunKey-OS",
-    "tag": "FunKey-OS-2.3.0",
-    "release_id": 44891809,
-    "published_at": "2021-06-25T14:36:36Z",
-    "updated_at": "2021-06-25T14:36:36Z",
-    "assets": {
-     "FunKey-rootfs-2.3.0.fwu": {
-      "id": 39220255,
-      "size": 134579712,
-      "digest": null,
-      "created_at": "2021-06-25T14:00:59Z",
-      "updated_at": "2021-06-25T14:08:53Z"
-     },
-     "FunKey-sdcard-2.3.0.img": {
-      "id": 39220590,
-      "size": 336592896,
-      "digest": null,
-      "created_at": "2021-06-25T14:08:53Z",
-      "updated_at": "2021-06-25T14:24:12Z"
-     },
-     "FunKey-sdk-2.3.0.tar.gz": {
-      "id": 39221443,
-      "size": 223063981,
-      "digest": null,
-      "created_at": "2021-06-25T14:25:42Z",
-      "updated_at": "2021-06-25T14:35:47Z"
-     }
-    }
-   },
-   "published_checksum": null,
-   "integrity": "sha256 + byte size computed on laptop after download; compared with GitHub source asset digest where published; archive contents listed (names only) for device/version identity; nothing extracted or executed",
-   "manifest_check": null,
-   "files": [
-    {
-     "original_filename": "FunKey-sdcard-2.3.0.img",
-     "release_asset_name": "FunKey-sdcard-2.3.0.img",
-     "source_url": "https://github.com/FunKey-Project/FunKey-OS/releases/download/FunKey-OS-2.3.0/FunKey-sdcard-2.3.0.img",
-     "size": 336592896,
-     "sha256": "8fde490d653a3a8e4d3c115668e3826d1493e74f1021c2f1447f643ceeec46d5",
-     "github_digest": null,
-     "digest_result": "no published digest; size matches source API, own sha256 recorded",
-     "download": "downloaded",
-     "variant": "SD card image",
-     "archive_listing": null
-    },
-    {
-     "original_filename": "FunKey-rootfs-2.3.0.fwu",
-     "release_asset_name": "FunKey-rootfs-2.3.0.fwu",
-     "source_url": "https://github.com/FunKey-Project/FunKey-OS/releases/download/FunKey-OS-2.3.0/FunKey-rootfs-2.3.0.fwu",
-     "size": 134579712,
-     "sha256": "0ba4eaddbca9908af1a62ea369a5a12f88af4a97e1d94203c0ace91833f2611c",
-     "github_digest": null,
-     "digest_result": "no published digest; size matches source API, own sha256 recorded",
-     "download": "downloaded",
-     "variant": "rootfs update package; Rootfs update package; included.",
-     "archive_listing": null
-    }
-   ],
-   "excluded_source_assets": [
-    {
-     "filename": "FunKey-sdk-2.3.0.tar.gz",
-     "size": 223063981,
-     "url": "https://github.com/FunKey-Project/FunKey-OS/releases/download/FunKey-OS-2.3.0/FunKey-sdk-2.3.0.tar.gz",
-     "note": "SDK, not firmware; proposed exclude, recorded for audit."
-    }
-   ],
-   "split": null,
-   "notes": "No GitHub asset digest (digest=null), no maker checksum seen.",
-   "release_url": "https://github.com/KristopherTadlock/thimsy-firmware/releases/tag/funkey-s/linux-2-3-0",
-   "release_id": 502879962,
-   "release_assets": [
-    {
-     "name": "FunKey-sdcard-2.3.0.img",
-     "size": 336592896,
-     "sha256": "8fde490d653a3a8e4d3c115668e3826d1493e74f1021c2f1447f643ceeec46d5",
-     "github_digest": "sha256:8fde490d653a3a8e4d3c115668e3826d1493e74f1021c2f1447f643ceeec46d5"
-    },
-    {
-     "name": "FunKey-rootfs-2.3.0.fwu",
-     "size": 134579712,
-     "sha256": "0ba4eaddbca9908af1a62ea369a5a12f88af4a97e1d94203c0ace91833f2611c",
-     "github_digest": "sha256:0ba4eaddbca9908af1a62ea369a5a12f88af4a97e1d94203c0ace91833f2611c"
-    },
-    {
-     "name": "SHA256SUMS.txt",
-     "size": 182,
-     "sha256": "d181918df197af76528099982f8bcf591ff4d7e49227ab890e49b1741b2542d9",
-     "github_digest": "sha256:d181918df197af76528099982f8bcf591ff4d7e49227ab890e49b1741b2542d9"
-    },
-    {
-     "name": "provenance.json",
-     "size": 3792,
-     "sha256": "0b30eda848e6f477d300ebbc89a53dcccddc41d43c1ce5fc6d164629dd9b0939",
-     "github_digest": "sha256:0b30eda848e6f477d300ebbc89a53dcccddc41d43c1ce5fc6d164629dd9b0939"
-    }
-   ],
-   "primary_sha256": "8fde490d653a3a8e4d3c115668e3826d1493e74f1021c2f1447f643ceeec46d5"
+   "primary_sha256": "385cd2affdd9f6d73421012c8c6a78ef601f69589d5addb6b0a6b01b335102d1",
+   "contents_gate_batch17": {
+    "date": "2026-12-31",
+    "verdict": "clean",
+    "method": "laptop originals size/sha256 matched manifest; recursive archives, PhoenixCard gap ext rootfs and awimg embedded ext rootfs listing, names/sizes only, no bios/ exemption",
+    "files_listed": 11692,
+    "flagged": "rom/note 116 B only (note file, not a ROM/BIOS)",
+    "unscanned": "awimg raw boot/kernel regions outside embedded ext rootfs"
+   }
   },
   {
    "device": "trimui-brick-hammer-pro-u",
@@ -877,7 +779,15 @@
      "github_digest": "sha256:66ab2fbc4bf43916c8bd0a42f60daea3992f3e66dbb546b13d9b25b0bee89537"
     }
    ],
-   "primary_sha256": "bb7cf5cf17aab9f23cda4981622e0a3e7a41ce692f6760c9efc456039348f865"
+   "primary_sha256": "bb7cf5cf17aab9f23cda4981622e0a3e7a41ce692f6760c9efc456039348f865",
+   "contents_gate_batch17": {
+    "date": "2026-12-31",
+    "verdict": "clean",
+    "method": "laptop originals size/sha256 matched manifest; recursive archives, recovery-img gap ext rootfs and awimg embedded ext rootfs listing, names/sizes only, no bios/ exemption",
+    "files_listed": 7805,
+    "flagged": "rom/note 116 B only (note file, not a ROM/BIOS)",
+    "unscanned": "awimg raw boot/kernel regions outside embedded ext rootfs"
+   }
   },
   {
    "device": "trimui-smart-pro",
@@ -1035,7 +945,15 @@
      "github_digest": "sha256:02dc1709d146662ad3f0e6d2ae634c0d32d061b242e1f8105c503626c7dd0db0"
     }
    ],
-   "primary_sha256": "b1278652eddfd0adcf7fe6733ca3ee5ddf319ee11eae77c9a8ced99d0f64b059"
+   "primary_sha256": "b1278652eddfd0adcf7fe6733ca3ee5ddf319ee11eae77c9a8ced99d0f64b059",
+   "contents_gate_batch17": {
+    "date": "2026-12-31",
+    "verdict": "clean",
+    "method": "laptop originals size/sha256 matched manifest; recursive archives, recovery-img gap ext rootfs and awimg embedded ext rootfs listing, names/sizes only, no bios/ exemption",
+    "files_listed": 7768,
+    "flagged": "rom/note 116 B only (note file, not a ROM/BIOS)",
+    "unscanned": "awimg raw boot/kernel regions outside embedded ext rootfs"
+   }
   },
   {
    "device": "magicx-mini-zero-28",
@@ -18379,7 +18297,15 @@
      "github_digest": "sha256:1dcc6761f0952a48fd3d86f58a3bf4447f3c14542583fd1822fa6d3900cae8e7"
     }
    ],
-   "primary_sha256": "2d08d3481048c25bc098be6e3ff9966dac4e78bfbf52688bd6f6fc97e69d8041"
+   "primary_sha256": "2d08d3481048c25bc098be6e3ff9966dac4e78bfbf52688bd6f6fc97e69d8041",
+   "contents_gate_batch17": {
+    "date": "2026-12-31",
+    "verdict": "clean",
+    "method": "laptop original size/sha256 matched manifest; recursive archive + embedded squashfs (spi.bin offset 6291456) filesystem listing, names/sizes only, no bios/ exemption",
+    "files_listed": 2393,
+    "flagged": "rom/note 116 B only (note file, not a ROM/BIOS), seen twice via nested duplicate zip",
+    "unscanned": "spi.bin boot/kernel raw remainder outside embedded squashfs; signature scan recorded, no other filesystem found"
+   }
   },
   {
    "device": "odroid-go",
@@ -18463,7 +18389,15 @@
      "github_digest": "sha256:d1327e9e58b70a012850934674d8b69076b06e1f06a9303665bbd7aec3fcd7e7"
     }
    ],
-   "primary_sha256": "f5d330c2b4af3f315dc1c6aa3ea8afdbbc8074fac13fe3f12312786bad8bd4ba"
+   "primary_sha256": "f5d330c2b4af3f315dc1c6aa3ea8afdbbc8074fac13fe3f12312786bad8bd4ba",
+   "contents_gate_batch17": {
+    "date": "2026-12-31",
+    "verdict": "inconclusive-raw-binary",
+    "method": "laptop original size/sha256 matched manifest; no partition table/filesystem/archive signatures found; strings scan",
+    "files_listed": 0,
+    "flagged": "none",
+    "unscanned": "whole file is a raw ESP32 app binary (Go-Play.fw 3471764 B); strings reference only SD-card paths/extensions (e.g. /sd/roms/col/BIOS.col, nesemu-show3.nes); no embedded filesystem or ROM/BIOS files found, but nameless embedded data cannot be excluded by listing"
+   }
   },
   {
    "device": "miyoo-mini-flip",
@@ -48357,6 +48291,1165 @@
     }
    ],
    "primary_sha256": "808967be7d89f1249718fc762d20a4dd7f2b201ff1071366ecf7ce18aa3634d5"
+  },
+  {
+   "device": "funkey-s",
+   "device_name": "FunKey S",
+   "devices": [
+    "funkey-s"
+   ],
+   "os": "linux",
+   "version": "2.3.0",
+   "version_slug": "2-3-0",
+   "release_tag": "funkey-s/linux-2-3-0-modified",
+   "release_title": "FunKey S \u2014 Linux 2.3.0 \u2014 MODIFIED (BIOS/ROM removed)",
+   "source_url": "https://github.com/FunKey-Project/FunKey-OS/releases/download/FunKey-OS-2.3.0/FunKey-sdcard-2.3.0.img",
+   "source_page": "https://github.com/FunKey-Project/FunKey-OS/releases/tag/FunKey-OS-2.3.0",
+   "publisher": "maker",
+   "retrieved_date": "2026-12-31",
+   "timezone": "America/Los_Angeles",
+   "latest_verification": {
+    "date": "2026-12-29",
+    "timezone": "America/Los_Angeles",
+    "method": "Official GitHub release list FunKey-Project/FunKey-OS via GitHub API + release page",
+    "listing_url": "https://api.github.com/repos/FunKey-Project/FunKey-OS/releases?per_page=20",
+    "newest_seen": "FunKey-OS-2.3.0 (published 2021-06-25), followed by 2.2.0 (2021-04-23)",
+    "evidence": "First/newest release is tag FunKey-OS-2.3.0, draft=false, prerelease=false, published_at 2021-06-25T14:36:36Z; next is 2.2.0. Queue version is newest."
+   },
+   "package_type": "full",
+   "source_metadata_recheck_at_download": {
+    "method": "Google Drive download endpoint range request (filename/size from Content-Disposition/Content-Range)",
+    "files": {
+     "FunKey-sdcard-2.3.0-modified.img": {
+      "url": null,
+      "expected_size": 336592896,
+      "github_digest": null
+     },
+     "FunKey-rootfs-2.3.0-modified.fwu": {
+      "url": null,
+      "expected_size": null,
+      "github_digest": null
+     }
+    }
+   },
+   "published_checksum": null,
+   "integrity": "sha256 + byte size computed on laptop after download; size compared with source metadata; maker-published checksum compared where one exists (see published_checksum); archive contents listed (names only) for device/version and ROM-contents identity; nothing executed",
+   "manifest_check": null,
+   "contents_gate": {
+    "method": "7z extract to staging (listing only, nothing executed, extracted copy deleted), 7z list partitions/files, ROM extension scan",
+    "images": [
+     {
+      "name": "FunKey-sdcard-2.3.0-modified.img",
+      "size": 336592896,
+      "7z_rc": 0,
+      "entry_count": 2,
+      "file_count": 2,
+      "sample_paths": [
+       "0.img",
+       "1.img"
+      ]
+     }
+    ],
+    "partition_scans": [
+     {
+      "image": "FunKey-sdcard-2.3.0-modified.img",
+      "partitions": [
+       {
+        "index": 1,
+        "type": "0x83",
+        "start_lba": 2048,
+        "sectors": 204800,
+        "size": 104857600,
+        "fs_magic": "ext",
+        "summary": {
+         "file_count": 668,
+         "dir_count": 70,
+         "top_dirs": [
+          "bin",
+          "boot",
+          "dev",
+          "etc",
+          "lib",
+          "lost+found",
+          "mnt",
+          "opk",
+          "opt",
+          "proc",
+          "root",
+          "run",
+          "sbin",
+          "sys",
+          "tmp",
+          "usr",
+          "var"
+         ],
+         "root_files": [
+          "lib32",
+          "linuxrc",
+          "media"
+         ],
+         "ext_histogram_top": [
+          [
+           "(none)",
+           494
+          ],
+          [
+           ".so",
+           37
+          ],
+          [
+           ".0",
+           21
+          ],
+          [
+           ".ko",
+           21
+          ],
+          [
+           ".1",
+           17
+          ],
+          [
+           ".2",
+           11
+          ],
+          [
+           ".conf",
+           6
+          ],
+          [
+           ".200",
+           6
+          ],
+          [
+           ".bin",
+           5
+          ],
+          [
+           ".6",
+           5
+          ],
+          [
+           ".11",
+           3
+          ],
+          [
+           ".awk",
+           3
+          ],
+          [
+           ".ext2",
+           2
+          ],
+          [
+           ".ext3",
+           2
+          ],
+          [
+           ".ext4",
+           2
+          ],
+          [
+           ".fat",
+           2
+          ],
+          [
+           ".msdos",
+           2
+          ],
+          [
+           ".vfat",
+           2
+          ],
+          [
+           ".3",
+           2
+          ],
+          [
+           ".8",
+           2
+          ],
+          [
+           ".4",
+           2
+          ],
+          [
+           ".7",
+           2
+          ],
+          [
+           ".dtb",
+           1
+          ],
+          [
+           ".config",
+           1
+          ],
+          [
+           ".sh",
+           1
+          ]
+         ],
+         "suspected_rom_count": 0,
+         "suspected_rom_sample": [],
+         "suspected_rom_bytes": 0,
+         "total_file_bytes": 18366895
+        },
+        "all_files_sample": [
+         {
+          "path": "bin/arch",
+          "size": 7
+         },
+         {
+          "path": "bin/ash",
+          "size": 7
+         },
+         {
+          "path": "bin/busybox",
+          "size": 703036
+         },
+         {
+          "path": "bin/cat",
+          "size": 7
+         },
+         {
+          "path": "bin/chattr",
+          "size": 9456
+         },
+         {
+          "path": "bin/chgrp",
+          "size": 7
+         },
+         {
+          "path": "bin/chmod",
+          "size": 7
+         },
+         {
+          "path": "bin/chown",
+          "size": 7
+         },
+         {
+          "path": "bin/compile_et",
+          "size": 1342
+         },
+         {
+          "path": "bin/cp",
+          "size": 7
+         },
+         {
+          "path": "bin/cpio",
+          "size": 7
+         },
+         {
+          "path": "bin/date",
+          "size": 7
+         },
+         {
+          "path": "bin/dd",
+          "size": 7
+         },
+         {
+          "path": "bin/df",
+          "size": 7
+         },
+         {
+          "path": "bin/dmesg",
+          "size": 56112
+         },
+         {
+          "path": "bin/dnsdomainname",
+          "size": 7
+         },
+         {
+          "path": "bin/dumpkmap",
+          "size": 7
+         },
+         {
+          "path": "bin/echo",
+          "size": 7
+         },
+         {
+          "path": "bin/egrep",
+          "size": 7
+         },
+         {
+          "path": "bin/false",
+          "size": 7
+         },
+         {
+          "path": "bin/fdflush",
+          "size": 7
+         },
+         {
+          "path": "bin/fgrep",
+          "size": 7
+         },
+         {
+          "path": "bin/findmnt",
+          "size": 51876
+         },
+         {
+          "path": "bin/free",
+          "size": 13668
+         },
+         {
+          "path": "bin/getopt",
+          "size": 7
+         },
+         {
+          "path": "bin/grep",
+          "size": 7
+         },
+         {
+          "path": "bin/gunzip",
+          "size": 7
+         },
+         {
+          "path": "bin/gzip",
+          "size": 7
+         },
+         {
+          "path": "bin/hostname",
+          "size": 7
+         },
+         {
+          "path": "bin/kill",
+          "size": 21976
+         },
+         {
+          "path": "bin/link",
+          "size": 7
+         },
+         {
+          "path": "bin/linux32",
+          "size": 7
+         },
+         {
+          "path": "bin/linux64",
+          "size": 7
+         },
+         {
+          "path": "bin/ln",
+          "size": 7
+         },
+         {
+          "path": "bin/login",
+          "size": 7
+         },
+         {
+          "path": "bin/ls",
+          "size": 7
+         },
+         {
+          "path": "bin/lsattr",
+          "size": 9452
+         },
+         {
+          "path": "bin/lsblk",
+          "size": 112600
+         },
+         {
+          "path": "bin/mk_cmds",
+          "size": 1102
+         },
+         {
+          "path": "bin/mkdir",
+          "size": 7
+         },
+         {
+          "path": "bin/mknod",
+          "size": 7
+         },
+         {
+          "path": "bin/mktemp",
+          "size": 7
+         },
+         {
+          "path": "bin/more",
+          "size": 7
+         },
+         {
+          "path": "bin/mount",
+          "size": 7
+         },
+         {
+          "path": "bin/mountpoint",
+          "size": 7
+         },
+         {
+          "path": "bin/mt",
+          "size": 7
+         },
+         {
+          "path": "bin/mv",
+          "size": 7
+         },
+         {
+          "path": "bin/netstat",
+          "size": 7
+         },
+         {
+          "path": "bin/nice",
+          "size": 7
+         },
+         {
+          "path": "bin/nuke",
+          "size": 7
+         },
+         {
+          "path": "bin/pgrep",
+          "size": 21996
+         },
+         {
+          "path": "bin/pidof",
+          "size": 13704
+         },
+         {
+          "path": "bin/ping",
+          "size": 7
+         },
+         {
+          "path": "bin/pipe_progress",
+          "size": 7
+         },
+         {
+          "path": "bin/pkill",
+          "size": 21996
+         },
+         {
+          "path": "bin/pmap",
+          "size": 26064
+         },
+         {
+          "path": "bin/printenv",
+          "size": 7
+         },
+         {
+          "path": "bin/ps",
+          "size": 91980
+         },
+         {
+          "path": "bin/pwd",
+          "size": 7
+         },
+         {
+          "path": "bin/pwdx",
+          "size": 9464
+         },
+         {
+          "path": "bin/resume",
+          "size": 7
+         },
+         {
+          "path": "bin/rm",
+          "size": 7
+         },
+         {
+          "path": "bin/rmdir",
+          "size": 7
+         },
+         {
+          "path": "bin/run-parts",
+          "size": 7
+         },
+         {
+          "path": "bin/sed",
+          "size": 7
+         },
+         {
+          "path": "bin/setarch",
+          "size": 7
+         },
+         {
+          "path": "bin/setpriv",
+          "size": 7
+         },
+         {
+          "path": "bin/setserial",
+          "size": 7
+         },
+         {
+          "path": "bin/sh",
+          "size": 7
+         },
+         {
+          "path": "bin/slabtop",
+          "size": 13728
+         },
+         {
+          "path": "bin/sleep",
+          "size": 7
+         },
+         {
+          "path": "bin/stty",
+          "size": 7
+         },
+         {
+          "path": "bin/su",
+          "size": 7
+         },
+         {
+          "path": "bin/sync",
+          "size": 7
+         },
+         {
+          "path": "bin/tar",
+          "size": 7
+         },
+         {
+          "path": "bin/tload",
+          "size": 9620
+         },
+         {
+          "path": "bin/top",
+          "size": 102864
+         },
+         {
+          "path": "bin/touch",
+          "size": 7
+         },
+         {
+          "path": "bin/true",
+          "size": 7
+         },
+         {
+          "path": "bin/umount",
+          "size": 7
+         }
+        ]
+       },
+       {
+        "index": 2,
+        "type": "0x83",
+        "start_lba": 206848,
+        "sectors": 450560,
+        "size": 230686720,
+        "fs_magic": "ext",
+        "summary": {
+         "file_count": 2603,
+         "dir_count": 345,
+         "top_dirs": [
+          "bin",
+          "boot",
+          "dev",
+          "etc",
+          "lib",
+          "lost+found",
+          "mnt",
+          "opk",
+          "opt",
+          "proc",
+          "root",
+          "run",
+          "sbin",
+          "sys",
+          "tmp",
+          "usr",
+          "var"
+         ],
+         "root_files": [
+          "lib32",
+          "linuxrc",
+          "media"
+         ],
+         "ext_histogram_top": [
+          [
+           ".png",
+           1192
+          ],
+          [
+           "(none)",
+           630
+          ],
+          [
+           ".conf",
+           131
+          ],
+          [
+           ".so",
+           113
+          ],
+          [
+           ".0",
+           85
+          ],
+          [
+           ".ttf",
+           76
+          ],
+          [
+           ".txt",
+           57
+          ],
+          [
+           ".1",
+           34
+          ],
+          [
+           ".wav",
+           26
+          ],
+          [
+           ".2",
+           23
+          ],
+          [
+           ".mid",
+           22
+          ],
+          [
+           ".ko",
+           21
+          ],
+          [
+           ".sh",
+           18
+          ],
+          [
+           ".svg",
+           15
+          ],
+          [
+           ".opk",
+           14
+          ],
+          [
+           ".xml",
+           12
+          ],
+          [
+           ".3",
+           11
+          ],
+          [
+           ".4",
+           9
+          ],
+          [
+           ".6",
+           8
+          ],
+          [
+           ".67",
+           6
+          ],
+          [
+           ".200",
+           6
+          ],
+          [
+           ".bin",
+           5
+          ],
+          [
+           ".ogg",
+           5
+          ],
+          [
+           ".lvl",
+           5
+          ],
+          [
+           ".8",
+           5
+          ]
+         ],
+         "suspected_rom_count": 0,
+         "suspected_rom_sample": [],
+         "suspected_rom_bytes": 0,
+         "total_file_bytes": 159332140
+        },
+        "all_files_sample": [
+         {
+          "path": "bin/arch",
+          "size": 7
+         },
+         {
+          "path": "bin/ash",
+          "size": 7
+         },
+         {
+          "path": "bin/busybox",
+          "size": 703036
+         },
+         {
+          "path": "bin/cat",
+          "size": 7
+         },
+         {
+          "path": "bin/chattr",
+          "size": 9460
+         },
+         {
+          "path": "bin/chgrp",
+          "size": 7
+         },
+         {
+          "path": "bin/chmod",
+          "size": 7
+         },
+         {
+          "path": "bin/chown",
+          "size": 7
+         },
+         {
+          "path": "bin/compile_et",
+          "size": 1342
+         },
+         {
+          "path": "bin/cp",
+          "size": 7
+         },
+         {
+          "path": "bin/cpio",
+          "size": 7
+         },
+         {
+          "path": "bin/date",
+          "size": 7
+         },
+         {
+          "path": "bin/dd",
+          "size": 7
+         },
+         {
+          "path": "bin/df",
+          "size": 7
+         },
+         {
+          "path": "bin/dmesg",
+          "size": 56116
+         },
+         {
+          "path": "bin/dnsdomainname",
+          "size": 7
+         },
+         {
+          "path": "bin/dumpkmap",
+          "size": 7
+         },
+         {
+          "path": "bin/echo",
+          "size": 7
+         },
+         {
+          "path": "bin/egrep",
+          "size": 7
+         },
+         {
+          "path": "bin/false",
+          "size": 7
+         },
+         {
+          "path": "bin/fdflush",
+          "size": 7
+         },
+         {
+          "path": "bin/fgrep",
+          "size": 7
+         },
+         {
+          "path": "bin/findmnt",
+          "size": 51880
+         },
+         {
+          "path": "bin/free",
+          "size": 13672
+         },
+         {
+          "path": "bin/getopt",
+          "size": 7
+         },
+         {
+          "path": "bin/grep",
+          "size": 7
+         },
+         {
+          "path": "bin/gunzip",
+          "size": 7
+         },
+         {
+          "path": "bin/gzip",
+          "size": 7
+         },
+         {
+          "path": "bin/hostname",
+          "size": 7
+         },
+         {
+          "path": "bin/kill",
+          "size": 21980
+         },
+         {
+          "path": "bin/link",
+          "size": 7
+         },
+         {
+          "path": "bin/linux32",
+          "size": 7
+         },
+         {
+          "path": "bin/linux64",
+          "size": 7
+         },
+         {
+          "path": "bin/ln",
+          "size": 7
+         },
+         {
+          "path": "bin/login",
+          "size": 7
+         },
+         {
+          "path": "bin/ls",
+          "size": 7
+         },
+         {
+          "path": "bin/lsattr",
+          "size": 9456
+         },
+         {
+          "path": "bin/lsblk",
+          "size": 112604
+         },
+         {
+          "path": "bin/mk_cmds",
+          "size": 1102
+         },
+         {
+          "path": "bin/mkdir",
+          "size": 7
+         },
+         {
+          "path": "bin/mknod",
+          "size": 7
+         },
+         {
+          "path": "bin/mktemp",
+          "size": 7
+         },
+         {
+          "path": "bin/more",
+          "size": 7
+         },
+         {
+          "path": "bin/mount",
+          "size": 7
+         },
+         {
+          "path": "bin/mountpoint",
+          "size": 7
+         },
+         {
+          "path": "bin/mt",
+          "size": 7
+         },
+         {
+          "path": "bin/mv",
+          "size": 7
+         },
+         {
+          "path": "bin/netstat",
+          "size": 7
+         },
+         {
+          "path": "bin/nice",
+          "size": 7
+         },
+         {
+          "path": "bin/nuke",
+          "size": 7
+         },
+         {
+          "path": "bin/pgrep",
+          "size": 22000
+         },
+         {
+          "path": "bin/pidof",
+          "size": 13708
+         },
+         {
+          "path": "bin/ping",
+          "size": 7
+         },
+         {
+          "path": "bin/pipe_progress",
+          "size": 7
+         },
+         {
+          "path": "bin/pkill",
+          "size": 22000
+         },
+         {
+          "path": "bin/pmap",
+          "size": 26068
+         },
+         {
+          "path": "bin/printenv",
+          "size": 7
+         },
+         {
+          "path": "bin/ps",
+          "size": 91984
+         },
+         {
+          "path": "bin/pwd",
+          "size": 7
+         },
+         {
+          "path": "bin/pwdx",
+          "size": 9468
+         },
+         {
+          "path": "bin/resume",
+          "size": 7
+         },
+         {
+          "path": "bin/rm",
+          "size": 7
+         },
+         {
+          "path": "bin/rmdir",
+          "size": 7
+         },
+         {
+          "path": "bin/run-parts",
+          "size": 7
+         },
+         {
+          "path": "bin/sed",
+          "size": 7
+         },
+         {
+          "path": "bin/setarch",
+          "size": 7
+         },
+         {
+          "path": "bin/setpriv",
+          "size": 7
+         },
+         {
+          "path": "bin/setserial",
+          "size": 7
+         },
+         {
+          "path": "bin/sh",
+          "size": 7
+         },
+         {
+          "path": "bin/slabtop",
+          "size": 13732
+         },
+         {
+          "path": "bin/sleep",
+          "size": 7
+         },
+         {
+          "path": "bin/stty",
+          "size": 7
+         },
+         {
+          "path": "bin/su",
+          "size": 7
+         },
+         {
+          "path": "bin/sync",
+          "size": 7
+         },
+         {
+          "path": "bin/tar",
+          "size": 7
+         },
+         {
+          "path": "bin/tload",
+          "size": 9624
+         },
+         {
+          "path": "bin/top",
+          "size": 102868
+         },
+         {
+          "path": "bin/touch",
+          "size": 7
+         },
+         {
+          "path": "bin/true",
+          "size": 7
+         },
+         {
+          "path": "bin/umount",
+          "size": 7
+         }
+        ]
+       }
+      ],
+      "files_listed": 3271,
+      "suspected_roms": [],
+      "suspected_rom_count": 0
+     }
+    ],
+    "total_files_listed": 3273,
+    "suspected_roms": [],
+    "suspected_rom_count": 0
+   },
+   "files": [
+    {
+     "original_filename": "FunKey-sdcard-2.3.0-modified.img",
+     "local_filename": "FunKey-sdcard-2.3.0-modified.img",
+     "ota_metadata": {},
+     "release_asset_name": "FunKey-sdcard-2.3.0-modified.img",
+     "source_url": "https://github.com/FunKey-Project/FunKey-OS/releases/download/FunKey-OS-2.3.0/FunKey-sdcard-2.3.0.img",
+     "drive_id": null,
+     "size": 336592896,
+     "sha256": "6baf04763a87e83ee34aaae2bf1316b814c51d890f9a23d2073302ccf27511e4",
+     "github_digest": null,
+     "digest_result": "no maker-published checksum; size matches source metadata, own sha256 recorded",
+     "download": "already-present",
+     "variant": "SD card image, MODIFIED (ROM/BIOS removed)",
+     "archive_listing": null,
+     "transfer_zip": null
+    },
+    {
+     "original_filename": "FunKey-rootfs-2.3.0-modified.fwu",
+     "local_filename": "FunKey-rootfs-2.3.0-modified.fwu",
+     "ota_metadata": {},
+     "release_asset_name": "FunKey-rootfs-2.3.0-modified.fwu",
+     "source_url": "https://github.com/FunKey-Project/FunKey-OS/releases/download/FunKey-OS-2.3.0/FunKey-sdcard-2.3.0.img",
+     "drive_id": null,
+     "size": 90350792,
+     "sha256": "0889caf1dd2af763703071ef589df4b663cb694efe0f61503898da22f93bf76a",
+     "github_digest": null,
+     "digest_result": "no maker-published checksum; size matches source metadata, own sha256 recorded",
+     "download": "already-present",
+     "variant": "rootfs update package, MODIFIED (ROM/BIOS removed)",
+     "archive_listing": null,
+     "transfer_zip": null
+    }
+   ],
+   "excluded_source_assets": [],
+   "split": null,
+   "notes": "MODIFIED replacement for deleted funkey-s/linux-2-3-0 (release_id 502879962, deleted 2026-12-31 after batch-17 contents gate found 61 bundled game ROMs in each of usr/local/share/mnt_files.zip and mnt_freware_games.zip plus usr/games/lynxboot.img Atari Lynx BIOS in both the sdcard image rootfs and rootfs.fwu). Originals stay on laptop only. Contents gate (batch 17, no BIOS exemption, all partitions/filesystems listed names/sizes only, nothing executed): FunKey-sdcard-2.3.0-modified.img: 3273 files listed, suspected ROM/BIOS count 0.",
+   "modified": true,
+   "modification": {
+    "device": "funkey-s",
+    "original_filename": "FunKey-sdcard-2.3.0.img",
+    "original_size": 336592896,
+    "original_sha256": "8fde490d653a3a8e4d3c115668e3826d1493e74f1021c2f1447f643ceeec46d5",
+    "inner_image_name": "FunKey-sdcard-2.3.0.img",
+    "inner_image_size": 336592896,
+    "inner_image_sha256_before": "8fde490d653a3a8e4d3c115668e3826d1493e74f1021c2f1447f643ceeec46d5",
+    "modified_filename": "FunKey-sdcard-2.3.0-modified.img",
+    "modified_size": 336592896,
+    "modified_sha256": "6baf04763a87e83ee34aaae2bf1316b814c51d890f9a23d2073302ccf27511e4",
+    "fwu_original_filename": "FunKey-rootfs-2.3.0.fwu",
+    "fwu_original_size": 134579712,
+    "fwu_original_sha256": "0ba4eaddbca9908af1a62ea369a5a12f88af4a97e1d94203c0ace91833f2611c",
+    "fwu_modified_filename": "FunKey-rootfs-2.3.0-modified.fwu",
+    "fwu_modified_size": 90350792,
+    "fwu_modified_sha256": "0889caf1dd2af763703071ef589df4b663cb694efe0f61503898da22f93bf76a",
+    "removed": [
+     {
+      "partition_index": 2,
+      "partition_name": null,
+      "path": "usr/games/lynxboot.img",
+      "size": 512
+     },
+     {
+      "partition_index": 2,
+      "partition_name": null,
+      "path": "usr/local/share/mnt_files.zip",
+      "size": 24162662
+     },
+     {
+      "partition_index": 2,
+      "partition_name": null,
+      "path": "usr/local/share/mnt_freware_games.zip",
+      "size": 20152818
+     },
+     {
+      "partition_index": 0,
+      "partition_name": null,
+      "path": "usr/games/lynxboot.img",
+      "size": 512
+     },
+     {
+      "partition_index": 0,
+      "partition_name": null,
+      "path": "usr/local/share/mnt_files.zip",
+      "size": 24162662
+     },
+     {
+      "partition_index": 0,
+      "partition_name": null,
+      "path": "usr/local/share/mnt_freware_games.zip",
+      "size": 20152818
+     }
+    ],
+    "partition_table_unchanged": true,
+    "unchanged_partitions": [
+     1
+    ],
+    "listing_diff_removed": [
+     [
+      2,
+      "usr/games/lynxboot.img",
+      512
+     ],
+     [
+      2,
+      "usr/local/share/mnt_files.zip",
+      24162662
+     ],
+     [
+      2,
+      "usr/local/share/mnt_freware_games.zip",
+      20152818
+     ]
+    ],
+    "listing_diff_added": [],
+    "contents_gate_after": {
+     "sdcard": {
+      "total_files_listed": 3273,
+      "suspected_rom_count": 0
+     },
+     "fwu": {
+      "total_files_listed": 5150,
+      "suspected_rom_count": 0
+     }
+    },
+    "date": "2026-12-31",
+    "method": "copies of maker sdcard image and rootfs update package; usr/local/share/mnt_files.zip and mnt_freware_games.zip (each containing 61 bundled game ROMs) and usr/games/lynxboot.img (Atari Lynx BIOS) removed from the rootfs ext partition with e2fsprogs debugfs rm after zeroing data blocks (e2fsck -fn clean); partition table and other partitions byte-identical; listing diff is only the removed files; rootfs.fwu rebuilt as cpio with sw-description carries no sha256/size for rootfs.ext2.gz (checked), so it is unchanged; contents gate re-run 0 suspected ROM/BIOS on both files",
+    "verification": "partition table unchanged: True; unchanged partitions byte-identical: [1]; listing diff removed 3 file(s), added 0; contents gate after: {'sdcard': {'total_files_listed': 3273, 'suspected_rom_count': 0}, 'fwu': {'total_files_listed': 5150, 'suspected_rom_count': 0}}; e2fsck -fn clean on modified ext partition(s)"
+   },
+   "release_url": "https://github.com/KristopherTadlock/thimsy-firmware/releases/tag/funkey-s/linux-2-3-0-modified",
+   "release_id": 506138974,
+   "release_assets": [
+    {
+     "name": "FunKey-sdcard-2.3.0-modified.img",
+     "size": 336592896,
+     "sha256": "6baf04763a87e83ee34aaae2bf1316b814c51d890f9a23d2073302ccf27511e4",
+     "github_digest": "sha256:6baf04763a87e83ee34aaae2bf1316b814c51d890f9a23d2073302ccf27511e4"
+    },
+    {
+     "name": "FunKey-rootfs-2.3.0-modified.fwu",
+     "size": 90350792,
+     "sha256": "0889caf1dd2af763703071ef589df4b663cb694efe0f61503898da22f93bf76a",
+     "github_digest": "sha256:0889caf1dd2af763703071ef589df4b663cb694efe0f61503898da22f93bf76a"
+    },
+    {
+     "name": "SHA256SUMS.txt",
+     "size": 200,
+     "sha256": "de7537cce59d542f2348235a17309e2573a5df9d210a4e090804abc6a8bcd143",
+     "github_digest": "sha256:de7537cce59d542f2348235a17309e2573a5df9d210a4e090804abc6a8bcd143"
+    },
+    {
+     "name": "provenance.json",
+     "size": 23902,
+     "sha256": "846650b0c662d3f41369d2860bb8d5a938288725370fbb20b8ccb6b10ebe20f4",
+     "github_digest": "sha256:846650b0c662d3f41369d2860bb8d5a938288725370fbb20b8ccb6b10ebe20f4"
+    }
+   ],
+   "primary_sha256": "6baf04763a87e83ee34aaae2bf1316b814c51d890f9a23d2073302ccf27511e4"
   }
  ]
 }
