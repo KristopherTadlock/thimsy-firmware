@@ -61,6 +61,16 @@ easily verifiable, easily up-to-date firmwares come first.
 ## Hard rules
 
 - No executing firmware or archive contents; listing and hashing only.
+- No ROMs/BIOS are published to this repo (owner decision 2026-12-31).
+  Linux card images are contents-gated (full file listing of every
+  partition); BIOS/ROM files found are noted in provenance and removed
+  from a copy of the image (data blocks zeroed before removal, filesystem
+  checked clean, partition table and untouched partitions byte-identical,
+  listing diff = only the removed files, gate re-run 0), and the release
+  is labelled MODIFIED with original/modified hashes recorded. The
+  unmodified original stays on the laptop only. A published release found
+  to contain ROMs/BIOS is deleted and replaced by a modified release,
+  documented in manifest.json `removed_releases`.
 - No publishing when latest or integrity cannot be verified; the device
   waits in the later lane with the reason recorded.
 - A published release is never silently changed; a correction is a new
