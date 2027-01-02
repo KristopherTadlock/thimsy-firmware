@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01",
+ "generated": "2027-01-02",
  "decisions": [
   {
    "date": "2026-12-31",
@@ -148932,6 +148932,55 @@
      "size": 19331,
      "sha256": "ae1b911cef194c63ea9fd672d3c5feecd532c6c51877f6fd8e644e4ac7858487",
      "github_digest": "sha256:ae1b911cef194c63ea9fd672d3c5feecd532c6c51877f6fd8e644e4ac7858487"
+    }
+   ],
+   "split": false
+  },
+  {
+   "device": "trimui-smart-pro-s",
+   "device_name": "TrimUI Smart Pro S",
+   "devices": [
+    "trimui-smart-pro-s"
+   ],
+   "os": "linux",
+   "version": "1.0.1 (20251218)",
+   "version_slug": "1-0-1-20251218",
+   "modified": false,
+   "contents_gate": {
+    "flagged": 0,
+    "note": "gate22: 73+6 files listed, 0 flagged; raw boot/kernel regions unscanned as recorded"
+   },
+   "source_page": "https://github.com/trimui/firmware_smartpro_s/releases/tag/v1.0.1",
+   "publisher": "TrimUI (maker GitHub)",
+   "latest_verification": {
+    "date": "2027-01-02",
+    "method": "Maker GitHub releases newest v1.0.1; trimuistore Latest Build confirms; 1.0.2 shipped/third-party only, gap stated"
+   },
+   "retrieved_date": "2027-01-02",
+   "timezone": "America/Los_Angeles",
+   "primary_sha256": "843cd43015186a6e0d6cd3c6a490afc42d3c31bc465c05f7245c0145bfbad785",
+   "release_tag": "trimui-smart-pro-s/linux-1-0-1-20251218",
+   "release_title": "TrimUI Smart Pro S \u2014 Linux 1.0.1 (20251218)",
+   "release_url": "https://github.com/KristopherTadlock/thimsy-firmware/releases/tag/trimui-smart-pro-s/linux-1-0-1-20251218",
+   "release_id": 507465728,
+   "release_assets": [
+    {
+     "name": "sd_recovery_tg5050_smart_pro_S_v1.0.1_20251218.7z",
+     "size": 298073324,
+     "digest": "sha256:843cd43015186a6e0d6cd3c6a490afc42d3c31bc465c05f7245c0145bfbad785"
+    },
+    {
+     "name": "trimui_tg5050_20251218_v1.0.1.7z",
+     "size": 280679288,
+     "digest": "sha256:9157b798099c42cc0bf502019f1a9d830dd0f43f069793a44eba6112a3919b2f"
+    },
+    {
+     "name": "provenance.json",
+     "size": 1082
+    },
+    {
+     "name": "SHA256SUMS.txt",
+     "size": 217
     }
    ],
    "split": false
